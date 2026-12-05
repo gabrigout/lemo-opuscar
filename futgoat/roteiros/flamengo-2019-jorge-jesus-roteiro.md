@@ -17,7 +17,7 @@ O River começou num dois, três, três, dois, e esse desenho deu a eles o meio-
 
 No segundo tempo, o River continuou por cima. Mas o Flamengo começou a achar espaço no contra-ataque, com o Gabigol e o Everton Ribeiro quase marcando. Mais ou menos aos sessenta e cinco minutos, o Jesus tirou o Gerson e colocou o Diego. E foi o Diego que passou a puxar os contra-ataques.
 
-Até que, aos oitenta e nove minutos, o jogo virou. O Arrascaeta roubou a bola do Pratto, no campo do Flamengo, e tocou pro Bruno Henrique. O Bruno Henrique foi pela esquerda, cortou pra dentro e devolveu pro Arrascaeta, que passou pro Gabigol empurrar pro gol. Um a um. O Flamengo levou oitenta e nove minutos pra decidir jogar. Dois minutos depois, já nos acréscimos, o Diego lançou lá de trás, os dois zagueiros do River não alcançaram, e o Gabigol, de primeira, virou o jogo. Dois a um.
+Até que, aos oitenta e nove minutos, o jogo virou. O Arrascaeta roubou a bola do Pratto, no campo do Flamengo, e tocou pro Bruno Henrique. O Bruno Henrique foi pela esquerda, cortou pra dentro e devolveu pro Arrascaeta, que passou pro Gabigol empurrar pro gol. Um a um. O Flamengo levou oitenta e nove minutos pra decidir jogar. Três minutos depois, já nos acréscimos, o Diego lançou lá de trás, os dois zagueiros do River não alcançaram, e o Gabigol, de primeira, virou o jogo. Dois a um.
 
 O Jesus disse depois que não mudou a tática, mudou o jeito de atuar. E o gol de empate mostra isso: roubada de bola, velocidade e o time inteiro chegando junto.
 
@@ -26,15 +26,14 @@ No Brasileirão, deu noventa pontos, o recorde da era dos pontos corridos com vi
 E pra você, quem foi o melhor jogador desse time? Comenta aí!
 
 ## Como ler
-- Gancho: firme e orgulhoso. "Mas como é que esse time jogava?": curiosidade, a voz sobe, pausa. "Quem mais jogou": tom de investigação.
-- Posições (goleiro, zaga, laterais, meio, ataque): ritmo de lista, um bloco por respiro, nome bem marcado e a voz descendo no fim de cada bloco. Os números separados e claros, sem correr.
-- "Ninguém jogou mais": peso, pausa curta depois.
-- "Setenta e oito gols": marca, depois abre a conta (quarenta e três, trinta e cinco), animado.
-- "Como eles jogavam": muda o tom, explicação simples, uma ideia por respiro (primeiro, segundo, terceiro).
-- Brasileirão: pausa antes, voz firme.
-- Curiosidade: tom de quem conta uma história. "Perdia por um a zero até os oitenta e nove": devagar, tensão. "Dois gols em três minutos": acelera e marca. "Milagre de Jesus": sorrindo, com respeito. "Mil novecentos e oitenta e um": devagar, peso, pausa longa.
-- Pergunta final: direto com quem assiste, sorrindo. "Comenta aí" curto.
-- A parte da final: vá devagar no 'um a zero', acelere no contra-ataque (roubou, tocou, foi pela esquerda, cortou pra dentro), pausa antes do 'um a um', e 'dois a um' com peso.\n- Duração estimada: 2 min 40 s a 3 min.
+- Abertura: firme e curioso, a voz sobe em "Mas como é que o time do Jorge Jesus jogava?". "Spoiler": sorrindo, meio de lado.
+- Escalação: ritmo de lista, um nome por vez, voz descendo no fim de cada grupo. "Um quatro, quatro, dois" seco. "Difícil era parar": sorrindo.
+- Titular que mais jogou: tom de curiosidade, "sessenta e três jogos" marcado, "morava no gramado" com humor leve.
+- Como cada um jogava: explicação simples, uma ideia por respiro.
+- Os dois números (cinco a zero, vinte e nove jogos): orgulho, número bem separado.
+- Final: devagar no "um a zero" e na tensão do primeiro tempo; acelera no contra-ataque (roubou, tocou, foi pela esquerda, cortou pra dentro); pausa antes de "Um a um"; "levou oitenta e nove minutos pra decidir jogar" com sorriso; "Dois a um" com peso, pausa longa depois.
+- Fecho: Brasileirão firme; "mil novecentos e oitenta e um" devagar; pergunta final direta, sorrindo, "Comenta aí" curto.
+- Duração estimada: 3 min.
 
 ## Dados da temporada inteira (Wikipédia en, tabela de elenco; confere com a pt)
 - Jogos (titular + entrou do banco), todas as competições, ano todo: Diego Alves 62 (62 como titular; 23 jogos sem sofrer gol); César 12; Rodrigo Caio 60 (59 titular); Pablo Marí 30; Rhodolfo 13; Thuler 17. Laterais: Rafinha 29 (27 titular), Rodinei 27 (19 titular), Renê 48 (40 titular), Filipe Luís 23 (22 titular). Meio: Willian Arão 63 (61 titular), Gerson 35 (30 titular), Piris da Motta 40, Everton Ribeiro 61 (53 titular), Arrascaeta 52 (45 titular), Diego 43, Reinier 14. Ataque: Gabigol 59 (56 titular), Bruno Henrique 60 (53 titular), Vitinho 51 (19 titular, 32 vindo do banco), Berrío 22, Lincoln 17.
