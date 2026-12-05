@@ -1,15 +1,23 @@
 # Prancheta · Como jogava o Flamengo de 2019, de Jorge Jesus (versão técnica, titulares por posição)
 
-## Roteiro (texto corrido, sem números de jogos; a pesquisa de quem mais jogou serviu só para definir os titulares)
-Em dois mil e dezenove, o Flamengo foi campeão carioca, brasileiro e da Libertadores, e ainda chegou à final do Mundial. Mas como é que o time do Jorge Jesus jogava?
+## Roteiro (texto corrido; a pesquisa de quem mais jogou serviu só para definir os titulares)
+Em dois mil e dezenove, o Flamengo foi campeão carioca, brasileiro e da Libertadores, e ainda chegou à final do Mundial. Mas como é que o time do Jorge Jesus jogava? E como essa tática funcionou no jogo mais importante do ano?
 
 Vamos posição por posição. No gol, Diego Alves. Na zaga, Rodrigo Caio e Pablo Marí. Nas laterais, Rafinha na direita e Filipe Luís na esquerda. No meio, dois volantes: Willian Arão e Gerson. À frente deles, dois meias: Everton Ribeiro e Arrascaeta. E no ataque, Bruno Henrique e Gabigol. Um quatro, quatro, dois.
 
-Agora, como cada um jogava. Na saída de bola, o Arão recuava e entrava entre os dois zagueiros. Com três lá atrás, os laterais, Rafinha e Filipe Luís, ficavam livres pra subir e dar amplitude. O Arão e o Gerson marcavam, ajudavam a sair com a bola e ainda chegavam ao ataque. O Everton Ribeiro e o Arrascaeta tinham liberdade pra trocar de lado e aparecer entre as linhas, e às vezes o Arrascaeta até jogava de falso nove. E na frente, Bruno Henrique e Gabigol: um em movimento, o outro dentro da área. Os dois fizeram setenta e oito gols no ano.
+Agora, como cada um jogava. Na saída de bola, o Arão recuava e entrava entre os dois zagueiros. Com três lá atrás, os laterais, Rafinha e Filipe Luís, ficavam livres pra subir e dar amplitude. O Arão e o Gerson marcavam, ajudavam a sair com a bola e ainda chegavam ao ataque. O Everton Ribeiro e o Arrascaeta tinham liberdade pra aparecer entre as linhas, e às vezes o Arrascaeta até jogava de falso nove. E na frente, Bruno Henrique e Gabigol: os dois fizeram setenta e oito gols no ano.
 
-No Brasileirão, deu noventa pontos, o recorde da era dos pontos corridos com vinte clubes. Oitenta e seis gols.
+Agora, o jogo mais importante: a final da Libertadores, em Lima, contra o River Plate.
 
-E uma curiosidade do ano: o Flamengo começou com o Abel Braga e terminou com o Jorge Jesus. Foi com o Jesus que veio a final da Libertadores, em Lima. O Flamengo perdia do River por um a zero até os oitenta e nove minutos. Aí o Gabigol fez dois gols em três minutos. A virada ficou conhecida como o milagre de Jesus, e foi a primeira Libertadores do Flamengo desde mil novecentos e oitenta e um.
+O River começou num dois, três, três, dois, e esse desenho deu a eles o meio-campo. Aos catorze minutos, cruzamento do Ignacio Fernández e gol do Borré: um a zero. O River teve outras chances no primeiro tempo, e o Flamengo não conseguia sair jogando como queria. Foi pro intervalo perdendo.
+
+No segundo tempo, o River continuou por cima. Mas o Flamengo começou a achar espaço no contra-ataque, com o Gabigol e o Everton Ribeiro quase marcando. Mais ou menos aos sessenta e cinco minutos, o Jesus tirou o Gerson e colocou o Diego. E foi o Diego que passou a puxar os contra-ataques.
+
+Até que, aos oitenta e nove minutos, o jogo virou. O Arrascaeta roubou a bola do Pratto, no campo do Flamengo, e tocou pro Bruno Henrique. O Bruno Henrique foi pela esquerda, cortou pra dentro e devolveu pro Arrascaeta, que passou pro Gabigol empurrar pro gol. Um a um. Dois minutos depois, já nos acréscimos, o Diego lançou lá de trás, os dois zagueiros do River não alcançaram, e o Gabigol, de primeira, virou o jogo. Dois a um.
+
+O Jesus disse depois que não mudou a tática, mudou o jeito de atuar. E o gol de empate mostra isso: roubada de bola, velocidade e o time inteiro chegando junto.
+
+No Brasileirão, deu noventa pontos, o recorde da era dos pontos corridos com vinte clubes. Oitenta e seis gols. E aquela foi a segunda Libertadores do Flamengo, a primeira desde mil novecentos e oitenta e um.
 
 E pra você, quem foi o melhor jogador desse time? Comenta aí!
 
@@ -22,7 +30,7 @@ E pra você, quem foi o melhor jogador desse time? Comenta aí!
 - Brasileirão: pausa antes, voz firme.
 - Curiosidade: tom de quem conta uma história. "Perdia por um a zero até os oitenta e nove": devagar, tensão. "Dois gols em três minutos": acelera e marca. "Milagre de Jesus": sorrindo, com respeito. "Mil novecentos e oitenta e um": devagar, peso, pausa longa.
 - Pergunta final: direto com quem assiste, sorrindo. "Comenta aí" curto.
-- Duração estimada: 105 a 120 s.
+- A parte da final: vá devagar no 'um a zero', acelere no contra-ataque (roubou, tocou, foi pela esquerda, cortou pra dentro), pausa antes do 'um a um', e 'dois a um' com peso.\n- Duração estimada: 2 min 40 s a 3 min.
 
 ## Dados da temporada inteira (Wikipédia en, tabela de elenco; confere com a pt)
 - Jogos (titular + entrou do banco), todas as competições, ano todo: Diego Alves 62 (62 como titular; 23 jogos sem sofrer gol); César 12; Rodrigo Caio 60 (59 titular); Pablo Marí 30; Rhodolfo 13; Thuler 17. Laterais: Rafinha 29 (27 titular), Rodinei 27 (19 titular), Renê 48 (40 titular), Filipe Luís 23 (22 titular). Meio: Willian Arão 63 (61 titular), Gerson 35 (30 titular), Piris da Motta 40, Everton Ribeiro 61 (53 titular), Arrascaeta 52 (45 titular), Diego 43, Reinier 14. Ataque: Gabigol 59 (56 titular), Bruno Henrique 60 (53 titular), Vitinho 51 (19 titular, 32 vindo do banco), Berrío 22, Lincoln 17.
@@ -33,6 +41,14 @@ E pra você, quem foi o melhor jogador desse time? Comenta aí!
 - Final da Libertadores 2019, Lima, 23/11/2019: Flamengo 2 x 1 River Plate; River abriu aos 14 min (Borré); Gabigol aos 89' e 90+2'. Escalação: Diego Alves; Rafinha, Rodrigo Caio, Pablo Marí, Filipe Luís; Willian Arão, Gerson, Everton Ribeiro, Arrascaeta; Bruno Henrique, Gabigol. Segunda Libertadores do clube; a primeira foi em 1981.
 - Brasileirão 2019: 90 pontos (recorde da era dos pontos corridos com 20 clubes), 86 gols.
 - Tática: Arão recuando para formar linha de três com Pablo Marí e Rodrigo Caio e liberando os laterais (Goal Brasil descreve a ideia como parecida com a "Lavolpiana"; footballbh, jogo contra o Santos); Arão e Gerson marcando, qualificando a saída e chegando ao ataque (Flaresenha); Arrascaeta como "falso 9" em alguns jogos, aprovado por Jesus (Lance!); liberdade criativa para Arrascaeta, Éverton Ribeiro e Gabigol.
+
+## Fatos da final (Wikipédia en, 2019 Copa Libertadores final; análises de The Conventional Playmaker, Trivela, TNH1)
+- 23/11/2019, Estádio Monumental, Lima. Flamengo 2 x 1 River. Borré aos 14' (cruzamento de Ignacio Fernández); Gabigol aos 89' e 90+2'.
+- River abriu num 2-3-3-2 que dominou o meio. Chances do River no 1º tempo (Borré, De la Cruz aos 21', dois chutes de longe de Palacios). No início do 2º tempo, o River seguiu por cima; o Flamengo respondeu em contra-ataques (Gabigol e Éverton Ribeiro quase marcaram).
+- Diego entrou no lugar do Gerson (65' na ficha, 66' em outra fonte; a fala diz "mais ou menos aos sessenta e cinco") e puxou contra-ataques, inclusive aos 75' com Bruno Henrique e Gabigol.
+- 89': Arrascaeta roubou a bola do Pratto no campo do Flamengo, tocou para Bruno Henrique, que foi pela esquerda, cortou para dentro e passou para Arrascaeta; ele deu para Gabigol empurrar. 90+2': Diego lançou do campo de defesa, os dois zagueiros do River falharam e Gabigol fez de primeira (meia-bicicleta/"half volley" na fonte; a fala diz "de primeira").
+- Jesus disse que não houve mudança tática, e sim no jeito de atuar (TNH1). Há divergência entre as fontes sobre as substituições do River; ficaram fora da fala.
+- Expulsões depois do segundo gol: Palacios e Gabigol. Não entrou na fala.
 
 ## Cuidados
 - Os números são do ano inteiro e incluem o começo com o Abel Braga (Carioca, grupos da Libertadores). Isso aparece na fala ("começou com o Abel Braga e terminou com o Jorge Jesus"). Pablo Marí, Filipe Luís, Rafinha e Gerson chegaram no meio do ano, por isso os totais deles são menores.
