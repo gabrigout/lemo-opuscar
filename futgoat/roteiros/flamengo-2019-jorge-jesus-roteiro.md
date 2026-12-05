@@ -1,23 +1,27 @@
 # Prancheta · Como jogava o Flamengo de 2019, de Jorge Jesus (versão técnica, titulares por posição)
 
 ## Roteiro (texto corrido; a pesquisa de quem mais jogou serviu só para definir os titulares)
-Em dois mil e dezenove, o Flamengo foi campeão carioca, brasileiro e da Libertadores, e ainda chegou à final do Mundial. Mas como é que o time do Jorge Jesus jogava? E como essa tática funcionou no jogo mais importante do ano?
+Em dois mil e dezenove, o Flamengo foi campeão carioca, brasileiro e da Libertadores, e ainda chegou à final do Mundial. Mas como é que o time do Jorge Jesus jogava? E como essa tática funcionou no jogo mais importante do ano? Spoiler: teve emoção demais pra quem queria assistir tranquilo.
 
-Vamos posição por posição. No gol, Diego Alves. Na zaga, Rodrigo Caio e Pablo Marí. Nas laterais, Rafinha na direita e Filipe Luís na esquerda. No meio, dois volantes: Willian Arão e Gerson. À frente deles, dois meias: Everton Ribeiro e Arrascaeta. E no ataque, Bruno Henrique e Gabigol. Um quatro, quatro, dois.
+Vamos posição por posição. No gol, Diego Alves. Na zaga, Rodrigo Caio e Pablo Marí. Nas laterais, Rafinha na direita e Filipe Luís na esquerda. No meio, dois volantes: Willian Arão e Gerson. À frente deles, dois meias: Everton Ribeiro e Arrascaeta. E no ataque, Bruno Henrique e Gabigol. Um quatro, quatro, dois. Parece simples. Difícil era parar.
+
+E desses onze, quem foi o titular que mais jogou naquele ano? O Willian Arão: sessenta e três jogos, mais que qualquer um do time. O cara praticamente morava no gramado.
 
 Agora, como cada um jogava. Na saída de bola, o Arão recuava e entrava entre os dois zagueiros. Com três lá atrás, os laterais, Rafinha e Filipe Luís, ficavam livres pra subir e dar amplitude. O Arão e o Gerson marcavam, ajudavam a sair com a bola e ainda chegavam ao ataque. O Everton Ribeiro e o Arrascaeta tinham liberdade pra aparecer entre as linhas, e às vezes o Arrascaeta até jogava de falso nove. E na frente, Bruno Henrique e Gabigol: os dois fizeram setenta e oito gols no ano.
 
+Antes, dois números que explicam a confiança desse time. Na semifinal da Libertadores, cinco a zero no Grêmio, no Maracanã. E, entre agosto e dezembro, vinte e nove jogos sem perder, em todas as competições. Foi com esse embalo que o time chegou a Lima.
+
 Agora, o jogo mais importante: a final da Libertadores, em Lima, contra o River Plate.
 
-O River começou num dois, três, três, dois, e esse desenho deu a eles o meio-campo. Aos catorze minutos, cruzamento do Ignacio Fernández e gol do Borré: um a zero. O River teve outras chances no primeiro tempo, e o Flamengo não conseguia sair jogando como queria. Foi pro intervalo perdendo.
+O River começou num dois, três, três, dois, e esse desenho deu a eles o meio-campo. Aos catorze minutos, cruzamento do Ignacio Fernández e gol do Borré: um a zero. O River teve outras chances no primeiro tempo, e o Flamengo não conseguia sair jogando como queria. Foi pro intervalo perdendo, e o Brasil inteiro com a unha na boca.
 
 No segundo tempo, o River continuou por cima. Mas o Flamengo começou a achar espaço no contra-ataque, com o Gabigol e o Everton Ribeiro quase marcando. Mais ou menos aos sessenta e cinco minutos, o Jesus tirou o Gerson e colocou o Diego. E foi o Diego que passou a puxar os contra-ataques.
 
-Até que, aos oitenta e nove minutos, o jogo virou. O Arrascaeta roubou a bola do Pratto, no campo do Flamengo, e tocou pro Bruno Henrique. O Bruno Henrique foi pela esquerda, cortou pra dentro e devolveu pro Arrascaeta, que passou pro Gabigol empurrar pro gol. Um a um. Dois minutos depois, já nos acréscimos, o Diego lançou lá de trás, os dois zagueiros do River não alcançaram, e o Gabigol, de primeira, virou o jogo. Dois a um.
+Até que, aos oitenta e nove minutos, o jogo virou. O Arrascaeta roubou a bola do Pratto, no campo do Flamengo, e tocou pro Bruno Henrique. O Bruno Henrique foi pela esquerda, cortou pra dentro e devolveu pro Arrascaeta, que passou pro Gabigol empurrar pro gol. Um a um. O Flamengo levou oitenta e nove minutos pra decidir jogar. Dois minutos depois, já nos acréscimos, o Diego lançou lá de trás, os dois zagueiros do River não alcançaram, e o Gabigol, de primeira, virou o jogo. Dois a um.
 
 O Jesus disse depois que não mudou a tática, mudou o jeito de atuar. E o gol de empate mostra isso: roubada de bola, velocidade e o time inteiro chegando junto.
 
-No Brasileirão, deu noventa pontos, o recorde da era dos pontos corridos com vinte clubes. Oitenta e seis gols. E aquela foi a segunda Libertadores do Flamengo, a primeira desde mil novecentos e oitenta e um.
+No Brasileirão, deu noventa pontos, o recorde da era dos pontos corridos com vinte clubes. Oitenta e seis gols. E aquela foi, sem exagero, a segunda Libertadores do Flamengo, a primeira desde mil novecentos e oitenta e um.
 
 E pra você, quem foi o melhor jogador desse time? Comenta aí!
 
@@ -49,6 +53,12 @@ E pra você, quem foi o melhor jogador desse time? Comenta aí!
 - 89': Arrascaeta roubou a bola do Pratto no campo do Flamengo, tocou para Bruno Henrique, que foi pela esquerda, cortou para dentro e passou para Arrascaeta; ele deu para Gabigol empurrar. 90+2': Diego lançou do campo de defesa, os dois zagueiros do River falharam e Gabigol fez de primeira (meia-bicicleta/"half volley" na fonte; a fala diz "de primeira").
 - Jesus disse que não houve mudança tática, e sim no jeito de atuar (TNH1). Há divergência entre as fontes sobre as substituições do River; ficaram fora da fala.
 - Expulsões depois do segundo gol: Palacios e Gabigol. Não entrou na fala.
+
+## Fatos novos (Wikipédia en, recordes da temporada)
+- Willian Arão: 63 jogos no ano, o maior número do elenco (ogol dá 64; por isso vale dizer "sessenta e três" só se aceitar a Wikipédia como fonte, ou trocar por "mais de sessenta").
+- 5 a 0 no Grêmio, Libertadores (semifinal, volta), Maracanã, 23/10/2019.
+- Invicto por 29 jogos seguidos em todas as competições, de 10/8 a 5/12/2019 (23 no Brasileirão).
+- Piadas: leves e sobre o próprio Flamengo ("morava no gramado", "levou oitenta e nove minutos pra decidir jogar", "unha na boca"). Sem zoar rival ou torcida.
 
 ## Cuidados
 - Os números são do ano inteiro e incluem o começo com o Abel Braga (Carioca, grupos da Libertadores). Isso aparece na fala ("começou com o Abel Braga e terminou com o Jorge Jesus"). Pablo Marí, Filipe Luís, Rafinha e Gerson chegaram no meio do ano, por isso os totais deles são menores.
