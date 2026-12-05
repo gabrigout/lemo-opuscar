@@ -1,19 +1,11 @@
-# Prancheta · Como jogava o Flamengo de 2019, de Jorge Jesus (versão técnica, com os números do ano inteiro)
+# Prancheta · Como jogava o Flamengo de 2019, de Jorge Jesus (versão técnica, titulares por posição)
 
-## Roteiro (texto corrido, sem numeração, para gravar ou colar no gerador de voz)
-Em dois mil e dezenove, o Flamengo foi campeão carioca, brasileiro e da Libertadores, e ainda chegou à final do Mundial. Mas como é que esse time jogava? Eu olhei o ano inteiro: setenta e seis jogos. E, posição por posição, quem mais jogou.
+## Roteiro (texto corrido, sem números de jogos; a pesquisa de quem mais jogou serviu só para definir os titulares)
+Em dois mil e dezenove, o Flamengo foi campeão carioca, brasileiro e da Libertadores, e ainda chegou à final do Mundial. Mas como é que o time do Jorge Jesus jogava?
 
-No gol, Diego Alves. Foi titular nos sessenta e dois jogos dele, e ficou vinte e três vezes sem tomar gol.
+Vamos posição por posição. No gol, Diego Alves. Na zaga, Rodrigo Caio e Pablo Marí. Nas laterais, Rafinha na direita e Filipe Luís na esquerda. No meio, dois volantes: Willian Arão e Gerson. À frente deles, dois meias: Everton Ribeiro e Arrascaeta. E no ataque, Bruno Henrique e Gabigol. Um quatro, quatro, dois.
 
-Na zaga, Rodrigo Caio: sessenta jogos. O Pablo Marí chegou no meio do ano e fez trinta, mas jogou a final ao lado dele.
-
-Nas laterais, na direita o Rafinha, vinte e nove jogos, com o Rodinei de reserva. Na esquerda, o Renê jogou mais, quarenta e oito, mas o Filipe Luís, que chegou no meio do ano, jogou a final.
-
-No meio, o Willian Arão: sessenta e três jogos, ninguém jogou mais. Ao lado dele, o Gerson, trinta e cinco. E à frente, os meias: Everton Ribeiro, sessenta e um jogos, e Arrascaeta, cinquenta e dois.
-
-No ataque, Bruno Henrique e Gabigol: cerca de sessenta jogos cada. Juntos, setenta e oito gols. Gabigol com quarenta e três, Bruno Henrique com trinta e cinco.
-
-E como eles jogavam? Primeiro, a saída de bola. O Arão recuava e entrava entre os zagueiros. Com três lá atrás, os laterais ficavam livres pra subir. Segundo, o meio. O Arão e o Gerson marcavam, ajudavam a sair com a bola e ainda chegavam ao ataque. Terceiro, a frente. O Arrascaeta e o Everton Ribeiro tinham liberdade pra se movimentar, e às vezes o Arrascaeta até jogava de falso nove.
+Agora, como cada um jogava. Na saída de bola, o Arão recuava e entrava entre os dois zagueiros. Com três lá atrás, os laterais, Rafinha e Filipe Luís, ficavam livres pra subir e dar amplitude. O Arão e o Gerson marcavam, ajudavam a sair com a bola e ainda chegavam ao ataque. O Everton Ribeiro e o Arrascaeta tinham liberdade pra trocar de lado e aparecer entre as linhas, e às vezes o Arrascaeta até jogava de falso nove. E na frente, Bruno Henrique e Gabigol: um em movimento, o outro dentro da área. Os dois fizeram setenta e oito gols no ano.
 
 No Brasileirão, deu noventa pontos, o recorde da era dos pontos corridos com vinte clubes. Oitenta e seis gols.
 
