@@ -1,8 +1,10 @@
-[confident] Em dois mil e dezenove, o Flamengo foi campeão carioca, brasileiro e da Libertadores, e ainda chegou à final do Mundial.
+[confident] Vinte e nove jogos sem perder. Uma Libertadores decidida aos oitenta e nove minutos.
 
-[curious] Mas como é que o time do Jorge Jesus jogava? E como essa tática funcionou no jogo mais importante do ano?
+[curious] Como é que o Flamengo de dois mil e dezenove jogava?
 
-[smiling] Spoiler: teve emoção demais pra quem queria assistir tranquilo.
+[smiling] Fala, torcedor! Eu sou o Goat, e esse é o Futgoat, o melhor do futebol. Hoje a gente abre a prancheta do time do Jorge Jesus. Spoiler: teve emoção demais pra quem queria assistir tranquilo.
+
+[calm] Em dois mil e dezenove, o Flamengo foi campeão carioca, brasileiro e da Libertadores, e ainda chegou à final do Mundial. E como essa tática funcionou no jogo mais importante do ano? A gente vai ver.
 
 [calm] Vamos posição por posição. No gol, Diego Alves. Na zaga, Rodrigo Caio e Pablo Marí. Nas laterais, Rafinha na direita e Filipe Luís na esquerda. No meio, dois volantes: Willian Arão e Gerson. À frente deles, dois meias: Everton Ribeiro e Arrascaeta. E no ataque, Bruno Henrique e Gabigol.
 
@@ -12,7 +14,7 @@ Um quatro, quatro, dois. [smiling] Parece simples. Difícil era parar.
 
 [calm] Agora, como cada um jogava. Na saída de bola, o Arão recuava e entrava entre os dois zagueiros. Com três lá atrás, os laterais, Rafinha e Filipe Luís, ficavam livres pra subir e dar amplitude. O Arão e o Gerson marcavam, ajudavam a sair com a bola e ainda chegavam ao ataque. O Everton Ribeiro e o Arrascaeta tinham liberdade pra aparecer entre as linhas, e às vezes o Arrascaeta até jogava de falso nove. E na frente, Bruno Henrique e Gabigol: os dois fizeram setenta e oito gols no ano.
 
-[proud] Antes, dois números que explicam a confiança desse time. Na semifinal da Libertadores, cinco a zero no Grêmio, no Maracanã. E, entre agosto e dezembro, vinte e nove jogos sem perder, em todas as competições. Foi com esse embalo que o time chegou a Lima.
+[proud] Antes, um número que explica a confiança desse time. Na semifinal da Libertadores, cinco a zero no Grêmio, no Maracanã. Esse foi o embalo, junto com a invencibilidade, que levou o time até Lima.
 
 [serious] Agora, o jogo mais importante: a final da Libertadores, em Lima, contra o River Plate.
 
