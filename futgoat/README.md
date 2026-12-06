@@ -28,7 +28,7 @@ Este dossiê foi escrito em 26/11/2026 para o Claude Code reconstruir o contexto
 | Aparição do bode | pequeno perto da borda esquerda; **cresce com destaque quando fala**. Três níveis: busto, meio corpo (braços/gestos), corpo inteiro (ações) |
 | Quadros | Seg **Prancheta** (tática) · Ter **Lendas** (histórias) · Qua **GOAT** (rankings) · Qui **Curiosidade rápida** · Sex **Resumo da semana** · Sáb Desafio e Dom Pré-jogo (opcionais). Começar por Seg/Ter/Qua |
 | Plataformas | TikTok e Instagram Reels. Perfil **novo** (não reaproveitar o canal "Por Trás do Mundo") |
-| Regras | sem imagem de transmissão, escudos, camisas oficiais ou rosto de jogador real; fatos com fonte; nada de número inventado; sem hashtag com nome do canal; sem vinheta no início, só 1,2 s no fim |
+| Regras | sem imagem de transmissão, escudos ou camisas oficiais; fotos de jogadores permitidas (de preferência com licença livre, Wikimedia Commons, com crédito na descrição); fatos com fonte; nada de número inventado; sem hashtag com nome do canal; sem vinheta no início, só 1,2 s no fim |
 
 Veja `PLANO.md` para a grade completa de quadros e estilos sugeridos por dia.
 
