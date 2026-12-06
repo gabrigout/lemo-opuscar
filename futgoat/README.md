@@ -36,7 +36,7 @@ Veja `PLANO.md` para a grade completa de quadros e estilos sugeridos por dia.
 - Paleta: preto quente `#111111` · dourado `#D4A537` · creme `#F2E9D8` · bronze `#8A5A12` · grafite `#2A2A2E` / cinza `#3A3A3C`. **Sem verde, sem branco puro.**
 - Fontes: **Anton** (títulos, números) e **Archivo Black** (legendas) em `identidade/fonts/`.
 - Linhas finas: marcações do campo 0,07 m, discos R = comprimento/40, setas finas, zonas com anel. Há um estilo próprio já pronto em `estilo-campo/` (cópia do estilo do usuário `~/lemo-my-styles/futgoat-campo/`, "Futgoat Pitch 3D", base Three.js, motor `demo/engine/campo.js`).
-- Zona segura: nada abaixo de y≈1440 nem a menos de 180 px da borda direita; título/legenda entre y≈390 e 1530 para sobreviver ao corte 3:4 do grid do Instagram. Hook nos primeiros 1,5–3 s. Duração 30–60 s.
+- Zona segura: nada abaixo de y≈1440 nem a menos de 180 px da borda direita; título/legenda entre y≈390 e 1530 para sobreviver ao corte 3:4 do grid do Instagram. Hook nos primeiros 1,5–3 s. Duração: 60 s a 2 min no máximo (exceção única: Flamengo 2019, ~3 min).
 - Entrega por vídeo: mp4, `.srt`, capa **separada** (template em `identidade/capa/`, parâmetros `?tag=&l1=&l2=`), legenda de postagem com SEO para TikTok e para Instagram (texto copiável, sem hashtag com nome do canal).
 
 ## 4. O que já existe nesta pasta

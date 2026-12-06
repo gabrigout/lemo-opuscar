@@ -14,7 +14,7 @@ Regra fixa: todo vídeo tem no mínimo 60 segundos, podendo ser mais. Nenhum ví
    - Resultado: 10 a 15 s, com fato checado
    - Fecho: 5 a 8 s, com pergunta específica (nada de "o que você achou?")
    - Total: mais de 60 s
-7. **Revisar antes de render:** fatos com fonte, linguagem didática, clube fora do rodízio recente, duração acima de 1 minuto. Roteiro aprovado pelo dono antes de qualquer render.
+7. **Revisar antes de render:** fatos com fonte, linguagem didática, clube fora do rodízio recente, duração entre 1 e 2 minutos (2 min é o teto; roteiro de ~300 palavras faladas). Roteiro aprovado pelo dono antes de qualquer render.
 
 ## O que pesquisar, em ordem
 - Time da semana (regra de rodízio).
@@ -40,7 +40,7 @@ Mesmo processo da Prancheta, com estas diferenças:
 - Eu tiro o fundo, desfoco o fundo e deixo o jogador em destaque.
 - Títulos e datas sempre checados em fonte.
 - O mesmo jogador não volta em menos de dois meses, e o clube também tem rodízio.
-- Duração mínima de 60 s, podendo ser mais. Divisão de tempo: gancho de 10 a 15 s, quem era de 20 a 25 s, história ou momento de 20 a 25 s, o que ganhou de 10 a 15 s, fecho de 5 a 8 s.
+- Duração de 60 s a 2 min no máximo (o Flamengo 2019, com ~3 min, foi exceção única). Divisão de tempo: gancho de 10 a 15 s, quem era de 20 a 25 s, história ou momento de 20 a 25 s, o que ganhou de 10 a 15 s, fecho de 5 a 8 s.
 
 ---
 
