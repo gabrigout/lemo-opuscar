@@ -12,8 +12,11 @@ DADOS, INI, FIM, SAIDA = sys.argv[1:5]
 
 # ---------- decisões fixas da edição (não mudar depois de ver quem se beneficia) ----------
 EXCLUIDAS = ("Friendl",)  # amistosos de clube e de seleção
-SUPERCOPAS = {"UEFA Super Cup": (28, 1.36), "Community Shield": (18, 1.20), "Super Cup": (18, 1.20),
-              "Trophée des Champions": (18, 1.20), "Supercopa de España": (18, 1.20), "Supercoppa": (18, 1.20)}
+# Supercopas: decisão do dono do quadro (06/12/2026), relevância pequena demais. Não valem título (C2)
+# e o jogo conta como partida normal no C1 (sem multiplicador de final). Vale para todos os jogadores.
+SUPERCOPAS = ("UEFA Super Cup", "Community Shield", "Super Cup", "Trophée des Champions", "Supercopa de España", "Supercoppa")
+# Valor das competições para o C2 (definido antes de saber quem ganha). Supercopas não entram.
+VALOR_COMPETICAO = {}
 COPAS_MATA_MATA = ("DFB Pokal", "EFL Cup", "Coppa Italia", "Copa del Rey", "Coupe de France", "FA Cup")
 QUALIF_MATA_MATA = ("Qualification",)  # preliminares europeias em mata-mata (não seleções)
 CLASSICOS = [("Barcelona", "Real Madrid"), ("Real Madrid", "Atlético Madrid"), ("Barcelona", "Espanyol"),
@@ -86,9 +89,8 @@ def classico(a, b):
 
 def classificar(m):
     lg, opp, me = m["leagueName"], m["opponentTeamName"], m["teamName"]
-    for k, (v, mult) in SUPERCOPAS.items():
-        if lg == k or lg.startswith(k):
-            return "decisiva", mult, f"final de {lg}"
+    if any(lg == k or lg.startswith(k) for k in SUPERCOPAS):
+        return "normal", 1.00, "supercopa (conta como jogo normal)"
     if lg in COPAS_MATA_MATA:
         return "decisiva", (1.10 if opp in FORTES else 1.00), "mata-mata de copa nacional"
     if any(q in lg for q in QUALIF_MATA_MATA) and "Nations" not in lg and "Africa" not in lg and "World Cup" not in lg:
@@ -146,9 +148,9 @@ def c2(d, jogos_todos):
                 if not ("2026/2027" in s or s.strip() == "2027"):
                     continue
                 nome = tt["leagueName"]
-                if nome not in SUPERCOPAS:
-                    continue  # só entram competições oficiais com valor definido
-                V = SUPERCOPAS[nome][0]
+                if nome not in VALOR_COMPETICAO:
+                    continue  # supercopas e competições sem valor definido não pontuam
+                V = VALOR_COMPETICAO[nome]
                 R = 1.0 if s in tt["seasonsWon"] else 0.25
                 jg = [m for m in jogos_todos if m["leagueName"] == nome and m["teamName"] == t["teamName"]]
                 mins = sum(m.get("minutesPlayed") or 0 for m in jg)

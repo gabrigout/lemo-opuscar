@@ -51,8 +51,8 @@ O multiplicador vem do contexto, nunca da atuação. Registrar a justificativa.
 
 ## 4. C2 — Títulos do time (25%)
 
-- Todas as competições oficiais de clubes e seleções principais, inclusive supercopas.
-- Valor da competição Vᵢ (0–100), definido antes: prestígio 30%, qualidade dos participantes 30%, estrutura e competitividade 25%, relevância no calendário 15%. Faixas: 90–100 elite mundial; 75–89 grande nacional/continental; 55–74 grande relevância; 30–54 outras profissionais importantes; 10–29 menor expressão e supercopas. Não mudar depois de saber quem ganhou.
+- Todas as competições oficiais de clubes e seleções principais, **menos as supercopas** (decisão de 06/12/2026, ver Registro de alterações).
+- Valor da competição Vᵢ (0–100), definido antes: prestígio 30%, qualidade dos participantes 30%, estrutura e competitividade 25%, relevância no calendário 15%. Faixas: 90–100 elite mundial; 75–89 grande nacional/continental; 55–74 grande relevância; 30–54 outras profissionais importantes; 10–29 menor expressão. Não mudar depois de saber quem ganhou.
 - Resultado Rᵢ: campeão 1,00; vice 0,25; demais 0.
 - Dificuldade Dᵢ: 0,95 / 1,00 / 1,05 / 1,10.
 - Participação: Q = 0,60·(fração de minutos) + 0,40·(fração de partidas); Pᵢ = Q^1,2.
@@ -144,3 +144,7 @@ O histórico de cada edição fica em `futgoat/bola-de-ouro/historico/AAAA-MM-DD
 Nunca inventar estatística, nota de partida, título ou participação. Nunca usar popularidade. Nunca favorecer clube ou posição. Nunca punir derrota automaticamente. Nunca confundir falta de dado com desempenho ruim. Nunca contar duas vezes. Nunca mudar peso por candidato. Sempre justificar, citar fonte, separar fato, estimativa e opinião, preservar histórico e sinalizar incerteza.
 
 **Princípio final:** vence a temporada mais completa e extraordinária, não o mais famoso, o maior artilheiro ou o campeão mais recente.
+
+## Registro de alterações
+
+- **06/12/2026 — Supercopas fora.** Decisão do dono do quadro: a relevância é pequena demais. Supercopa da Europa, Community Shield, Supercopa da Alemanha, Supercopa da França, Supercopa da Espanha e Supercopa da Itália não valem título no C2, e o jogo conta como partida normal no C1 (sem multiplicador de final). Motivo verificado na edição 1: por serem os únicos títulos decididos até dezembro, as supercopas davam de 13 a 31 pontos de C2 (até 8 pontos na nota geral) e decidiam o topo do ranking. Recalculado para todos os 42 candidatos. Pesos inalterados.

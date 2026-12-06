@@ -1,5 +1,6 @@
 {
  "data_atualizacao": "2026-12-06",
+ "revisao": 2,
  "periodo": [
   "2026-08-01",
   "2026-12-06"
@@ -12,6 +13,9 @@
   "C4": 0.15,
   "C5": 0.05
  },
+ "regras_da_edicao": [
+  "supercopas não valem título (C2) e contam como jogo normal no C1"
+ ],
  "fonte_principal": "FotMob (dados Opta), consulta 2026-12-06",
  "times_fortes": [
   "Arsenal",
@@ -290,1915 +294,6 @@
  "candidatos": [
   {
    "posicao": 1,
-   "id_fotmob": 1029063,
-   "nome": "Michael Olise",
-   "time": "Bayern München",
-   "funcao": "ponta",
-   "C1": 85.5,
-   "C2": 20.15,
-   "C3": 93.61,
-   "C4": 79.67,
-   "C5": 100.0,
-   "RB": 70.64,
-   "confianca": "baixa",
-   "provisorio": true,
-   "lesao": null,
-   "retorno_previsto": null,
-   "vermelhos_a_conferir": [
-    "2026-10-13 Bayern München x Viking (Champions League)"
-   ],
-   "jogos_avaliados": 24,
-   "minutos": 1855,
-   "gols": 19,
-   "assistencias": 9,
-   "detalhe": {
-    "c1": {
-     "A": 83.86850477200424,
-     "D": 87.38279569892472,
-     "n": 10.333333333333334,
-     "D_ajustado": 86.59208024036761,
-     "jogos_normais": 12,
-     "jogos_imp_dec": 12
-    },
-    "c2": {
-     "S": 18.0,
-     "conquistas": [
-      {
-       "competicao": "Super Cup",
-       "time": "Bayern München",
-       "resultado": "campeão",
-       "V": 18,
-       "R": 1.0,
-       "D": 1.0,
-       "minutos": 90,
-       "Q": 1.0,
-       "P": 1.0,
-       "S": 18.0
-      }
-     ]
-    },
-    "c3": {
-     "semanas": 15,
-     "media_semanal": 85.9264603587057,
-     "desvio": 6.3493374289352955,
-     "E": 84.12665642766176,
-     "F": 98.14385150812065,
-     "pior_sequencia_abaixo_65": 0,
-     "Q": 100
-    },
-    "c4": {
-     "liga": "Bundesliga",
-     "minutos_liga": 881,
-     "bruta": 80.31255707762557,
-     "R": 0.9788888888888889,
-     "familias": {
-      "gols": 94.6,
-      "dribles": 58.3,
-      "criacao": 88.8,
-      "cruzamentos": 89.3,
-      "eficiencia": 78.2,
-      "pressao_def": 67.7,
-      "retencao": 79.9
-     },
-     "ausentes": []
-    }
-   },
-   "jogos": [
-    {
-     "data": "2026-12-04",
-     "comp": "Bundesliga",
-     "adv": "Paderborn",
-     "placar": "1-0",
-     "min": 89,
-     "nota": 89.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-12-01",
-     "comp": "DFB Pokal",
-     "adv": "Hertha BSC",
-     "placar": "6-1",
-     "min": 90,
-     "nota": 94.0,
-     "tipo": "decisiva",
-     "mult": 1.0,
-     "motivo": "mata-mata de copa nacional"
-    },
-    {
-     "data": "2026-11-20",
-     "comp": "Bundesliga",
-     "adv": "1. FC Köln",
-     "placar": "1-1",
-     "min": 45,
-     "nota": 67.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-15",
-     "comp": "UEFA Nations League A",
-     "adv": "Turkiye",
-     "placar": "2-1",
-     "min": 85,
-     "nota": 74.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-12",
-     "comp": "UEFA Nations League A",
-     "adv": "Italy",
-     "placar": "3-1",
-     "min": 90,
-     "nota": 80.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "seleção de elite"
-    },
-    {
-     "data": "2026-11-07",
-     "comp": "Bundesliga",
-     "adv": "Mainz 05",
-     "placar": "1-2",
-     "min": 90,
-     "nota": 85.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-03",
-     "comp": "Champions League",
-     "adv": "Atlético Madrid",
-     "placar": "0-2",
-     "min": 90,
-     "nota": 83.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-10-31",
-     "comp": "Bundesliga",
-     "adv": "Borussia Dortmund",
-     "placar": "2-2",
-     "min": 84,
-     "nota": 72.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "clássico"
-    },
-    {
-     "data": "2026-10-28",
-     "comp": "DFB Pokal",
-     "adv": "Magdeburg",
-     "placar": "6-1",
-     "min": 68,
-     "nota": 93.0,
-     "tipo": "decisiva",
-     "mult": 1.0,
-     "motivo": "mata-mata de copa nacional"
-    },
-    {
-     "data": "2026-10-25",
-     "comp": "Bundesliga",
-     "adv": "Freiburg",
-     "placar": "1-3",
-     "min": 90,
-     "nota": 90.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-10-17",
-     "comp": "Bundesliga",
-     "adv": "RB Leipzig",
-     "placar": "6-1",
-     "min": 90,
-     "nota": 91.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-10-13",
-     "comp": "Champions League",
-     "adv": "Viking",
-     "placar": "3-3",
-     "min": 73,
-     "nota": 68.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-10-10",
-     "comp": "Bundesliga",
-     "adv": "Augsburg",
-     "placar": "2-2",
-     "min": 90,
-     "nota": 83.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-10-05",
-     "comp": "UEFA Nations League A",
-     "adv": "Belgium",
-     "placar": "4-1",
-     "min": 30,
-     "nota": 92.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "seleção de elite"
-    },
-    {
-     "data": "2026-10-02",
-     "comp": "UEFA Nations League A",
-     "adv": "Italy",
-     "placar": "1-1",
-     "min": 90,
-     "nota": 88.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "seleção de elite"
-    },
-    {
-     "data": "2026-09-28",
-     "comp": "UEFA Nations League A",
-     "adv": "Belgium",
-     "placar": "0-1",
-     "min": 13,
-     "nota": 74.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "seleção de elite"
-    },
-    {
-     "data": "2026-09-25",
-     "comp": "UEFA Nations League A",
-     "adv": "Turkiye",
-     "placar": "0-1",
-     "min": 78,
-     "nota": 84.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-18",
-     "comp": "Bundesliga",
-     "adv": "Union Berlin",
-     "placar": "7-0",
-     "min": 90,
-     "nota": 99.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-13",
-     "comp": "Bundesliga",
-     "adv": "Elversberg",
-     "placar": "1-2",
-     "min": 90,
-     "nota": 84.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-10",
-     "comp": "Champions League",
-     "adv": "Bodø/Glimt",
-     "placar": "5-0",
-     "min": 90,
-     "nota": 97.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-05",
-     "comp": "Bundesliga",
-     "adv": "Schalke 04",
-     "placar": "0-0",
-     "min": 33,
-     "nota": 72.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-02",
-     "comp": "DFB Pokal",
-     "adv": "VfL Osnabrück",
-     "placar": "1-4",
-     "min": 87,
-     "nota": 92.0,
-     "tipo": "decisiva",
-     "mult": 1.0,
-     "motivo": "mata-mata de copa nacional"
-    },
-    {
-     "data": "2026-08-28",
-     "comp": "Bundesliga",
-     "adv": "VfB Stuttgart",
-     "placar": "5-1",
-     "min": 90,
-     "nota": 85.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-08-22",
-     "comp": "Super Cup",
-     "adv": "Borussia Dortmund",
-     "placar": "1-2",
-     "min": 90,
-     "nota": 91.0,
-     "tipo": "decisiva",
-     "mult": 1.2,
-     "motivo": "final de Super Cup"
-    }
-   ]
-  },
-  {
-   "posicao": 2,
-   "id_fotmob": 1061249,
-   "nome": "Vítinha",
-   "time": "Paris Saint-Germain",
-   "funcao": "meio_central",
-   "C1": 76.74,
-   "C2": 31.27,
-   "C3": 88.41,
-   "C4": 75.44,
-   "C5": 100.0,
-   "RB": 68.67,
-   "confianca": "baixa",
-   "provisorio": true,
-   "lesao": null,
-   "retorno_previsto": null,
-   "vermelhos_a_conferir": [],
-   "jogos_avaliados": 24,
-   "minutos": 1898,
-   "gols": 4,
-   "assistencias": 2,
-   "detalhe": {
-    "c1": {
-     "A": 75.19485294117646,
-     "D": 78.57322175732217,
-     "n": 9.56,
-     "D_ajustado": 77.76628653053578,
-     "jogos_normais": 15,
-     "jogos_imp_dec": 9
-    },
-    "c2": {
-     "S": 30,
-     "conquistas": [
-      {
-       "competicao": "Trophée des Champions",
-       "time": "Paris Saint-Germain",
-       "resultado": "vice",
-       "V": 18,
-       "R": 0.25,
-       "D": 1.0,
-       "minutos": 90,
-       "Q": 1.0,
-       "P": 1.0,
-       "S": 4.5
-      },
-      {
-       "competicao": "UEFA Super Cup",
-       "time": "Paris Saint-Germain",
-       "resultado": "campeão",
-       "V": 28,
-       "R": 1.0,
-       "D": 1.0,
-       "minutos": 90,
-       "Q": 1.0,
-       "P": 1.0,
-       "S": 28.0
-      }
-     ]
-    },
-    "c3": {
-     "semanas": 17,
-     "media_semanal": 76.62696775437182,
-     "desvio": 6.35787543347791,
-     "E": 84.10531141630523,
-     "F": 86.60980810234541,
-     "pior_sequencia_abaixo_65": 1,
-     "Q": 100
-    },
-    "c4": {
-     "liga": "Ligue 1",
-     "minutos_liga": 829,
-     "bruta": 77.6175105485232,
-     "R": 0.9211111111111111,
-     "familias": {
-      "progressao": 84.6,
-      "criacao": 82.3,
-      "retencao": 91.1,
-      "pressao_def": 44.5,
-      "part_of": 64.2,
-      "eficiencia": 86.7
-     },
-     "ausentes": []
-    }
-   },
-   "jogos": [
-    {
-     "data": "2026-12-04",
-     "comp": "Ligue 1",
-     "adv": "Toulouse",
-     "placar": "0-2",
-     "min": 73,
-     "nota": 78.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-28",
-     "comp": "Ligue 1",
-     "adv": "Lorient",
-     "placar": "2-0",
-     "min": 80,
-     "nota": 78.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-25",
-     "comp": "Champions League",
-     "adv": "Roma",
-     "placar": "2-2",
-     "min": 90,
-     "nota": 74.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-11-17",
-     "comp": "UEFA Nations League A",
-     "adv": "Wales",
-     "placar": "2-3",
-     "min": 71,
-     "nota": 66.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-14",
-     "comp": "UEFA Nations League A",
-     "adv": "Denmark",
-     "placar": "1-4",
-     "min": 83,
-     "nota": 64.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-07",
-     "comp": "Ligue 1",
-     "adv": "Troyes",
-     "placar": "1-0",
-     "min": 90,
-     "nota": 79.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-03",
-     "comp": "Champions League",
-     "adv": "Villarreal",
-     "placar": "0-6",
-     "min": 74,
-     "nota": 82.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-10-26",
-     "comp": "Ligue 1",
-     "adv": "Lyon",
-     "placar": "2-0",
-     "min": 90,
-     "nota": 80.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-10-20",
-     "comp": "Champions League",
-     "adv": "Barcelona",
-     "placar": "4-2",
-     "min": 90,
-     "nota": 78.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-10-17",
-     "comp": "Ligue 1",
-     "adv": "Strasbourg",
-     "placar": "1-3",
-     "min": 36,
-     "nota": 69.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-10-14",
-     "comp": "Champions League",
-     "adv": "Manchester City",
-     "placar": "2-4",
-     "min": 90,
-     "nota": 86.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-10-10",
-     "comp": "Ligue 1",
-     "adv": "Le Mans",
-     "placar": "3-1",
-     "min": 31,
-     "nota": 67.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-10-04",
-     "comp": "UEFA Nations League A",
-     "adv": "Norway",
-     "placar": "2-1",
-     "min": 86,
-     "nota": 80.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-10-01",
-     "comp": "UEFA Nations League A",
-     "adv": "Denmark",
-     "placar": "2-4",
-     "min": 90,
-     "nota": 82.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-27",
-     "comp": "UEFA Nations League A",
-     "adv": "Norway",
-     "placar": "1-2",
-     "min": 35,
-     "nota": 64.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-24",
-     "comp": "UEFA Nations League A",
-     "adv": "Wales",
-     "placar": "1-0",
-     "min": 90,
-     "nota": 74.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-20",
-     "comp": "Ligue 1",
-     "adv": "Marseille",
-     "placar": "1-2",
-     "min": 90,
-     "nota": 83.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "clássico"
-    },
-    {
-     "data": "2026-09-13",
-     "comp": "Ligue 1",
-     "adv": "Brest",
-     "placar": "0-1",
-     "min": 90,
-     "nota": 78.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-09",
-     "comp": "Champions League",
-     "adv": "Slovan Bratislava",
-     "placar": "6-1",
-     "min": 90,
-     "nota": 80.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-04",
-     "comp": "Ligue 1",
-     "adv": "Monaco",
-     "placar": "1-2",
-     "min": 90,
-     "nota": 77.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-08-28",
-     "comp": "Ligue 1",
-     "adv": "Lille",
-     "placar": "2-2",
-     "min": 90,
-     "nota": 89.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-08-23",
-     "comp": "Ligue 1",
-     "adv": "Rennes",
-     "placar": "2-2",
-     "min": 69,
-     "nota": 69.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-08-16",
-     "comp": "Trophée des Champions",
-     "adv": "Lens",
-     "placar": "1-0",
-     "min": 90,
-     "nota": 73.0,
-     "tipo": "decisiva",
-     "mult": 1.2,
-     "motivo": "final de Trophée des Champions"
-    },
-    {
-     "data": "2026-08-12",
-     "comp": "UEFA Super Cup",
-     "adv": "Aston Villa",
-     "placar": "2-1",
-     "min": 90,
-     "nota": 71.0,
-     "tipo": "decisiva",
-     "mult": 1.36,
-     "motivo": "final de UEFA Super Cup"
-    }
-   ]
-  },
-  {
-   "posicao": 3,
-   "id_fotmob": 1339208,
-   "nome": "Désiré Doué",
-   "time": "Paris Saint-Germain",
-   "funcao": "ponta",
-   "C1": 78.33,
-   "C2": 31.27,
-   "C3": 88.44,
-   "C4": 68.5,
-   "C5": 100.0,
-   "RB": 68.2,
-   "confianca": "baixa",
-   "provisorio": true,
-   "lesao": "Cruciate ligament injury",
-   "retorno_previsto": "Out for season",
-   "vermelhos_a_conferir": [],
-   "jogos_avaliados": 20,
-   "minutos": 1257,
-   "gols": 7,
-   "assistencias": 6,
-   "detalhe": {
-    "c1": {
-     "A": 76.36855036855037,
-     "D": 80.61628786194012,
-     "n": 9.992444444444445,
-     "D_ajustado": 79.63547070049994,
-     "jogos_normais": 8,
-     "jogos_imp_dec": 12
-    },
-    "c2": {
-     "S": 30,
-     "conquistas": [
-      {
-       "competicao": "Trophée des Champions",
-       "time": "Paris Saint-Germain",
-       "resultado": "vice",
-       "V": 18,
-       "R": 0.25,
-       "D": 1.0,
-       "minutos": 90,
-       "Q": 1.0,
-       "P": 1.0,
-       "S": 4.5
-      },
-      {
-       "competicao": "UEFA Super Cup",
-       "time": "Paris Saint-Germain",
-       "resultado": "campeão",
-       "V": 28,
-       "R": 1.0,
-       "D": 1.0,
-       "minutos": 87,
-       "Q": 0.98,
-       "P": 0.976,
-       "S": 27.329351233243813
-      }
-     ]
-    },
-    "c3": {
-     "semanas": 15,
-     "media_semanal": 78.15241728723544,
-     "desvio": 7.26562156645393,
-     "E": 81.83594608386517,
-     "F": 88.43915343915344,
-     "pior_sequencia_abaixo_65": 1,
-     "Q": 100
-    },
-    "c4": {
-     "liga": "Ligue 1",
-     "minutos_liga": 570,
-     "bruta": 79.21196078431372,
-     "R": 0.6333333333333333,
-     "familias": {
-      "gols": 82.9,
-      "dribles": 93.1,
-      "criacao": 76.8,
-      "cruzamentos": 66.1,
-      "eficiencia": 89.6,
-      "pressao_def": 63.4,
-      "retencao": 69.4
-     },
-     "ausentes": []
-    }
-   },
-   "jogos": [
-    {
-     "data": "2026-11-21",
-     "comp": "Ligue 1",
-     "adv": "Nice",
-     "placar": "2-3",
-     "min": 44,
-     "nota": 77.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-12",
-     "comp": "UEFA Nations League A",
-     "adv": "Italy",
-     "placar": "3-1",
-     "min": 77,
-     "nota": 67.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "seleção de elite"
-    },
-    {
-     "data": "2026-11-07",
-     "comp": "Ligue 1",
-     "adv": "Troyes",
-     "placar": "1-0",
-     "min": 90,
-     "nota": 77.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-03",
-     "comp": "Champions League",
-     "adv": "Villarreal",
-     "placar": "0-6",
-     "min": 74,
-     "nota": 88.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-10-26",
-     "comp": "Ligue 1",
-     "adv": "Lyon",
-     "placar": "2-0",
-     "min": 81,
-     "nota": 75.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-10-20",
-     "comp": "Champions League",
-     "adv": "Barcelona",
-     "placar": "4-2",
-     "min": 78,
-     "nota": 90.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-10-17",
-     "comp": "Ligue 1",
-     "adv": "Strasbourg",
-     "placar": "1-3",
-     "min": 36,
-     "nota": 74.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-10-14",
-     "comp": "Champions League",
-     "adv": "Manchester City",
-     "placar": "2-4",
-     "min": 66,
-     "nota": 86.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-10-10",
-     "comp": "Ligue 1",
-     "adv": "Le Mans",
-     "placar": "3-1",
-     "min": 18,
-     "nota": 64.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-10-05",
-     "comp": "UEFA Nations League A",
-     "adv": "Belgium",
-     "placar": "4-1",
-     "min": 18,
-     "nota": 88.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "seleção de elite"
-    },
-    {
-     "data": "2026-10-02",
-     "comp": "UEFA Nations League A",
-     "adv": "Italy",
-     "placar": "1-1",
-     "min": 76,
-     "nota": 76.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "seleção de elite"
-    },
-    {
-     "data": "2026-09-28",
-     "comp": "UEFA Nations League A",
-     "adv": "Belgium",
-     "placar": "0-1",
-     "min": 90,
-     "nota": 85.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "seleção de elite"
-    },
-    {
-     "data": "2026-09-25",
-     "comp": "UEFA Nations League A",
-     "adv": "Turkiye",
-     "placar": "0-1",
-     "min": 31,
-     "nota": 62.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-20",
-     "comp": "Ligue 1",
-     "adv": "Marseille",
-     "placar": "1-2",
-     "min": 79,
-     "nota": 85.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "clássico"
-    },
-    {
-     "data": "2026-09-13",
-     "comp": "Ligue 1",
-     "adv": "Brest",
-     "placar": "0-1",
-     "min": 24,
-     "nota": 66.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-04",
-     "comp": "Ligue 1",
-     "adv": "Monaco",
-     "placar": "1-2",
-     "min": 63,
-     "nota": 74.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-08-28",
-     "comp": "Ligue 1",
-     "adv": "Lille",
-     "placar": "2-2",
-     "min": 45,
-     "nota": 65.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-08-23",
-     "comp": "Ligue 1",
-     "adv": "Rennes",
-     "placar": "2-2",
-     "min": 90,
-     "nota": 77.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-08-16",
-     "comp": "Trophée des Champions",
-     "adv": "Lens",
-     "placar": "1-0",
-     "min": 90,
-     "nota": 83.0,
-     "tipo": "decisiva",
-     "mult": 1.2,
-     "motivo": "final de Trophée des Champions"
-    },
-    {
-     "data": "2026-08-12",
-     "comp": "UEFA Super Cup",
-     "adv": "Aston Villa",
-     "placar": "2-1",
-     "min": 87,
-     "nota": 87.0,
-     "tipo": "decisiva",
-     "mult": 1.36,
-     "motivo": "final de UEFA Super Cup"
-    }
-   ]
-  },
-  {
-   "posicao": 4,
-   "id_fotmob": 194165,
-   "nome": "Harry Kane",
-   "time": "Bayern München",
-   "funcao": "centroavante",
-   "C1": 82.17,
-   "C2": 20.15,
-   "C3": 89.31,
-   "C4": 69.12,
-   "C5": 100.0,
-   "RB": 67.03,
-   "confianca": "baixa",
-   "provisorio": true,
-   "lesao": "Ankle injury",
-   "retorno_previsto": "Early March 2027",
-   "vermelhos_a_conferir": [],
-   "jogos_avaliados": 22,
-   "minutos": 1746,
-   "gols": 18,
-   "assistencias": 12,
-   "detalhe": {
-    "c1": {
-     "A": 83.86972255729795,
-     "D": 80.21069518716577,
-     "n": 10.38888888888889,
-     "D_ajustado": 81.0305602410543,
-     "jogos_normais": 11,
-     "jogos_imp_dec": 11
-    },
-    "c2": {
-     "S": 18.0,
-     "conquistas": [
-      {
-       "competicao": "Super Cup",
-       "time": "Bayern München",
-       "resultado": "campeão",
-       "V": 18,
-       "R": 1.0,
-       "D": 1.0,
-       "minutos": 90,
-       "Q": 1.0,
-       "P": 1.0,
-       "S": 18.0
-      }
-     ]
-    },
-    "c3": {
-     "semanas": 14,
-     "media_semanal": 80.71859271548315,
-     "desvio": 7.589956459030277,
-     "E": 81.02510885242431,
-     "F": 91.00801832760597,
-     "pior_sequencia_abaixo_65": 1,
-     "Q": 100
-    },
-    "c4": {
-     "liga": "Bundesliga",
-     "minutos_liga": 735,
-     "bruta": 73.4140625,
-     "R": 0.8166666666666667,
-     "familias": {
-      "gols": 78.1,
-      "eficiencia": 58.6,
-      "criacao": 97.9,
-      "presenca": 61.9,
-      "pressao_def": 63.3,
-      "retencao": 79.8
-     },
-     "ausentes": []
-    }
-   },
-   "jogos": [
-    {
-     "data": "2026-11-20",
-     "comp": "Bundesliga",
-     "adv": "1. FC Köln",
-     "placar": "1-1",
-     "min": 20,
-     "nota": 60.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-15",
-     "comp": "UEFA Nations League A",
-     "adv": "Spain",
-     "placar": "2-3",
-     "min": 78,
-     "nota": 84.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "seleção de elite"
-    },
-    {
-     "data": "2026-11-12",
-     "comp": "UEFA Nations League A",
-     "adv": "Croatia",
-     "placar": "2-1",
-     "min": 90,
-     "nota": 76.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "seleção de elite"
-    },
-    {
-     "data": "2026-11-07",
-     "comp": "Bundesliga",
-     "adv": "Mainz 05",
-     "placar": "1-2",
-     "min": 90,
-     "nota": 91.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-03",
-     "comp": "Champions League",
-     "adv": "Atlético Madrid",
-     "placar": "0-2",
-     "min": 90,
-     "nota": 78.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-10-31",
-     "comp": "Bundesliga",
-     "adv": "Borussia Dortmund",
-     "placar": "2-2",
-     "min": 90,
-     "nota": 72.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "clássico"
-    },
-    {
-     "data": "2026-10-25",
-     "comp": "Bundesliga",
-     "adv": "Freiburg",
-     "placar": "1-3",
-     "min": 90,
-     "nota": 75.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-10-21",
-     "comp": "Champions League",
-     "adv": "Arsenal",
-     "placar": "2-2",
-     "min": 90,
-     "nota": 84.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-10-17",
-     "comp": "Bundesliga",
-     "adv": "RB Leipzig",
-     "placar": "6-1",
-     "min": 59,
-     "nota": 92.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-10-13",
-     "comp": "Champions League",
-     "adv": "Viking",
-     "placar": "3-3",
-     "min": 90,
-     "nota": 91.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-10-10",
-     "comp": "Bundesliga",
-     "adv": "Augsburg",
-     "placar": "2-2",
-     "min": 90,
-     "nota": 87.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-10-06",
-     "comp": "UEFA Nations League A",
-     "adv": "Czechia",
-     "placar": "3-0",
-     "min": 82,
-     "nota": 91.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-10-03",
-     "comp": "UEFA Nations League A",
-     "adv": "Croatia",
-     "placar": "0-7",
-     "min": 70,
-     "nota": 93.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "seleção de elite"
-    },
-    {
-     "data": "2026-09-29",
-     "comp": "UEFA Nations League A",
-     "adv": "Czechia",
-     "placar": "0-2",
-     "min": 71,
-     "nota": 74.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-26",
-     "comp": "UEFA Nations League A",
-     "adv": "Spain",
-     "placar": "2-3",
-     "min": 83,
-     "nota": 67.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "seleção de elite"
-    },
-    {
-     "data": "2026-09-18",
-     "comp": "Bundesliga",
-     "adv": "Union Berlin",
-     "placar": "7-0",
-     "min": 77,
-     "nota": 89.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-13",
-     "comp": "Bundesliga",
-     "adv": "Elversberg",
-     "placar": "1-2",
-     "min": 90,
-     "nota": 90.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-10",
-     "comp": "Champions League",
-     "adv": "Bodø/Glimt",
-     "placar": "5-0",
-     "min": 90,
-     "nota": 85.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-05",
-     "comp": "Bundesliga",
-     "adv": "Schalke 04",
-     "placar": "0-0",
-     "min": 45,
-     "nota": 63.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-02",
-     "comp": "DFB Pokal",
-     "adv": "VfL Osnabrück",
-     "placar": "1-4",
-     "min": 87,
-     "nota": 88.0,
-     "tipo": "decisiva",
-     "mult": 1.0,
-     "motivo": "mata-mata de copa nacional"
-    },
-    {
-     "data": "2026-08-28",
-     "comp": "Bundesliga",
-     "adv": "VfB Stuttgart",
-     "placar": "5-1",
-     "min": 84,
-     "nota": 71.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-08-22",
-     "comp": "Super Cup",
-     "adv": "Borussia Dortmund",
-     "placar": "1-2",
-     "min": 90,
-     "nota": 80.0,
-     "tipo": "decisiva",
-     "mult": 1.2,
-     "motivo": "final de Super Cup"
-    }
-   ]
-  },
-  {
-   "posicao": 5,
-   "id_fotmob": 460632,
-   "nome": "Joshua Kimmich",
-   "time": "Bayern München",
-   "funcao": "volante",
-   "C1": 78.77,
-   "C2": 20.15,
-   "C3": 90.97,
-   "C4": 71.35,
-   "C5": 100.0,
-   "RB": 66.5,
-   "confianca": "baixa",
-   "provisorio": true,
-   "lesao": null,
-   "retorno_previsto": null,
-   "vermelhos_a_conferir": [
-    "2026-11-28 Bayern München x Hamburger SV (Bundesliga)"
-   ],
-   "jogos_avaliados": 21,
-   "minutos": 1765,
-   "gols": 2,
-   "assistencias": 7,
-   "detalhe": {
-    "c1": {
-     "A": 79.64083769633508,
-     "D": 77.71739130434783,
-     "n": 9.2,
-     "D_ajustado": 78.1903699253283,
-     "jogos_normais": 12,
-     "jogos_imp_dec": 9
-    },
-    "c2": {
-     "S": 18.0,
-     "conquistas": [
-      {
-       "competicao": "Super Cup",
-       "time": "Bayern München",
-       "resultado": "campeão",
-       "V": 18,
-       "R": 1.0,
-       "D": 1.0,
-       "minutos": 90,
-       "Q": 1.0,
-       "P": 1.0,
-       "S": 18.0
-      }
-     ]
-    },
-    "c3": {
-     "semanas": 14,
-     "media_semanal": 79.09821082435688,
-     "desvio": 6.664142554235789,
-     "E": 83.33964361441053,
-     "F": 92.89267945984363,
-     "pior_sequencia_abaixo_65": 1,
-     "Q": 100
-    },
-    "c4": {
-     "liga": "Bundesliga",
-     "minutos_liga": 785,
-     "bruta": 74.47986111111112,
-     "R": 0.8722222222222222,
-     "familias": {
-      "pressao_def": 58.3,
-      "construcao": 95.9,
-      "retencao": 91.5,
-      "duelos": 54.2,
-      "part_of": 65.9
-     },
-     "ausentes": []
-    }
-   },
-   "jogos": [
-    {
-     "data": "2026-12-01",
-     "comp": "DFB Pokal",
-     "adv": "Hertha BSC",
-     "placar": "6-1",
-     "min": 90,
-     "nota": 89.0,
-     "tipo": "decisiva",
-     "mult": 1.0,
-     "motivo": "mata-mata de copa nacional"
-    },
-    {
-     "data": "2026-11-28",
-     "comp": "Bundesliga",
-     "adv": "Hamburger SV",
-     "placar": "0-0",
-     "min": 44,
-     "nota": 54.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-25",
-     "comp": "Champions League",
-     "adv": "Lille",
-     "placar": "2-1",
-     "min": 90,
-     "nota": 69.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-11-20",
-     "comp": "Bundesliga",
-     "adv": "1. FC Köln",
-     "placar": "1-1",
-     "min": 90,
-     "nota": 78.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-16",
-     "comp": "UEFA Nations League A",
-     "adv": "Netherlands",
-     "placar": "5-0",
-     "min": 90,
-     "nota": 81.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "seleção de elite"
-    },
-    {
-     "data": "2026-11-13",
-     "comp": "UEFA Nations League A",
-     "adv": "Serbia",
-     "placar": "1-3",
-     "min": 90,
-     "nota": 85.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-07",
-     "comp": "Bundesliga",
-     "adv": "Mainz 05",
-     "placar": "1-2",
-     "min": 86,
-     "nota": 86.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-03",
-     "comp": "Champions League",
-     "adv": "Atlético Madrid",
-     "placar": "0-2",
-     "min": 90,
-     "nota": 81.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-10-31",
-     "comp": "Bundesliga",
-     "adv": "Borussia Dortmund",
-     "placar": "2-2",
-     "min": 90,
-     "nota": 77.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "clássico"
-    },
-    {
-     "data": "2026-10-17",
-     "comp": "Bundesliga",
-     "adv": "RB Leipzig",
-     "placar": "6-1",
-     "min": 90,
-     "nota": 85.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-10-13",
-     "comp": "Champions League",
-     "adv": "Viking",
-     "placar": "3-3",
-     "min": 90,
-     "nota": 81.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-10-10",
-     "comp": "Bundesliga",
-     "adv": "Augsburg",
-     "placar": "2-2",
-     "min": 90,
-     "nota": 78.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-27",
-     "comp": "UEFA Nations League A",
-     "adv": "Greece",
-     "placar": "0-1",
-     "min": 90,
-     "nota": 78.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-24",
-     "comp": "UEFA Nations League A",
-     "adv": "Netherlands",
-     "placar": "1-1",
-     "min": 90,
-     "nota": 64.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "seleção de elite"
-    },
-    {
-     "data": "2026-09-18",
-     "comp": "Bundesliga",
-     "adv": "Union Berlin",
-     "placar": "7-0",
-     "min": 90,
-     "nota": 76.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-13",
-     "comp": "Bundesliga",
-     "adv": "Elversberg",
-     "placar": "1-2",
-     "min": 25,
-     "nota": 69.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-10",
-     "comp": "Champions League",
-     "adv": "Bodø/Glimt",
-     "placar": "5-0",
-     "min": 80,
-     "nota": 78.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-05",
-     "comp": "Bundesliga",
-     "adv": "Schalke 04",
-     "placar": "0-0",
-     "min": 90,
-     "nota": 82.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-02",
-     "comp": "DFB Pokal",
-     "adv": "VfL Osnabrück",
-     "placar": "1-4",
-     "min": 90,
-     "nota": 79.0,
-     "tipo": "decisiva",
-     "mult": 1.0,
-     "motivo": "mata-mata de copa nacional"
-    },
-    {
-     "data": "2026-08-28",
-     "comp": "Bundesliga",
-     "adv": "VfB Stuttgart",
-     "placar": "5-1",
-     "min": 90,
-     "nota": 90.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-08-22",
-     "comp": "Super Cup",
-     "adv": "Borussia Dortmund",
-     "placar": "1-2",
-     "min": 90,
-     "nota": 75.0,
-     "tipo": "decisiva",
-     "mult": 1.2,
-     "motivo": "final de Super Cup"
-    }
-   ]
-  },
-  {
-   "posicao": 6,
-   "id_fotmob": 254308,
-   "nome": "Florian Thauvin",
-   "time": "Lens",
-   "funcao": "meia_ofensivo",
-   "C1": 79.35,
-   "C2": 17.99,
-   "C3": 89.71,
-   "C4": 74.49,
-   "C5": 100.0,
-   "RB": 66.38,
-   "confianca": "média",
-   "provisorio": true,
-   "lesao": null,
-   "retorno_previsto": null,
-   "vermelhos_a_conferir": [],
-   "jogos_avaliados": 19,
-   "minutos": 1594,
-   "gols": 7,
-   "assistencias": 9,
-   "detalhe": {
-    "c1": {
-     "A": 80.69416941694169,
-     "D": 77.58571428571429,
-     "n": 7.777777777777778,
-     "D_ajustado": 78.4509543737879,
-     "jogos_normais": 11,
-     "jogos_imp_dec": 8
-    },
-    "c2": {
-     "S": 15.862203470247824,
-     "conquistas": [
-      {
-       "competicao": "Trophée des Champions",
-       "time": "Lens",
-       "resultado": "campeão",
-       "V": 18,
-       "R": 1.0,
-       "D": 1.0,
-       "minutos": 75,
-       "Q": 0.9,
-       "P": 0.881,
-       "S": 15.862203470247824
-      }
-     ]
-    },
-    "c3": {
-     "semanas": 14,
-     "media_semanal": 79.31000995734007,
-     "desvio": 7.216465197571442,
-     "E": 81.95883700607139,
-     "F": 91.17469879518072,
-     "pior_sequencia_abaixo_65": 0,
-     "Q": 100
-    },
-    "c4": {
-     "liga": "Ligue 1",
-     "minutos_liga": 1147,
-     "bruta": 74.48509803921569,
-     "R": 1,
-     "familias": {
-      "criacao": 98.8,
-      "progressao": 84.1,
-      "part_of": 94.0,
-      "eficiencia": 57.4,
-      "retencao": 57.5,
-      "pressao_def": 44.0
-     },
-     "ausentes": []
-    }
-   },
-   "jogos": [
-    {
-     "data": "2026-12-05",
-     "comp": "Ligue 1",
-     "adv": "Le Havre",
-     "placar": "0-1",
-     "min": 90,
-     "nota": 74.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-28",
-     "comp": "Ligue 1",
-     "adv": "Angers",
-     "placar": "2-5",
-     "min": 90,
-     "nota": 82.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-24",
-     "comp": "Champions League",
-     "adv": "RB Leipzig",
-     "placar": "3-1",
-     "min": 90,
-     "nota": 74.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-11-21",
-     "comp": "Ligue 1",
-     "adv": "Toulouse",
-     "placar": "1-1",
-     "min": 90,
-     "nota": 81.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-08",
-     "comp": "Ligue 1",
-     "adv": "Marseille",
-     "placar": "1-2",
-     "min": 90,
-     "nota": 73.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-11-04",
-     "comp": "Champions League",
-     "adv": "Como",
-     "placar": "1-9",
-     "min": 70,
-     "nota": 70.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-10-30",
-     "comp": "Ligue 1",
-     "adv": "Lille",
-     "placar": "1-0",
-     "min": 90,
-     "nota": 69.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "clássico"
-    },
-    {
-     "data": "2026-10-24",
-     "comp": "Ligue 1",
-     "adv": "Paris FC",
-     "placar": "2-1",
-     "min": 90,
-     "nota": 87.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-10-21",
-     "comp": "Champions League",
-     "adv": "Club Brugge",
-     "placar": "3-0",
-     "min": 32,
-     "nota": 64.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-10-17",
-     "comp": "Ligue 1",
-     "adv": "Troyes",
-     "placar": "1-3",
-     "min": 67,
-     "nota": 89.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-10-13",
-     "comp": "Champions League",
-     "adv": "Sporting CP",
-     "placar": "0-2",
-     "min": 90,
-     "nota": 84.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-10-09",
-     "comp": "Ligue 1",
-     "adv": "Lyon",
-     "placar": "2-1",
-     "min": 90,
-     "nota": 90.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-09-18",
-     "comp": "Ligue 1",
-     "adv": "Monaco",
-     "placar": "2-1",
-     "min": 90,
-     "nota": 74.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-09-13",
-     "comp": "Ligue 1",
-     "adv": "Le Mans",
-     "placar": "2-2",
-     "min": 90,
-     "nota": 76.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-10",
-     "comp": "Champions League",
-     "adv": "Slavia Prague",
-     "placar": "2-3",
-     "min": 90,
-     "nota": 86.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-05",
-     "comp": "Ligue 1",
-     "adv": "Lorient",
-     "placar": "0-1",
-     "min": 90,
-     "nota": 68.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-08-29",
-     "comp": "Ligue 1",
-     "adv": "Strasbourg",
-     "placar": "2-1",
-     "min": 90,
-     "nota": 82.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-08-22",
-     "comp": "Ligue 1",
-     "adv": "Auxerre",
-     "placar": "5-2",
-     "min": 90,
-     "nota": 93.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-08-16",
-     "comp": "Trophée des Champions",
-     "adv": "Paris Saint-Germain",
-     "placar": "1-0",
-     "min": 75,
-     "nota": 82.0,
-     "tipo": "decisiva",
-     "mult": 1.2,
-     "motivo": "final de Trophée des Champions"
-    }
-   ]
-  },
-  {
-   "posicao": 7,
    "id_fotmob": 1467236,
    "nome": "Lamine Yamal",
    "time": "Barcelona",
@@ -2525,766 +620,63 @@
    ]
   },
   {
-   "posicao": 8,
-   "id_fotmob": 770881,
-   "nome": "Achraf Hakimi",
-   "time": "Paris Saint-Germain",
-   "funcao": "lateral",
-   "C1": 77.61,
-   "C2": 31.27,
-   "C3": 87.16,
-   "C4": 56.96,
+   "posicao": 2,
+   "id_fotmob": 1029063,
+   "nome": "Michael Olise",
+   "time": "Bayern München",
+   "funcao": "ponta",
+   "C1": 85.58,
+   "C2": 0.0,
+   "C3": 93.61,
+   "C4": 79.67,
    "C5": 100.0,
-   "RB": 65.96,
-   "confianca": "baixa",
-   "provisorio": true,
-   "lesao": null,
-   "retorno_previsto": null,
-   "vermelhos_a_conferir": [],
-   "jogos_avaliados": 20,
-   "minutos": 1522,
-   "gols": 5,
-   "assistencias": 5,
-   "detalhe": {
-    "c1": {
-     "A": 79.47381546134663,
-     "D": 75.2803738317757,
-     "n": 8.56,
-     "D_ajustado": 76.36863723045329,
-     "jogos_normais": 12,
-     "jogos_imp_dec": 8
-    },
-    "c2": {
-     "S": 30,
-     "conquistas": [
-      {
-       "competicao": "Trophée des Champions",
-       "time": "Paris Saint-Germain",
-       "resultado": "vice",
-       "V": 18,
-       "R": 0.25,
-       "D": 1.0,
-       "minutos": 90,
-       "Q": 1.0,
-       "P": 1.0,
-       "S": 4.5
-      },
-      {
-       "competicao": "UEFA Super Cup",
-       "time": "Paris Saint-Germain",
-       "resultado": "campeão",
-       "V": 28,
-       "R": 1.0,
-       "D": 1.0,
-       "minutos": 90,
-       "Q": 1.0,
-       "P": 1.0,
-       "S": 28.0
-      }
-     ]
-    },
-    "c3": {
-     "semanas": 14,
-     "media_semanal": 76.80306727549448,
-     "desvio": 8.088505654833014,
-     "E": 79.77873586291747,
-     "F": 87.1856924406622,
-     "pior_sequencia_abaixo_65": 1,
-     "Q": 100
-    },
-    "c4": {
-     "liga": "Ligue 1",
-     "minutos_liga": 749,
-     "bruta": 58.364788732394366,
-     "R": 0.8322222222222222,
-     "familias": {
-      "pressao_def": 53.3,
-      "progressao": 76.8,
-      "cruzamentos": 45.1,
-      "duelos": 32.8,
-      "part_of": 95.2,
-      "erros": 41.3
-     },
-     "ausentes": []
-    }
-   },
-   "jogos": [
-    {
-     "data": "2026-11-28",
-     "comp": "Ligue 1",
-     "adv": "Lorient",
-     "placar": "2-0",
-     "min": 90,
-     "nota": 82.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-25",
-     "comp": "Champions League",
-     "adv": "Roma",
-     "placar": "2-2",
-     "min": 90,
-     "nota": 74.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-11-21",
-     "comp": "Ligue 1",
-     "adv": "Nice",
-     "placar": "2-3",
-     "min": 90,
-     "nota": 81.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-17",
-     "comp": "Africa Cup of Nations Qualification",
-     "adv": "Niger",
-     "placar": "0-1",
-     "min": 74,
-     "nota": 70.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-13",
-     "comp": "Africa Cup of Nations Qualification",
-     "adv": "Niger",
-     "placar": "5-1",
-     "min": 90,
-     "nota": 96.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-03",
-     "comp": "Champions League",
-     "adv": "Villarreal",
-     "placar": "0-6",
-     "min": 74,
-     "nota": 75.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-10-30",
-     "comp": "Ligue 1",
-     "adv": "Le Havre",
-     "placar": "1-5",
-     "min": 71,
-     "nota": 99.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-10-26",
-     "comp": "Ligue 1",
-     "adv": "Lyon",
-     "placar": "2-0",
-     "min": 90,
-     "nota": 78.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-10-20",
-     "comp": "Champions League",
-     "adv": "Barcelona",
-     "placar": "4-2",
-     "min": 90,
-     "nota": 81.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-10-17",
-     "comp": "Ligue 1",
-     "adv": "Strasbourg",
-     "placar": "1-3",
-     "min": 27,
-     "nota": 65.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-10-14",
-     "comp": "Champions League",
-     "adv": "Manchester City",
-     "placar": "2-4",
-     "min": 90,
-     "nota": 74.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-10-10",
-     "comp": "Ligue 1",
-     "adv": "Le Mans",
-     "placar": "3-1",
-     "min": 72,
-     "nota": 73.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-29",
-     "comp": "Africa Cup of Nations Qualification",
-     "adv": "Lesotho",
-     "placar": "0-2",
-     "min": 21,
-     "nota": 62.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-13",
-     "comp": "Ligue 1",
-     "adv": "Brest",
-     "placar": "0-1",
-     "min": 39,
-     "nota": 70.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-09",
-     "comp": "Champions League",
-     "adv": "Slovan Bratislava",
-     "placar": "6-1",
-     "min": 64,
-     "nota": 79.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-04",
-     "comp": "Ligue 1",
-     "adv": "Monaco",
-     "placar": "1-2",
-     "min": 90,
-     "nota": 62.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-08-28",
-     "comp": "Ligue 1",
-     "adv": "Lille",
-     "placar": "2-2",
-     "min": 90,
-     "nota": 73.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-08-23",
-     "comp": "Ligue 1",
-     "adv": "Rennes",
-     "placar": "2-2",
-     "min": 90,
-     "nota": 73.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-08-16",
-     "comp": "Trophée des Champions",
-     "adv": "Lens",
-     "placar": "1-0",
-     "min": 90,
-     "nota": 78.0,
-     "tipo": "decisiva",
-     "mult": 1.2,
-     "motivo": "final de Trophée des Champions"
-    },
-    {
-     "data": "2026-08-12",
-     "comp": "UEFA Super Cup",
-     "adv": "Aston Villa",
-     "placar": "2-1",
-     "min": 90,
-     "nota": 80.0,
-     "tipo": "decisiva",
-     "mult": 1.36,
-     "motivo": "final de UEFA Super Cup"
-    }
-   ]
-  },
-  {
-   "posicao": 9,
-   "id_fotmob": 534670,
-   "nome": "Martin Ødegaard",
-   "time": "Arsenal",
-   "funcao": "meio_central",
-   "C1": 78.17,
-   "C2": 19.28,
-   "C3": 90.86,
-   "C4": 70.08,
-   "C5": 100.0,
-   "RB": 65.86,
-   "confianca": "média",
-   "provisorio": true,
-   "lesao": null,
-   "retorno_previsto": null,
-   "vermelhos_a_conferir": [],
-   "jogos_avaliados": 27,
-   "minutos": 2050,
-   "gols": 6,
-   "assistencias": 7,
-   "detalhe": {
-    "c1": {
-     "A": 79.84853852967228,
-     "D": 76.24525485178077,
-     "n": 10.42,
-     "D_ajustado": 77.05075790943162,
-     "jogos_normais": 14,
-     "jogos_imp_dec": 13
-    },
-    "c2": {
-     "S": 17.139493542802747,
-     "conquistas": [
-      {
-       "competicao": "Community Shield",
-       "time": "Arsenal",
-       "resultado": "campeão",
-       "V": 18,
-       "R": 1.0,
-       "D": 1.0,
-       "minutos": 84,
-       "Q": 0.96,
-       "P": 0.952,
-       "S": 17.139493542802747
-      }
-     ]
-    },
-    "c3": {
-     "semanas": 16,
-     "media_semanal": 77.8195096764801,
-     "desvio": 6.073102789145932,
-     "E": 84.81724302713516,
-     "F": 91.50407128591182,
-     "pior_sequencia_abaixo_65": 1,
-     "Q": 100
-    },
-    "c4": {
-     "liga": "Premier League",
-     "minutos_liga": 1066,
-     "bruta": 70.07551020408162,
-     "R": 1,
-     "familias": {
-      "progressao": 73.1,
-      "criacao": 76.4,
-      "retencao": 91.0,
-      "pressao_def": 40.0,
-      "part_of": 66.0,
-      "eficiencia": 57.3
-     },
-     "ausentes": []
-    }
-   },
-   "jogos": [
-    {
-     "data": "2026-12-02",
-     "comp": "Premier League",
-     "adv": "Brentford",
-     "placar": "1-1",
-     "min": 90,
-     "nota": 81.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-11-29",
-     "comp": "Premier League",
-     "adv": "Manchester City",
-     "placar": "2-2",
-     "min": 58,
-     "nota": 72.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-11-24",
-     "comp": "Champions League",
-     "adv": "Borussia Dortmund",
-     "placar": "1-1",
-     "min": 90,
-     "nota": 83.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-11-21",
-     "comp": "Premier League",
-     "adv": "Newcastle United",
-     "placar": "2-2",
-     "min": 89,
-     "nota": 69.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-17",
-     "comp": "UEFA Nations League A",
-     "adv": "Denmark",
-     "placar": "2-3",
-     "min": 90,
-     "nota": 89.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-14",
-     "comp": "UEFA Nations League A",
-     "adv": "Wales",
-     "placar": "3-1",
-     "min": 89,
-     "nota": 76.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-07",
-     "comp": "Premier League",
-     "adv": "Hull City",
-     "placar": "1-0",
-     "min": 90,
-     "nota": 85.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-04",
-     "comp": "Champions League",
-     "adv": "Slavia Prague",
-     "placar": "1-2",
-     "min": 12,
-     "nota": 60.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-01",
-     "comp": "Premier League",
-     "adv": "Liverpool",
-     "placar": "0-1",
-     "min": 88,
-     "nota": 76.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-10-27",
-     "comp": "EFL Cup",
-     "adv": "Fleetwood Town",
-     "placar": "1-1",
-     "min": 45,
-     "nota": 75.0,
-     "tipo": "decisiva",
-     "mult": 1.0,
-     "motivo": "mata-mata de copa nacional"
-    },
-    {
-     "data": "2026-10-24",
-     "comp": "Premier League",
-     "adv": "Everton",
-     "placar": "2-0",
-     "min": 90,
-     "nota": 75.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-10-21",
-     "comp": "Champions League",
-     "adv": "Bayern München",
-     "placar": "2-2",
-     "min": 85,
-     "nota": 80.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-10-18",
-     "comp": "Premier League",
-     "adv": "Nottingham Forest",
-     "placar": "0-1",
-     "min": 90,
-     "nota": 72.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-10-13",
-     "comp": "Champions League",
-     "adv": "Lille",
-     "placar": "3-0",
-     "min": 25,
-     "nota": 68.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-10-10",
-     "comp": "Premier League",
-     "adv": "Leeds United",
-     "placar": "2-1",
-     "min": 89,
-     "nota": 73.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-10-04",
-     "comp": "UEFA Nations League A",
-     "adv": "Portugal",
-     "placar": "2-1",
-     "min": 90,
-     "nota": 77.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "seleção de elite"
-    },
-    {
-     "data": "2026-10-01",
-     "comp": "UEFA Nations League A",
-     "adv": "Wales",
-     "placar": "2-1",
-     "min": 90,
-     "nota": 78.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-27",
-     "comp": "UEFA Nations League A",
-     "adv": "Portugal",
-     "placar": "1-2",
-     "min": 90,
-     "nota": 74.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "seleção de elite"
-    },
-    {
-     "data": "2026-09-24",
-     "comp": "UEFA Nations League A",
-     "adv": "Denmark",
-     "placar": "3-2",
-     "min": 90,
-     "nota": 86.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-19",
-     "comp": "Premier League",
-     "adv": "Brighton & Hove Albion",
-     "placar": "3-0",
-     "min": 73,
-     "nota": 60.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-09-15",
-     "comp": "EFL Cup",
-     "adv": "Ipswich Town",
-     "placar": "2-4",
-     "min": 14,
-     "nota": 62.0,
-     "tipo": "decisiva",
-     "mult": 1.0,
-     "motivo": "mata-mata de copa nacional"
-    },
-    {
-     "data": "2026-09-12",
-     "comp": "Premier League",
-     "adv": "Sunderland",
-     "placar": "0-2",
-     "min": 85,
-     "nota": 80.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-09",
-     "comp": "Champions League",
-     "adv": "Napoli",
-     "placar": "0-1",
-     "min": 90,
-     "nota": 90.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-06",
-     "comp": "Premier League",
-     "adv": "Chelsea",
-     "placar": "2-1",
-     "min": 77,
-     "nota": 84.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-08-31",
-     "comp": "Premier League",
-     "adv": "Aston Villa",
-     "placar": "0-1",
-     "min": 71,
-     "nota": 70.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-08-21",
-     "comp": "Premier League",
-     "adv": "Coventry City",
-     "placar": "3-0",
-     "min": 76,
-     "nota": 86.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-08-16",
-     "comp": "Community Shield",
-     "adv": "Manchester City",
-     "placar": "3-0",
-     "min": 84,
-     "nota": 86.0,
-     "tipo": "decisiva",
-     "mult": 1.2,
-     "motivo": "final de Community Shield"
-    }
-   ]
-  },
-  {
-   "posicao": 10,
-   "id_fotmob": 1158945,
-   "nome": "Nuno Mendes",
-   "time": "Paris Saint-Germain",
-   "funcao": "lateral",
-   "C1": 76.33,
-   "C2": 28.63,
-   "C3": 91.55,
-   "C4": 53.81,
-   "C5": 100.0,
-   "RB": 65.25,
+   "RB": 65.63,
    "confianca": "baixa",
    "provisorio": true,
    "lesao": null,
    "retorno_previsto": null,
    "vermelhos_a_conferir": [
-    "2026-08-16 Paris Saint-Germain x Lens (Trophée des Champions)"
+    "2026-10-13 Bayern München x Viking (Champions League)"
    ],
-   "jogos_avaliados": 14,
-   "minutos": 1010,
-   "gols": 0,
-   "assistencias": 3,
+   "jogos_avaliados": 24,
+   "minutos": 1855,
+   "gols": 19,
+   "assistencias": 9,
    "detalhe": {
     "c1": {
-     "A": 75.87611940298507,
-     "D": 77.18538420204192,
-     "n": 4.135555555555555,
-     "D_ajustado": 76.6349303002273,
-     "jogos_normais": 9,
-     "jogos_imp_dec": 5
+     "A": 84.48983543078413,
+     "D": 86.90754257907543,
+     "n": 9.133333333333333,
+     "D_ajustado": 86.3097578446078,
+     "jogos_normais": 13,
+     "jogos_imp_dec": 11
     },
     "c2": {
-     "S": 26.982885997878938,
-     "conquistas": [
-      {
-       "competicao": "Trophée des Champions",
-       "time": "Paris Saint-Germain",
-       "resultado": "vice",
-       "V": 18,
-       "R": 0.25,
-       "D": 1.0,
-       "minutos": 26,
-       "Q": 0.573,
-       "P": 0.513,
-       "S": 2.30834726638232
-      },
-      {
-       "competicao": "UEFA Super Cup",
-       "time": "Paris Saint-Germain",
-       "resultado": "campeão",
-       "V": 28,
-       "R": 1.0,
-       "D": 1.0,
-       "minutos": 75,
-       "Q": 0.9,
-       "P": 0.881,
-       "S": 24.674538731496618
-      }
-     ]
+     "S": 0,
+     "conquistas": []
     },
     "c3": {
-     "semanas": 9,
-     "media_semanal": 76.17730326229194,
-     "desvio": 5.12376481464088,
-     "E": 87.1905879633978,
-     "F": 91.17747422701227,
-     "pior_sequencia_abaixo_65": 1,
+     "semanas": 15,
+     "media_semanal": 85.9264603587057,
+     "desvio": 6.3493374289352955,
+     "E": 84.12665642766176,
+     "F": 98.14385150812065,
+     "pior_sequencia_abaixo_65": 0,
      "Q": 100
     },
     "c4": {
-     "liga": "Ligue 1",
-     "minutos_liga": 348,
-     "bruta": 59.85269953051643,
-     "R": 0.38666666666666666,
+     "liga": "Bundesliga",
+     "minutos_liga": 881,
+     "bruta": 80.31255707762557,
+     "R": 0.9788888888888889,
      "familias": {
-      "pressao_def": 21.7,
-      "progressao": 75.0,
-      "cruzamentos": 91.8,
-      "duelos": 37.8,
-      "part_of": 63.5,
-      "erros": 69.6
+      "gols": 94.6,
+      "dribles": 58.3,
+      "criacao": 88.8,
+      "cruzamentos": 89.3,
+      "eficiencia": 78.2,
+      "pressao_def": 67.7,
+      "retencao": 79.9
      },
      "ausentes": []
     }
@@ -3292,64 +684,141 @@
    "jogos": [
     {
      "data": "2026-12-04",
-     "comp": "Ligue 1",
-     "adv": "Toulouse",
-     "placar": "0-2",
-     "min": 73,
-     "nota": 81.0,
+     "comp": "Bundesliga",
+     "adv": "Paderborn",
+     "placar": "1-0",
+     "min": 89,
+     "nota": 89.0,
      "tipo": "normal",
      "mult": 1.0,
      "motivo": ""
     },
     {
-     "data": "2026-11-25",
-     "comp": "Champions League",
-     "adv": "Roma",
-     "placar": "2-2",
-     "min": 59,
+     "data": "2026-12-01",
+     "comp": "DFB Pokal",
+     "adv": "Hertha BSC",
+     "placar": "6-1",
+     "min": 90,
+     "nota": 94.0,
+     "tipo": "decisiva",
+     "mult": 1.0,
+     "motivo": "mata-mata de copa nacional"
+    },
+    {
+     "data": "2026-11-20",
+     "comp": "Bundesliga",
+     "adv": "1. FC Köln",
+     "placar": "1-1",
+     "min": 45,
+     "nota": 67.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-15",
+     "comp": "UEFA Nations League A",
+     "adv": "Turkiye",
+     "placar": "2-1",
+     "min": 85,
      "nota": 74.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-12",
+     "comp": "UEFA Nations League A",
+     "adv": "Italy",
+     "placar": "3-1",
+     "min": 90,
+     "nota": 80.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "seleção de elite"
+    },
+    {
+     "data": "2026-11-07",
+     "comp": "Bundesliga",
+     "adv": "Mainz 05",
+     "placar": "1-2",
+     "min": 90,
+     "nota": 85.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-03",
+     "comp": "Champions League",
+     "adv": "Atlético Madrid",
+     "placar": "0-2",
+     "min": 90,
+     "nota": 83.0,
      "tipo": "importante",
      "mult": 1.0,
      "motivo": "adversário do topo"
     },
     {
-     "data": "2026-11-21",
-     "comp": "Ligue 1",
-     "adv": "Nice",
-     "placar": "2-3",
-     "min": 61,
-     "nota": 64.0,
-     "tipo": "normal",
+     "data": "2026-10-31",
+     "comp": "Bundesliga",
+     "adv": "Borussia Dortmund",
+     "placar": "2-2",
+     "min": 84,
+     "nota": 72.0,
+     "tipo": "importante",
      "mult": 1.0,
-     "motivo": ""
+     "motivo": "clássico"
+    },
+    {
+     "data": "2026-10-28",
+     "comp": "DFB Pokal",
+     "adv": "Magdeburg",
+     "placar": "6-1",
+     "min": 68,
+     "nota": 93.0,
+     "tipo": "decisiva",
+     "mult": 1.0,
+     "motivo": "mata-mata de copa nacional"
+    },
+    {
+     "data": "2026-10-25",
+     "comp": "Bundesliga",
+     "adv": "Freiburg",
+     "placar": "1-3",
+     "min": 90,
+     "nota": 90.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
     },
     {
      "data": "2026-10-17",
-     "comp": "Ligue 1",
-     "adv": "Strasbourg",
-     "placar": "1-3",
-     "min": 34,
-     "nota": 66.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-10-14",
-     "comp": "Champions League",
-     "adv": "Manchester City",
-     "placar": "2-4",
+     "comp": "Bundesliga",
+     "adv": "RB Leipzig",
+     "placar": "6-1",
      "min": 90,
-     "nota": 78.0,
+     "nota": 91.0,
      "tipo": "importante",
      "mult": 1.0,
      "motivo": "adversário do topo"
     },
     {
-     "data": "2026-10-04",
-     "comp": "UEFA Nations League A",
-     "adv": "Norway",
-     "placar": "2-1",
+     "data": "2026-10-13",
+     "comp": "Champions League",
+     "adv": "Viking",
+     "placar": "3-3",
+     "min": 73,
+     "nota": 68.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-10-10",
+     "comp": "Bundesliga",
+     "adv": "Augsburg",
+     "placar": "2-2",
      "min": 90,
      "nota": 83.0,
      "tipo": "normal",
@@ -3357,32 +826,43 @@
      "motivo": ""
     },
     {
-     "data": "2026-10-01",
+     "data": "2026-10-05",
      "comp": "UEFA Nations League A",
-     "adv": "Denmark",
-     "placar": "2-4",
-     "min": 90,
-     "nota": 77.0,
-     "tipo": "normal",
+     "adv": "Belgium",
+     "placar": "4-1",
+     "min": 30,
+     "nota": 92.0,
+     "tipo": "importante",
      "mult": 1.0,
-     "motivo": ""
+     "motivo": "seleção de elite"
     },
     {
-     "data": "2026-09-27",
+     "data": "2026-10-02",
      "comp": "UEFA Nations League A",
-     "adv": "Norway",
-     "placar": "1-2",
+     "adv": "Italy",
+     "placar": "1-1",
      "min": 90,
-     "nota": 70.0,
-     "tipo": "normal",
+     "nota": 88.0,
+     "tipo": "importante",
      "mult": 1.0,
-     "motivo": ""
+     "motivo": "seleção de elite"
     },
     {
-     "data": "2026-09-24",
+     "data": "2026-09-28",
      "comp": "UEFA Nations League A",
-     "adv": "Wales",
-     "placar": "1-0",
+     "adv": "Belgium",
+     "placar": "0-1",
+     "min": 13,
+     "nota": 74.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "seleção de elite"
+    },
+    {
+     "data": "2026-09-25",
+     "comp": "UEFA Nations League A",
+     "adv": "Turkiye",
+     "placar": "0-1",
      "min": 78,
      "nota": 84.0,
      "tipo": "normal",
@@ -3390,64 +870,86 @@
      "motivo": ""
     },
     {
-     "data": "2026-09-20",
-     "comp": "Ligue 1",
-     "adv": "Marseille",
-     "placar": "1-2",
+     "data": "2026-09-18",
+     "comp": "Bundesliga",
+     "adv": "Union Berlin",
+     "placar": "7-0",
      "min": 90,
-     "nota": 84.0,
-     "tipo": "importante",
+     "nota": 99.0,
+     "tipo": "normal",
      "mult": 1.0,
-     "motivo": "clássico"
+     "motivo": ""
     },
     {
      "data": "2026-09-13",
-     "comp": "Ligue 1",
-     "adv": "Brest",
-     "placar": "0-1",
+     "comp": "Bundesliga",
+     "adv": "Elversberg",
+     "placar": "1-2",
      "min": 90,
-     "nota": 74.0,
+     "nota": 84.0,
      "tipo": "normal",
      "mult": 1.0,
      "motivo": ""
     },
     {
-     "data": "2026-09-09",
+     "data": "2026-09-10",
      "comp": "Champions League",
-     "adv": "Slovan Bratislava",
-     "placar": "6-1",
-     "min": 64,
-     "nota": 76.0,
+     "adv": "Bodø/Glimt",
+     "placar": "5-0",
+     "min": 90,
+     "nota": 97.0,
      "tipo": "normal",
      "mult": 1.0,
      "motivo": ""
     },
     {
-     "data": "2026-08-16",
-     "comp": "Trophée des Champions",
-     "adv": "Lens",
-     "placar": "1-0",
-     "min": 26,
-     "nota": 52.0,
-     "tipo": "decisiva",
-     "mult": 1.2,
-     "motivo": "final de Trophée des Champions"
+     "data": "2026-09-05",
+     "comp": "Bundesliga",
+     "adv": "Schalke 04",
+     "placar": "0-0",
+     "min": 33,
+     "nota": 72.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
     },
     {
-     "data": "2026-08-12",
-     "comp": "UEFA Super Cup",
-     "adv": "Aston Villa",
-     "placar": "2-1",
-     "min": 75,
-     "nota": 80.0,
+     "data": "2026-09-02",
+     "comp": "DFB Pokal",
+     "adv": "VfL Osnabrück",
+     "placar": "1-4",
+     "min": 87,
+     "nota": 92.0,
      "tipo": "decisiva",
-     "mult": 1.36,
-     "motivo": "final de UEFA Super Cup"
+     "mult": 1.0,
+     "motivo": "mata-mata de copa nacional"
+    },
+    {
+     "data": "2026-08-28",
+     "comp": "Bundesliga",
+     "adv": "VfB Stuttgart",
+     "placar": "5-1",
+     "min": 90,
+     "nota": 85.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-08-22",
+     "comp": "Super Cup",
+     "adv": "Borussia Dortmund",
+     "placar": "1-2",
+     "min": 90,
+     "nota": 91.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": "supercopa (conta como jogo normal)"
     }
    ]
   },
   {
-   "posicao": 11,
+   "posicao": 3,
    "id_fotmob": 701154,
    "nome": "Kylian Mbappé",
    "time": "Real Madrid",
@@ -3762,7 +1264,7 @@
    ]
   },
   {
-   "posicao": 12,
+   "posicao": 4,
    "id_fotmob": 696679,
    "nome": "Raphinha",
    "time": "Barcelona",
@@ -4033,292 +1535,7 @@
    ]
   },
   {
-   "posicao": 13,
-   "id_fotmob": 692984,
-   "nome": "Ousmane Dembélé",
-   "time": "Paris Saint-Germain",
-   "funcao": "centroavante",
-   "C1": 77.91,
-   "C2": 22.79,
-   "C3": 87.63,
-   "C4": 62.28,
-   "C5": 100.0,
-   "RB": 64.83,
-   "confianca": "baixa",
-   "provisorio": true,
-   "lesao": null,
-   "retorno_previsto": null,
-   "vermelhos_a_conferir": [],
-   "jogos_avaliados": 18,
-   "minutos": 928,
-   "gols": 6,
-   "assistencias": 7,
-   "detalhe": {
-    "c1": {
-     "A": 80.39867841409692,
-     "D": 73.98428053204353,
-     "n": 5.513333333333334,
-     "D_ajustado": 76.2446400049676,
-     "jogos_normais": 8,
-     "jogos_imp_dec": 10
-    },
-    "c2": {
-     "S": 20.688315554766895,
-     "conquistas": [
-      {
-       "competicao": "Trophée des Champions",
-       "time": "Paris Saint-Germain",
-       "resultado": "vice",
-       "V": 18,
-       "R": 0.25,
-       "D": 1.0,
-       "minutos": 30,
-       "Q": 0.6,
-       "P": 0.542,
-       "S": 2.4377772189080726
-      },
-      {
-       "competicao": "UEFA Super Cup",
-       "time": "Paris Saint-Germain",
-       "resultado": "campeão",
-       "V": 28,
-       "R": 1.0,
-       "D": 1.0,
-       "minutos": 45,
-       "Q": 0.7,
-       "P": 0.652,
-       "S": 18.25053833585882
-      }
-     ]
-    },
-    "c3": {
-     "semanas": 13,
-     "media_semanal": 76.5540438875151,
-     "desvio": 7.0772318839417245,
-     "E": 82.30692029014568,
-     "F": 86.28321101439381,
-     "pior_sequencia_abaixo_65": 0,
-     "Q": 100
-    },
-    "c4": {
-     "liga": "Ligue 1",
-     "minutos_liga": 401,
-     "bruta": 77.56555555555556,
-     "R": 0.44555555555555554,
-     "familias": {
-      "gols": 72.5,
-      "eficiencia": 74.9,
-      "criacao": 98.3,
-      "presenca": 92.7,
-      "pressao_def": 40.0,
-      "retencao": 81.7
-     },
-     "ausentes": []
-    }
-   },
-   "jogos": [
-    {
-     "data": "2026-12-04",
-     "comp": "Ligue 1",
-     "adv": "Toulouse",
-     "placar": "0-2",
-     "min": 59,
-     "nota": 74.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-28",
-     "comp": "Ligue 1",
-     "adv": "Lorient",
-     "placar": "2-0",
-     "min": 75,
-     "nota": 89.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-25",
-     "comp": "Champions League",
-     "adv": "Roma",
-     "placar": "2-2",
-     "min": 31,
-     "nota": 79.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-11-21",
-     "comp": "Ligue 1",
-     "adv": "Nice",
-     "placar": "2-3",
-     "min": 29,
-     "nota": 76.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-10-20",
-     "comp": "Champions League",
-     "adv": "Barcelona",
-     "placar": "4-2",
-     "min": 20,
-     "nota": 65.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-10-17",
-     "comp": "Ligue 1",
-     "adv": "Strasbourg",
-     "placar": "1-3",
-     "min": 27,
-     "nota": 77.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-10-14",
-     "comp": "Champions League",
-     "adv": "Manchester City",
-     "placar": "2-4",
-     "min": 76,
-     "nota": 84.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-10-05",
-     "comp": "UEFA Nations League A",
-     "adv": "Belgium",
-     "placar": "4-1",
-     "min": 60,
-     "nota": 76.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "seleção de elite"
-    },
-    {
-     "data": "2026-10-02",
-     "comp": "UEFA Nations League A",
-     "adv": "Italy",
-     "placar": "1-1",
-     "min": 90,
-     "nota": 76.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "seleção de elite"
-    },
-    {
-     "data": "2026-09-28",
-     "comp": "UEFA Nations League A",
-     "adv": "Belgium",
-     "placar": "0-1",
-     "min": 22,
-     "nota": 64.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "seleção de elite"
-    },
-    {
-     "data": "2026-09-25",
-     "comp": "UEFA Nations League A",
-     "adv": "Turkiye",
-     "placar": "0-1",
-     "min": 89,
-     "nota": 76.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-20",
-     "comp": "Ligue 1",
-     "adv": "Marseille",
-     "placar": "1-2",
-     "min": 79,
-     "nota": 72.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "clássico"
-    },
-    {
-     "data": "2026-09-13",
-     "comp": "Ligue 1",
-     "adv": "Brest",
-     "placar": "0-1",
-     "min": 66,
-     "nota": 80.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-09",
-     "comp": "Champions League",
-     "adv": "Slovan Bratislava",
-     "placar": "6-1",
-     "min": 64,
-     "nota": 97.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-04",
-     "comp": "Ligue 1",
-     "adv": "Monaco",
-     "placar": "1-2",
-     "min": 21,
-     "nota": 66.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-08-23",
-     "comp": "Ligue 1",
-     "adv": "Rennes",
-     "placar": "2-2",
-     "min": 45,
-     "nota": 65.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-08-16",
-     "comp": "Trophée des Champions",
-     "adv": "Lens",
-     "placar": "1-0",
-     "min": 30,
-     "nota": 67.0,
-     "tipo": "decisiva",
-     "mult": 1.2,
-     "motivo": "final de Trophée des Champions"
-    },
-    {
-     "data": "2026-08-12",
-     "comp": "UEFA Super Cup",
-     "adv": "Aston Villa",
-     "placar": "2-1",
-     "min": 45,
-     "nota": 70.0,
-     "tipo": "decisiva",
-     "mult": 1.36,
-     "motivo": "final de UEFA Super Cup"
-    }
-   ]
-  },
-  {
-   "posicao": 14,
+   "posicao": 5,
    "id_fotmob": 1253890,
    "nome": "Arda Güler",
    "time": "Real Madrid",
@@ -4633,281 +1850,7 @@
    ]
   },
   {
-   "posicao": 15,
-   "id_fotmob": 1342757,
-   "nome": "João Neves",
-   "time": "Paris Saint-Germain",
-   "funcao": "meio_central",
-   "C1": 76.08,
-   "C2": 26.54,
-   "C3": 87.98,
-   "C4": 56.02,
-   "C5": 100.0,
-   "RB": 64.26,
-   "confianca": "baixa",
-   "provisorio": true,
-   "lesao": null,
-   "retorno_previsto": null,
-   "vermelhos_a_conferir": [],
-   "jogos_avaliados": 17,
-   "minutos": 1201,
-   "gols": 1,
-   "assistencias": 3,
-   "detalhe": {
-    "c1": {
-     "A": 76.51133144475921,
-     "D": 75.42528735632185,
-     "n": 5.8,
-     "D_ajustado": 75.79552965919821,
-     "jogos_normais": 10,
-     "jogos_imp_dec": 7
-    },
-    "c2": {
-     "S": 24.674538731496618,
-     "conquistas": [
-      {
-       "competicao": "Trophée des Champions",
-       "time": "Paris Saint-Germain",
-       "resultado": "vice",
-       "V": 18,
-       "R": 0.25,
-       "D": 1.0,
-       "minutos": 0,
-       "Q": 0.0,
-       "P": 0.0,
-       "S": 0.0
-      },
-      {
-       "competicao": "UEFA Super Cup",
-       "time": "Paris Saint-Germain",
-       "resultado": "campeão",
-       "V": 28,
-       "R": 1.0,
-       "D": 1.0,
-       "minutos": 75,
-       "Q": 0.9,
-       "P": 0.881,
-       "S": 24.674538731496618
-      }
-     ]
-    },
-    "c3": {
-     "semanas": 14,
-     "media_semanal": 75.76735272060662,
-     "desvio": 6.15692511788696,
-     "E": 84.6076872052826,
-     "F": 85.26733883287503,
-     "pior_sequencia_abaixo_65": 0,
-     "Q": 100
-    },
-    "c4": {
-     "liga": "Ligue 1",
-     "minutos_liga": 708,
-     "bruta": 57.64894514767932,
-     "R": 0.7866666666666666,
-     "familias": {
-      "progressao": 57.8,
-      "criacao": 28.6,
-      "retencao": 81.4,
-      "pressao_def": 76.1,
-      "part_of": 32.6,
-      "eficiencia": 65.0
-     },
-     "ausentes": []
-    }
-   },
-   "jogos": [
-    {
-     "data": "2026-12-04",
-     "comp": "Ligue 1",
-     "adv": "Toulouse",
-     "placar": "0-2",
-     "min": 90,
-     "nota": 83.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-25",
-     "comp": "Champions League",
-     "adv": "Roma",
-     "placar": "2-2",
-     "min": 79,
-     "nota": 67.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-11-21",
-     "comp": "Ligue 1",
-     "adv": "Nice",
-     "placar": "2-3",
-     "min": 90,
-     "nota": 73.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-17",
-     "comp": "UEFA Nations League A",
-     "adv": "Wales",
-     "placar": "2-3",
-     "min": 90,
-     "nota": 83.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-07",
-     "comp": "Ligue 1",
-     "adv": "Troyes",
-     "placar": "1-0",
-     "min": 20,
-     "nota": 62.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-03",
-     "comp": "Champions League",
-     "adv": "Villarreal",
-     "placar": "0-6",
-     "min": 90,
-     "nota": 89.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-10-26",
-     "comp": "Ligue 1",
-     "adv": "Lyon",
-     "placar": "2-0",
-     "min": 57,
-     "nota": 73.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-10-20",
-     "comp": "Champions League",
-     "adv": "Barcelona",
-     "placar": "4-2",
-     "min": 90,
-     "nota": 86.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-10-17",
-     "comp": "Ligue 1",
-     "adv": "Strasbourg",
-     "placar": "1-3",
-     "min": 63,
-     "nota": 74.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-10-14",
-     "comp": "Champions League",
-     "adv": "Manchester City",
-     "placar": "2-4",
-     "min": 14,
-     "nota": 67.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-10-10",
-     "comp": "Ligue 1",
-     "adv": "Le Mans",
-     "placar": "3-1",
-     "min": 58,
-     "nota": 65.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-27",
-     "comp": "UEFA Nations League A",
-     "adv": "Norway",
-     "placar": "1-2",
-     "min": 55,
-     "nota": 71.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-20",
-     "comp": "Ligue 1",
-     "adv": "Marseille",
-     "placar": "1-2",
-     "min": 90,
-     "nota": 80.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "clássico"
-    },
-    {
-     "data": "2026-09-13",
-     "comp": "Ligue 1",
-     "adv": "Brest",
-     "placar": "0-1",
-     "min": 90,
-     "nota": 74.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-04",
-     "comp": "Ligue 1",
-     "adv": "Monaco",
-     "placar": "1-2",
-     "min": 90,
-     "nota": 71.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-08-23",
-     "comp": "Ligue 1",
-     "adv": "Rennes",
-     "placar": "2-2",
-     "min": 60,
-     "nota": 71.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-08-12",
-     "comp": "UEFA Super Cup",
-     "adv": "Aston Villa",
-     "placar": "2-1",
-     "min": 75,
-     "nota": 75.0,
-     "tipo": "decisiva",
-     "mult": 1.36,
-     "motivo": "final de UEFA Super Cup"
-    }
-   ]
-  },
-  {
-   "posicao": 16,
+   "posicao": 6,
    "id_fotmob": 614384,
    "nome": "Maximilian Mittelstädt",
    "time": "VfB Stuttgart",
@@ -5189,7 +2132,7 @@
    ]
   },
   {
-   "posicao": 17,
+   "posicao": 7,
    "id_fotmob": 675088,
    "nome": "Rodri",
    "time": "Barcelona",
@@ -5219,21 +2162,8 @@
      "jogos_imp_dec": 8
     },
     "c2": {
-     "S": 0.0,
-     "conquistas": [
-      {
-       "competicao": "Community Shield",
-       "time": "Manchester City",
-       "resultado": "vice",
-       "V": 18,
-       "R": 0.25,
-       "D": 1.0,
-       "minutos": 0,
-       "Q": 0.0,
-       "P": 0.0,
-       "S": 0.0
-      }
-     ]
+     "S": 0,
+     "conquistas": []
     },
     "c3": {
      "semanas": 13,
@@ -5494,7 +2424,7 @@
    ]
   },
   {
-   "posicao": 18,
+   "posicao": 8,
    "id_fotmob": 845943,
    "nome": "Cristian Cásseres",
    "time": "Toulouse",
@@ -5698,7 +2628,7 @@
    ]
   },
   {
-   "posicao": 19,
+   "posicao": 9,
    "id_fotmob": 541555,
    "nome": "Mattia Zaccagni",
    "time": "Lazio",
@@ -5904,7 +2834,7 @@
    ]
   },
   {
-   "posicao": 20,
+   "posicao": 10,
    "id_fotmob": 915156,
    "nome": "Christos Mandas",
    "time": "Lazio",
@@ -6142,301 +3072,7 @@
    ]
   },
   {
-   "posicao": 21,
-   "id_fotmob": 654096,
-   "nome": "Declan Rice",
-   "time": "Arsenal",
-   "funcao": "volante",
-   "C1": 76.55,
-   "C2": 13.64,
-   "C3": 90.03,
-   "C4": 61.47,
-   "C5": 100.0,
-   "RB": 62.43,
-   "confianca": "média",
-   "provisorio": true,
-   "lesao": null,
-   "retorno_previsto": null,
-   "vermelhos_a_conferir": [],
-   "jogos_avaliados": 20,
-   "minutos": 1608,
-   "gols": 1,
-   "assistencias": 6,
-   "detalhe": {
-    "c1": {
-     "A": 76.56469165659009,
-     "D": 76.53924050632911,
-     "n": 8.777777777777779,
-     "D_ajustado": 76.54572334648992,
-     "jogos_normais": 10,
-     "jogos_imp_dec": 10
-    },
-    "c2": {
-     "S": 11.732488930194954,
-     "conquistas": [
-      {
-       "competicao": "Community Shield",
-       "time": "Arsenal",
-       "resultado": "campeão",
-       "V": 18,
-       "R": 1.0,
-       "D": 1.0,
-       "minutos": 45,
-       "Q": 0.7,
-       "P": 0.652,
-       "S": 11.732488930194954
-      }
-     ]
-    },
-    "c3": {
-     "semanas": 14,
-     "media_semanal": 75.89729742718784,
-     "desvio": 5.229807189328737,
-     "E": 86.92548202667815,
-     "F": 88.00353356890459,
-     "pior_sequencia_abaixo_65": 1,
-     "Q": 100
-    },
-    "c4": {
-     "liga": "Premier League",
-     "minutos_liga": 946,
-     "bruta": 61.473076923076924,
-     "R": 1,
-     "familias": {
-      "pressao_def": 39.3,
-      "construcao": 82.1,
-      "retencao": 85.3,
-      "duelos": 40.4,
-      "part_of": 60.4
-     },
-     "ausentes": []
-    }
-   },
-   "jogos": [
-    {
-     "data": "2026-12-02",
-     "comp": "Premier League",
-     "adv": "Brentford",
-     "placar": "1-1",
-     "min": 29,
-     "nota": 63.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-11-24",
-     "comp": "Champions League",
-     "adv": "Borussia Dortmund",
-     "placar": "1-1",
-     "min": 90,
-     "nota": 76.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-11-21",
-     "comp": "Premier League",
-     "adv": "Newcastle United",
-     "placar": "2-2",
-     "min": 90,
-     "nota": 70.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-15",
-     "comp": "UEFA Nations League A",
-     "adv": "Spain",
-     "placar": "2-3",
-     "min": 90,
-     "nota": 81.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "seleção de elite"
-    },
-    {
-     "data": "2026-11-12",
-     "comp": "UEFA Nations League A",
-     "adv": "Croatia",
-     "placar": "2-1",
-     "min": 77,
-     "nota": 71.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "seleção de elite"
-    },
-    {
-     "data": "2026-11-07",
-     "comp": "Premier League",
-     "adv": "Hull City",
-     "placar": "1-0",
-     "min": 63,
-     "nota": 75.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-04",
-     "comp": "Champions League",
-     "adv": "Slavia Prague",
-     "placar": "1-2",
-     "min": 90,
-     "nota": 76.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-01",
-     "comp": "Premier League",
-     "adv": "Liverpool",
-     "placar": "0-1",
-     "min": 90,
-     "nota": 81.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-10-24",
-     "comp": "Premier League",
-     "adv": "Everton",
-     "placar": "2-0",
-     "min": 80,
-     "nota": 79.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-10-21",
-     "comp": "Champions League",
-     "adv": "Bayern München",
-     "placar": "2-2",
-     "min": 90,
-     "nota": 85.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-10-18",
-     "comp": "Premier League",
-     "adv": "Nottingham Forest",
-     "placar": "0-1",
-     "min": 90,
-     "nota": 81.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-10-13",
-     "comp": "Champions League",
-     "adv": "Lille",
-     "placar": "3-0",
-     "min": 90,
-     "nota": 77.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-10-10",
-     "comp": "Premier League",
-     "adv": "Leeds United",
-     "placar": "2-1",
-     "min": 90,
-     "nota": 83.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-09-19",
-     "comp": "Premier League",
-     "adv": "Brighton & Hove Albion",
-     "placar": "3-0",
-     "min": 90,
-     "nota": 67.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-09-12",
-     "comp": "Premier League",
-     "adv": "Sunderland",
-     "placar": "0-2",
-     "min": 81,
-     "nota": 83.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-09",
-     "comp": "Champions League",
-     "adv": "Napoli",
-     "placar": "0-1",
-     "min": 90,
-     "nota": 73.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-06",
-     "comp": "Premier League",
-     "adv": "Chelsea",
-     "placar": "2-1",
-     "min": 90,
-     "nota": 79.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-08-31",
-     "comp": "Premier League",
-     "adv": "Aston Villa",
-     "placar": "0-1",
-     "min": 85,
-     "nota": 77.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-08-21",
-     "comp": "Premier League",
-     "adv": "Coventry City",
-     "placar": "3-0",
-     "min": 68,
-     "nota": 72.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-08-16",
-     "comp": "Community Shield",
-     "adv": "Manchester City",
-     "placar": "3-0",
-     "min": 45,
-     "nota": 68.0,
-     "tipo": "decisiva",
-     "mult": 1.2,
-     "motivo": "final de Community Shield"
-    }
-   ]
-  },
-  {
-   "posicao": 22,
+   "posicao": 11,
    "id_fotmob": 1152455,
    "nome": "Florian Wirtz",
    "time": "Liverpool",
@@ -6773,7 +3409,7 @@
    ]
   },
   {
-   "posicao": 23,
+   "posicao": 12,
    "id_fotmob": 660301,
    "nome": "Donyell Malen",
    "time": "Roma",
@@ -7057,7 +3693,311 @@
    ]
   },
   {
-   "posicao": 24,
+   "posicao": 13,
+   "id_fotmob": 194165,
+   "nome": "Harry Kane",
+   "time": "Bayern München",
+   "funcao": "centroavante",
+   "C1": 82.02,
+   "C2": 0.0,
+   "C3": 89.31,
+   "C4": 69.12,
+   "C5": 100.0,
+   "RB": 61.94,
+   "confianca": "baixa",
+   "provisorio": true,
+   "lesao": "Ankle injury",
+   "retorno_previsto": "Early March 2027",
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 22,
+   "minutos": 1746,
+   "gols": 18,
+   "assistencias": 12,
+   "detalhe": {
+    "c1": {
+     "A": 83.49075081610447,
+     "D": 80.23821039903265,
+     "n": 9.188888888888888,
+     "D_ajustado": 81.03874450350794,
+     "jogos_normais": 12,
+     "jogos_imp_dec": 10
+    },
+    "c2": {
+     "S": 0,
+     "conquistas": []
+    },
+    "c3": {
+     "semanas": 14,
+     "media_semanal": 80.71859271548315,
+     "desvio": 7.589956459030277,
+     "E": 81.02510885242431,
+     "F": 91.00801832760597,
+     "pior_sequencia_abaixo_65": 1,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Bundesliga",
+     "minutos_liga": 735,
+     "bruta": 73.4140625,
+     "R": 0.8166666666666667,
+     "familias": {
+      "gols": 78.1,
+      "eficiencia": 58.6,
+      "criacao": 97.9,
+      "presenca": 61.9,
+      "pressao_def": 63.3,
+      "retencao": 79.8
+     },
+     "ausentes": []
+    }
+   },
+   "jogos": [
+    {
+     "data": "2026-11-20",
+     "comp": "Bundesliga",
+     "adv": "1. FC Köln",
+     "placar": "1-1",
+     "min": 20,
+     "nota": 60.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-15",
+     "comp": "UEFA Nations League A",
+     "adv": "Spain",
+     "placar": "2-3",
+     "min": 78,
+     "nota": 84.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "seleção de elite"
+    },
+    {
+     "data": "2026-11-12",
+     "comp": "UEFA Nations League A",
+     "adv": "Croatia",
+     "placar": "2-1",
+     "min": 90,
+     "nota": 76.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "seleção de elite"
+    },
+    {
+     "data": "2026-11-07",
+     "comp": "Bundesliga",
+     "adv": "Mainz 05",
+     "placar": "1-2",
+     "min": 90,
+     "nota": 91.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-03",
+     "comp": "Champions League",
+     "adv": "Atlético Madrid",
+     "placar": "0-2",
+     "min": 90,
+     "nota": 78.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-10-31",
+     "comp": "Bundesliga",
+     "adv": "Borussia Dortmund",
+     "placar": "2-2",
+     "min": 90,
+     "nota": 72.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "clássico"
+    },
+    {
+     "data": "2026-10-25",
+     "comp": "Bundesliga",
+     "adv": "Freiburg",
+     "placar": "1-3",
+     "min": 90,
+     "nota": 75.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-10-21",
+     "comp": "Champions League",
+     "adv": "Arsenal",
+     "placar": "2-2",
+     "min": 90,
+     "nota": 84.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-10-17",
+     "comp": "Bundesliga",
+     "adv": "RB Leipzig",
+     "placar": "6-1",
+     "min": 59,
+     "nota": 92.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-10-13",
+     "comp": "Champions League",
+     "adv": "Viking",
+     "placar": "3-3",
+     "min": 90,
+     "nota": 91.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-10-10",
+     "comp": "Bundesliga",
+     "adv": "Augsburg",
+     "placar": "2-2",
+     "min": 90,
+     "nota": 87.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-10-06",
+     "comp": "UEFA Nations League A",
+     "adv": "Czechia",
+     "placar": "3-0",
+     "min": 82,
+     "nota": 91.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-10-03",
+     "comp": "UEFA Nations League A",
+     "adv": "Croatia",
+     "placar": "0-7",
+     "min": 70,
+     "nota": 93.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "seleção de elite"
+    },
+    {
+     "data": "2026-09-29",
+     "comp": "UEFA Nations League A",
+     "adv": "Czechia",
+     "placar": "0-2",
+     "min": 71,
+     "nota": 74.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-26",
+     "comp": "UEFA Nations League A",
+     "adv": "Spain",
+     "placar": "2-3",
+     "min": 83,
+     "nota": 67.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "seleção de elite"
+    },
+    {
+     "data": "2026-09-18",
+     "comp": "Bundesliga",
+     "adv": "Union Berlin",
+     "placar": "7-0",
+     "min": 77,
+     "nota": 89.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-13",
+     "comp": "Bundesliga",
+     "adv": "Elversberg",
+     "placar": "1-2",
+     "min": 90,
+     "nota": 90.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-10",
+     "comp": "Champions League",
+     "adv": "Bodø/Glimt",
+     "placar": "5-0",
+     "min": 90,
+     "nota": 85.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-05",
+     "comp": "Bundesliga",
+     "adv": "Schalke 04",
+     "placar": "0-0",
+     "min": 45,
+     "nota": 63.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-02",
+     "comp": "DFB Pokal",
+     "adv": "VfL Osnabrück",
+     "placar": "1-4",
+     "min": 87,
+     "nota": 88.0,
+     "tipo": "decisiva",
+     "mult": 1.0,
+     "motivo": "mata-mata de copa nacional"
+    },
+    {
+     "data": "2026-08-28",
+     "comp": "Bundesliga",
+     "adv": "VfB Stuttgart",
+     "placar": "5-1",
+     "min": 84,
+     "nota": 71.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-08-22",
+     "comp": "Super Cup",
+     "adv": "Borussia Dortmund",
+     "placar": "1-2",
+     "min": 90,
+     "nota": 80.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": "supercopa (conta como jogo normal)"
+    }
+   ]
+  },
+  {
+   "posicao": 14,
    "id_fotmob": 1347574,
    "nome": "Nico Paz",
    "time": "Como",
@@ -7328,7 +4268,572 @@
    ]
   },
   {
-   "posicao": 25,
+   "posicao": 15,
+   "id_fotmob": 254308,
+   "nome": "Florian Thauvin",
+   "time": "Lens",
+   "funcao": "meia_ofensivo",
+   "C1": 79.19,
+   "C2": 0.0,
+   "C3": 89.71,
+   "C4": 74.49,
+   "C5": 100.0,
+   "RB": 61.83,
+   "confianca": "média",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 19,
+   "minutos": 1594,
+   "gols": 7,
+   "assistencias": 9,
+   "detalhe": {
+    "c1": {
+     "A": 80.79369918699187,
+     "D": 76.93442622950819,
+     "n": 6.777777777777778,
+     "D_ajustado": 78.11852134146339,
+     "jogos_normais": 12,
+     "jogos_imp_dec": 7
+    },
+    "c2": {
+     "S": 0,
+     "conquistas": []
+    },
+    "c3": {
+     "semanas": 14,
+     "media_semanal": 79.31000995734007,
+     "desvio": 7.216465197571442,
+     "E": 81.95883700607139,
+     "F": 91.17469879518072,
+     "pior_sequencia_abaixo_65": 0,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Ligue 1",
+     "minutos_liga": 1147,
+     "bruta": 74.48509803921569,
+     "R": 1,
+     "familias": {
+      "criacao": 98.8,
+      "progressao": 84.1,
+      "part_of": 94.0,
+      "eficiencia": 57.4,
+      "retencao": 57.5,
+      "pressao_def": 44.0
+     },
+     "ausentes": []
+    }
+   },
+   "jogos": [
+    {
+     "data": "2026-12-05",
+     "comp": "Ligue 1",
+     "adv": "Le Havre",
+     "placar": "0-1",
+     "min": 90,
+     "nota": 74.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-28",
+     "comp": "Ligue 1",
+     "adv": "Angers",
+     "placar": "2-5",
+     "min": 90,
+     "nota": 82.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-24",
+     "comp": "Champions League",
+     "adv": "RB Leipzig",
+     "placar": "3-1",
+     "min": 90,
+     "nota": 74.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-11-21",
+     "comp": "Ligue 1",
+     "adv": "Toulouse",
+     "placar": "1-1",
+     "min": 90,
+     "nota": 81.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-08",
+     "comp": "Ligue 1",
+     "adv": "Marseille",
+     "placar": "1-2",
+     "min": 90,
+     "nota": 73.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-11-04",
+     "comp": "Champions League",
+     "adv": "Como",
+     "placar": "1-9",
+     "min": 70,
+     "nota": 70.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-10-30",
+     "comp": "Ligue 1",
+     "adv": "Lille",
+     "placar": "1-0",
+     "min": 90,
+     "nota": 69.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "clássico"
+    },
+    {
+     "data": "2026-10-24",
+     "comp": "Ligue 1",
+     "adv": "Paris FC",
+     "placar": "2-1",
+     "min": 90,
+     "nota": 87.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-10-21",
+     "comp": "Champions League",
+     "adv": "Club Brugge",
+     "placar": "3-0",
+     "min": 32,
+     "nota": 64.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-10-17",
+     "comp": "Ligue 1",
+     "adv": "Troyes",
+     "placar": "1-3",
+     "min": 67,
+     "nota": 89.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-10-13",
+     "comp": "Champions League",
+     "adv": "Sporting CP",
+     "placar": "0-2",
+     "min": 90,
+     "nota": 84.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-10-09",
+     "comp": "Ligue 1",
+     "adv": "Lyon",
+     "placar": "2-1",
+     "min": 90,
+     "nota": 90.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-09-18",
+     "comp": "Ligue 1",
+     "adv": "Monaco",
+     "placar": "2-1",
+     "min": 90,
+     "nota": 74.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-09-13",
+     "comp": "Ligue 1",
+     "adv": "Le Mans",
+     "placar": "2-2",
+     "min": 90,
+     "nota": 76.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-10",
+     "comp": "Champions League",
+     "adv": "Slavia Prague",
+     "placar": "2-3",
+     "min": 90,
+     "nota": 86.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-05",
+     "comp": "Ligue 1",
+     "adv": "Lorient",
+     "placar": "0-1",
+     "min": 90,
+     "nota": 68.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-08-29",
+     "comp": "Ligue 1",
+     "adv": "Strasbourg",
+     "placar": "2-1",
+     "min": 90,
+     "nota": 82.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-08-22",
+     "comp": "Ligue 1",
+     "adv": "Auxerre",
+     "placar": "5-2",
+     "min": 90,
+     "nota": 93.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-08-16",
+     "comp": "Trophée des Champions",
+     "adv": "Paris Saint-Germain",
+     "placar": "1-0",
+     "min": 75,
+     "nota": 82.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": "supercopa (conta como jogo normal)"
+    }
+   ]
+  },
+  {
+   "posicao": 16,
+   "id_fotmob": 460632,
+   "nome": "Joshua Kimmich",
+   "time": "Bayern München",
+   "funcao": "volante",
+   "C1": 78.75,
+   "C2": 0.0,
+   "C3": 90.97,
+   "C4": 71.35,
+   "C5": 100.0,
+   "RB": 61.46,
+   "confianca": "baixa",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [
+    "2026-11-28 Bayern München x Hamburger SV (Bundesliga)"
+   ],
+   "jogos_avaliados": 21,
+   "minutos": 1765,
+   "gols": 2,
+   "assistencias": 7,
+   "detalhe": {
+    "c1": {
+     "A": 79.24114832535885,
+     "D": 78.125,
+     "n": 8.0,
+     "D_ajustado": 78.42940408873423,
+     "jogos_normais": 13,
+     "jogos_imp_dec": 8
+    },
+    "c2": {
+     "S": 0,
+     "conquistas": []
+    },
+    "c3": {
+     "semanas": 14,
+     "media_semanal": 79.09821082435688,
+     "desvio": 6.664142554235789,
+     "E": 83.33964361441053,
+     "F": 92.89267945984363,
+     "pior_sequencia_abaixo_65": 1,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Bundesliga",
+     "minutos_liga": 785,
+     "bruta": 74.47986111111112,
+     "R": 0.8722222222222222,
+     "familias": {
+      "pressao_def": 58.3,
+      "construcao": 95.9,
+      "retencao": 91.5,
+      "duelos": 54.2,
+      "part_of": 65.9
+     },
+     "ausentes": []
+    }
+   },
+   "jogos": [
+    {
+     "data": "2026-12-01",
+     "comp": "DFB Pokal",
+     "adv": "Hertha BSC",
+     "placar": "6-1",
+     "min": 90,
+     "nota": 89.0,
+     "tipo": "decisiva",
+     "mult": 1.0,
+     "motivo": "mata-mata de copa nacional"
+    },
+    {
+     "data": "2026-11-28",
+     "comp": "Bundesliga",
+     "adv": "Hamburger SV",
+     "placar": "0-0",
+     "min": 44,
+     "nota": 54.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-25",
+     "comp": "Champions League",
+     "adv": "Lille",
+     "placar": "2-1",
+     "min": 90,
+     "nota": 69.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-11-20",
+     "comp": "Bundesliga",
+     "adv": "1. FC Köln",
+     "placar": "1-1",
+     "min": 90,
+     "nota": 78.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-16",
+     "comp": "UEFA Nations League A",
+     "adv": "Netherlands",
+     "placar": "5-0",
+     "min": 90,
+     "nota": 81.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "seleção de elite"
+    },
+    {
+     "data": "2026-11-13",
+     "comp": "UEFA Nations League A",
+     "adv": "Serbia",
+     "placar": "1-3",
+     "min": 90,
+     "nota": 85.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-07",
+     "comp": "Bundesliga",
+     "adv": "Mainz 05",
+     "placar": "1-2",
+     "min": 86,
+     "nota": 86.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-03",
+     "comp": "Champions League",
+     "adv": "Atlético Madrid",
+     "placar": "0-2",
+     "min": 90,
+     "nota": 81.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-10-31",
+     "comp": "Bundesliga",
+     "adv": "Borussia Dortmund",
+     "placar": "2-2",
+     "min": 90,
+     "nota": 77.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "clássico"
+    },
+    {
+     "data": "2026-10-17",
+     "comp": "Bundesliga",
+     "adv": "RB Leipzig",
+     "placar": "6-1",
+     "min": 90,
+     "nota": 85.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-10-13",
+     "comp": "Champions League",
+     "adv": "Viking",
+     "placar": "3-3",
+     "min": 90,
+     "nota": 81.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-10-10",
+     "comp": "Bundesliga",
+     "adv": "Augsburg",
+     "placar": "2-2",
+     "min": 90,
+     "nota": 78.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-27",
+     "comp": "UEFA Nations League A",
+     "adv": "Greece",
+     "placar": "0-1",
+     "min": 90,
+     "nota": 78.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-24",
+     "comp": "UEFA Nations League A",
+     "adv": "Netherlands",
+     "placar": "1-1",
+     "min": 90,
+     "nota": 64.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "seleção de elite"
+    },
+    {
+     "data": "2026-09-18",
+     "comp": "Bundesliga",
+     "adv": "Union Berlin",
+     "placar": "7-0",
+     "min": 90,
+     "nota": 76.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-13",
+     "comp": "Bundesliga",
+     "adv": "Elversberg",
+     "placar": "1-2",
+     "min": 25,
+     "nota": 69.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-10",
+     "comp": "Champions League",
+     "adv": "Bodø/Glimt",
+     "placar": "5-0",
+     "min": 80,
+     "nota": 78.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-05",
+     "comp": "Bundesliga",
+     "adv": "Schalke 04",
+     "placar": "0-0",
+     "min": 90,
+     "nota": 82.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-02",
+     "comp": "DFB Pokal",
+     "adv": "VfL Osnabrück",
+     "placar": "1-4",
+     "min": 90,
+     "nota": 79.0,
+     "tipo": "decisiva",
+     "mult": 1.0,
+     "motivo": "mata-mata de copa nacional"
+    },
+    {
+     "data": "2026-08-28",
+     "comp": "Bundesliga",
+     "adv": "VfB Stuttgart",
+     "placar": "5-1",
+     "min": 90,
+     "nota": 90.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-08-22",
+     "comp": "Super Cup",
+     "adv": "Borussia Dortmund",
+     "placar": "1-2",
+     "min": 90,
+     "nota": 75.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": "supercopa (conta como jogo normal)"
+    }
+   ]
+  },
+  {
+   "posicao": 17,
    "id_fotmob": 540097,
    "nome": "Patrik Schick",
    "time": "Bayer Leverkusen",
@@ -7610,73 +5115,386 @@
    ]
   },
   {
-   "posicao": 26,
-   "id_fotmob": 562727,
-   "nome": "David Raya",
-   "time": "Arsenal",
-   "funcao": "goleiro",
-   "C1": 72.88,
-   "C2": 20.15,
-   "C3": 75.4,
-   "C4": 67.64,
+   "posicao": 18,
+   "id_fotmob": 1061249,
+   "nome": "Vítinha",
+   "time": "Paris Saint-Germain",
+   "funcao": "meio_central",
+   "C1": 77.37,
+   "C2": 0.0,
+   "C3": 88.41,
+   "C4": 75.44,
    "C5": 100.0,
-   "RB": 60.77,
+   "RB": 61.08,
+   "confianca": "baixa",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 24,
+   "minutos": 1898,
+   "gols": 4,
+   "assistencias": 2,
+   "detalhe": {
+    "c1": {
+     "A": 74.74132492113564,
+     "D": 81.0,
+     "n": 7.0,
+     "D_ajustado": 79.1223974763407,
+     "jogos_normais": 17,
+     "jogos_imp_dec": 7
+    },
+    "c2": {
+     "S": 0,
+     "conquistas": []
+    },
+    "c3": {
+     "semanas": 17,
+     "media_semanal": 76.62696775437182,
+     "desvio": 6.35787543347791,
+     "E": 84.10531141630523,
+     "F": 86.60980810234541,
+     "pior_sequencia_abaixo_65": 1,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Ligue 1",
+     "minutos_liga": 829,
+     "bruta": 77.6175105485232,
+     "R": 0.9211111111111111,
+     "familias": {
+      "progressao": 84.6,
+      "criacao": 82.3,
+      "retencao": 91.1,
+      "pressao_def": 44.5,
+      "part_of": 64.2,
+      "eficiencia": 86.7
+     },
+     "ausentes": []
+    }
+   },
+   "jogos": [
+    {
+     "data": "2026-12-04",
+     "comp": "Ligue 1",
+     "adv": "Toulouse",
+     "placar": "0-2",
+     "min": 73,
+     "nota": 78.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-28",
+     "comp": "Ligue 1",
+     "adv": "Lorient",
+     "placar": "2-0",
+     "min": 80,
+     "nota": 78.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-25",
+     "comp": "Champions League",
+     "adv": "Roma",
+     "placar": "2-2",
+     "min": 90,
+     "nota": 74.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-11-17",
+     "comp": "UEFA Nations League A",
+     "adv": "Wales",
+     "placar": "2-3",
+     "min": 71,
+     "nota": 66.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-14",
+     "comp": "UEFA Nations League A",
+     "adv": "Denmark",
+     "placar": "1-4",
+     "min": 83,
+     "nota": 64.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-07",
+     "comp": "Ligue 1",
+     "adv": "Troyes",
+     "placar": "1-0",
+     "min": 90,
+     "nota": 79.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-03",
+     "comp": "Champions League",
+     "adv": "Villarreal",
+     "placar": "0-6",
+     "min": 74,
+     "nota": 82.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-10-26",
+     "comp": "Ligue 1",
+     "adv": "Lyon",
+     "placar": "2-0",
+     "min": 90,
+     "nota": 80.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-10-20",
+     "comp": "Champions League",
+     "adv": "Barcelona",
+     "placar": "4-2",
+     "min": 90,
+     "nota": 78.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-10-17",
+     "comp": "Ligue 1",
+     "adv": "Strasbourg",
+     "placar": "1-3",
+     "min": 36,
+     "nota": 69.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-10-14",
+     "comp": "Champions League",
+     "adv": "Manchester City",
+     "placar": "2-4",
+     "min": 90,
+     "nota": 86.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-10-10",
+     "comp": "Ligue 1",
+     "adv": "Le Mans",
+     "placar": "3-1",
+     "min": 31,
+     "nota": 67.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-10-04",
+     "comp": "UEFA Nations League A",
+     "adv": "Norway",
+     "placar": "2-1",
+     "min": 86,
+     "nota": 80.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-10-01",
+     "comp": "UEFA Nations League A",
+     "adv": "Denmark",
+     "placar": "2-4",
+     "min": 90,
+     "nota": 82.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-27",
+     "comp": "UEFA Nations League A",
+     "adv": "Norway",
+     "placar": "1-2",
+     "min": 35,
+     "nota": 64.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-24",
+     "comp": "UEFA Nations League A",
+     "adv": "Wales",
+     "placar": "1-0",
+     "min": 90,
+     "nota": 74.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-20",
+     "comp": "Ligue 1",
+     "adv": "Marseille",
+     "placar": "1-2",
+     "min": 90,
+     "nota": 83.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "clássico"
+    },
+    {
+     "data": "2026-09-13",
+     "comp": "Ligue 1",
+     "adv": "Brest",
+     "placar": "0-1",
+     "min": 90,
+     "nota": 78.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-09",
+     "comp": "Champions League",
+     "adv": "Slovan Bratislava",
+     "placar": "6-1",
+     "min": 90,
+     "nota": 80.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-04",
+     "comp": "Ligue 1",
+     "adv": "Monaco",
+     "placar": "1-2",
+     "min": 90,
+     "nota": 77.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-08-28",
+     "comp": "Ligue 1",
+     "adv": "Lille",
+     "placar": "2-2",
+     "min": 90,
+     "nota": 89.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-08-23",
+     "comp": "Ligue 1",
+     "adv": "Rennes",
+     "placar": "2-2",
+     "min": 69,
+     "nota": 69.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-08-16",
+     "comp": "Trophée des Champions",
+     "adv": "Lens",
+     "placar": "1-0",
+     "min": 90,
+     "nota": 73.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": "supercopa (conta como jogo normal)"
+    },
+    {
+     "data": "2026-08-12",
+     "comp": "UEFA Super Cup",
+     "adv": "Aston Villa",
+     "placar": "2-1",
+     "min": 90,
+     "nota": 71.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": "supercopa (conta como jogo normal)"
+    }
+   ]
+  },
+  {
+   "posicao": 19,
+   "id_fotmob": 534670,
+   "nome": "Martin Ødegaard",
+   "time": "Arsenal",
+   "funcao": "meio_central",
+   "C1": 77.91,
+   "C2": 0.0,
+   "C3": 90.86,
+   "C4": 70.08,
+   "C5": 100.0,
+   "RB": 60.95,
    "confianca": "média",
    "provisorio": true,
    "lesao": null,
    "retorno_previsto": null,
    "vermelhos_a_conferir": [],
-   "jogos_avaliados": 19,
-   "minutos": 1690,
-   "gols": 0,
-   "assistencias": 0,
+   "jogos_avaliados": 27,
+   "minutos": 2050,
+   "gols": 6,
+   "assistencias": 7,
    "detalhe": {
     "c1": {
-     "A": 74.77319587628865,
-     "D": 70.46341463414635,
-     "n": 8.2,
-     "D_ajustado": 71.61782032400589,
-     "jogos_normais": 11,
-     "jogos_imp_dec": 8
+     "A": 80.2745259686727,
+     "D": 75.0704898446834,
+     "n": 9.3,
+     "D_ajustado": 76.33976694809542,
+     "jogos_normais": 15,
+     "jogos_imp_dec": 12
     },
     "c2": {
-     "S": 18.0,
-     "conquistas": [
-      {
-       "competicao": "Community Shield",
-       "time": "Arsenal",
-       "resultado": "campeão",
-       "V": 18,
-       "R": 1.0,
-       "D": 1.0,
-       "minutos": 90,
-       "Q": 1.0,
-       "P": 1.0,
-       "S": 18.0
-      }
-     ]
+     "S": 0,
+     "conquistas": []
     },
     "c3": {
-     "semanas": 14,
-     "media_semanal": 71.52016129032258,
-     "desvio": 7.596263723346538,
-     "E": 81.00934069163365,
-     "F": 66.7741935483871,
-     "pior_sequencia_abaixo_65": 2,
-     "Q": 85
+     "semanas": 16,
+     "media_semanal": 77.8195096764801,
+     "desvio": 6.073102789145932,
+     "E": 84.81724302713516,
+     "F": 91.50407128591182,
+     "pior_sequencia_abaixo_65": 1,
+     "Q": 100
     },
     "c4": {
      "liga": "Premier League",
-     "minutos_liga": 1150,
-     "bruta": 67.64,
+     "minutos_liga": 1066,
+     "bruta": 70.07551020408162,
      "R": 1,
      "familias": {
-      "gk_defesa": 48.0,
-      "gk_distrib": 69.0,
-      "gk_area": 77.6,
-      "gk_libero": 80.0,
-      "gk_erros": 100.0,
-      "gk_especial": 100.0
+      "progressao": 73.1,
+      "criacao": 76.4,
+      "retencao": 91.0,
+      "pressao_def": 40.0,
+      "part_of": 66.0,
+      "eficiencia": 57.3
      },
      "ausentes": []
     }
@@ -7688,7 +5506,7 @@
      "adv": "Brentford",
      "placar": "1-1",
      "min": 90,
-     "nota": 72.0,
+     "nota": 81.0,
      "tipo": "importante",
      "mult": 1.0,
      "motivo": "adversário do topo"
@@ -7698,8 +5516,19 @@
      "comp": "Premier League",
      "adv": "Manchester City",
      "placar": "2-2",
+     "min": 58,
+     "nota": 72.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-11-24",
+     "comp": "Champions League",
+     "adv": "Borussia Dortmund",
+     "placar": "1-1",
      "min": 90,
-     "nota": 61.0,
+     "nota": 83.0,
      "tipo": "importante",
      "mult": 1.0,
      "motivo": "adversário do topo"
@@ -7709,8 +5538,30 @@
      "comp": "Premier League",
      "adv": "Newcastle United",
      "placar": "2-2",
-     "min": 70,
-     "nota": 59.0,
+     "min": 89,
+     "nota": 69.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-17",
+     "comp": "UEFA Nations League A",
+     "adv": "Denmark",
+     "placar": "2-3",
+     "min": 90,
+     "nota": 89.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-14",
+     "comp": "UEFA Nations League A",
+     "adv": "Wales",
+     "placar": "3-1",
+     "min": 89,
+     "nota": 76.0,
      "tipo": "normal",
      "mult": 1.0,
      "motivo": ""
@@ -7721,7 +5572,7 @@
      "adv": "Hull City",
      "placar": "1-0",
      "min": 90,
-     "nota": 82.0,
+     "nota": 85.0,
      "tipo": "normal",
      "mult": 1.0,
      "motivo": ""
@@ -7731,8 +5582,8 @@
      "comp": "Champions League",
      "adv": "Slavia Prague",
      "placar": "1-2",
-     "min": 90,
-     "nota": 84.0,
+     "min": 12,
+     "nota": 60.0,
      "tipo": "normal",
      "mult": 1.0,
      "motivo": ""
@@ -7742,11 +5593,22 @@
      "comp": "Premier League",
      "adv": "Liverpool",
      "placar": "0-1",
-     "min": 90,
-     "nota": 72.0,
+     "min": 88,
+     "nota": 76.0,
      "tipo": "importante",
      "mult": 1.0,
      "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-10-27",
+     "comp": "EFL Cup",
+     "adv": "Fleetwood Town",
+     "placar": "1-1",
+     "min": 45,
+     "nota": 75.0,
+     "tipo": "decisiva",
+     "mult": 1.0,
+     "motivo": "mata-mata de copa nacional"
     },
     {
      "data": "2026-10-24",
@@ -7754,7 +5616,7 @@
      "adv": "Everton",
      "placar": "2-0",
      "min": 90,
-     "nota": 77.0,
+     "nota": 75.0,
      "tipo": "normal",
      "mult": 1.0,
      "motivo": ""
@@ -7764,8 +5626,8 @@
      "comp": "Champions League",
      "adv": "Bayern München",
      "placar": "2-2",
-     "min": 90,
-     "nota": 72.0,
+     "min": 85,
+     "nota": 80.0,
      "tipo": "importante",
      "mult": 1.0,
      "motivo": "adversário do topo"
@@ -7776,7 +5638,7 @@
      "adv": "Nottingham Forest",
      "placar": "0-1",
      "min": 90,
-     "nota": 77.0,
+     "nota": 72.0,
      "tipo": "normal",
      "mult": 1.0,
      "motivo": ""
@@ -7786,8 +5648,8 @@
      "comp": "Champions League",
      "adv": "Lille",
      "placar": "3-0",
-     "min": 90,
-     "nota": 67.0,
+     "min": 25,
+     "nota": 68.0,
      "tipo": "importante",
      "mult": 1.0,
      "motivo": "adversário do topo"
@@ -7797,19 +5659,52 @@
      "comp": "Premier League",
      "adv": "Leeds United",
      "placar": "2-1",
-     "min": 90,
-     "nota": 78.0,
+     "min": 89,
+     "nota": 73.0,
      "tipo": "importante",
      "mult": 1.0,
      "motivo": "adversário do topo"
     },
     {
-     "data": "2026-10-03",
+     "data": "2026-10-04",
      "comp": "UEFA Nations League A",
-     "adv": "Czechia",
-     "placar": "3-1",
+     "adv": "Portugal",
+     "placar": "2-1",
      "min": 90,
-     "nota": 61.0,
+     "nota": 77.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "seleção de elite"
+    },
+    {
+     "data": "2026-10-01",
+     "comp": "UEFA Nations League A",
+     "adv": "Wales",
+     "placar": "2-1",
+     "min": 90,
+     "nota": 78.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-27",
+     "comp": "UEFA Nations League A",
+     "adv": "Portugal",
+     "placar": "1-2",
+     "min": 90,
+     "nota": 74.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "seleção de elite"
+    },
+    {
+     "data": "2026-09-24",
+     "comp": "UEFA Nations League A",
+     "adv": "Denmark",
+     "placar": "3-2",
+     "min": 90,
+     "nota": 86.0,
      "tipo": "normal",
      "mult": 1.0,
      "motivo": ""
@@ -7819,19 +5714,30 @@
      "comp": "Premier League",
      "adv": "Brighton & Hove Albion",
      "placar": "3-0",
-     "min": 90,
-     "nota": 61.0,
+     "min": 73,
+     "nota": 60.0,
      "tipo": "importante",
      "mult": 1.0,
      "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-09-15",
+     "comp": "EFL Cup",
+     "adv": "Ipswich Town",
+     "placar": "2-4",
+     "min": 14,
+     "nota": 62.0,
+     "tipo": "decisiva",
+     "mult": 1.0,
+     "motivo": "mata-mata de copa nacional"
     },
     {
      "data": "2026-09-12",
      "comp": "Premier League",
      "adv": "Sunderland",
      "placar": "0-2",
-     "min": 90,
-     "nota": 89.0,
+     "min": 85,
+     "nota": 80.0,
      "tipo": "normal",
      "mult": 1.0,
      "motivo": ""
@@ -7842,7 +5748,7 @@
      "adv": "Napoli",
      "placar": "0-1",
      "min": 90,
-     "nota": 74.0,
+     "nota": 90.0,
      "tipo": "normal",
      "mult": 1.0,
      "motivo": ""
@@ -7852,8 +5758,8 @@
      "comp": "Premier League",
      "adv": "Chelsea",
      "placar": "2-1",
-     "min": 90,
-     "nota": 72.0,
+     "min": 77,
+     "nota": 84.0,
      "tipo": "normal",
      "mult": 1.0,
      "motivo": ""
@@ -7863,8 +5769,8 @@
      "comp": "Premier League",
      "adv": "Aston Villa",
      "placar": "0-1",
-     "min": 90,
-     "nota": 71.0,
+     "min": 71,
+     "nota": 70.0,
      "tipo": "normal",
      "mult": 1.0,
      "motivo": ""
@@ -7874,8 +5780,8 @@
      "comp": "Premier League",
      "adv": "Coventry City",
      "placar": "3-0",
-     "min": 90,
-     "nota": 73.0,
+     "min": 76,
+     "nota": 86.0,
      "tipo": "normal",
      "mult": 1.0,
      "motivo": ""
@@ -7885,16 +5791,299 @@
      "comp": "Community Shield",
      "adv": "Manchester City",
      "placar": "3-0",
-     "min": 90,
-     "nota": 79.0,
-     "tipo": "decisiva",
-     "mult": 1.2,
-     "motivo": "final de Community Shield"
+     "min": 84,
+     "nota": 86.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": "supercopa (conta como jogo normal)"
     }
    ]
   },
   {
-   "posicao": 27,
+   "posicao": 20,
+   "id_fotmob": 1339208,
+   "nome": "Désiré Doué",
+   "time": "Paris Saint-Germain",
+   "funcao": "ponta",
+   "C1": 79.03,
+   "C2": 0.0,
+   "C3": 88.44,
+   "C4": 68.5,
+   "C5": 100.0,
+   "RB": 60.62,
+   "confianca": "baixa",
+   "provisorio": true,
+   "lesao": "Cruciate ligament injury",
+   "retorno_previsto": "Out for season",
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 20,
+   "minutos": 1257,
+   "gols": 7,
+   "assistencias": 6,
+   "detalhe": {
+    "c1": {
+     "A": 78.97431506849315,
+     "D": 79.111441307578,
+     "n": 7.477777777777778,
+     "D_ajustado": 79.07217928790365,
+     "jogos_normais": 10,
+     "jogos_imp_dec": 10
+    },
+    "c2": {
+     "S": 0,
+     "conquistas": []
+    },
+    "c3": {
+     "semanas": 15,
+     "media_semanal": 78.15241728723544,
+     "desvio": 7.26562156645393,
+     "E": 81.83594608386517,
+     "F": 88.43915343915344,
+     "pior_sequencia_abaixo_65": 1,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Ligue 1",
+     "minutos_liga": 570,
+     "bruta": 79.21196078431372,
+     "R": 0.6333333333333333,
+     "familias": {
+      "gols": 82.9,
+      "dribles": 93.1,
+      "criacao": 76.8,
+      "cruzamentos": 66.1,
+      "eficiencia": 89.6,
+      "pressao_def": 63.4,
+      "retencao": 69.4
+     },
+     "ausentes": []
+    }
+   },
+   "jogos": [
+    {
+     "data": "2026-11-21",
+     "comp": "Ligue 1",
+     "adv": "Nice",
+     "placar": "2-3",
+     "min": 44,
+     "nota": 77.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-12",
+     "comp": "UEFA Nations League A",
+     "adv": "Italy",
+     "placar": "3-1",
+     "min": 77,
+     "nota": 67.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "seleção de elite"
+    },
+    {
+     "data": "2026-11-07",
+     "comp": "Ligue 1",
+     "adv": "Troyes",
+     "placar": "1-0",
+     "min": 90,
+     "nota": 77.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-03",
+     "comp": "Champions League",
+     "adv": "Villarreal",
+     "placar": "0-6",
+     "min": 74,
+     "nota": 88.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-10-26",
+     "comp": "Ligue 1",
+     "adv": "Lyon",
+     "placar": "2-0",
+     "min": 81,
+     "nota": 75.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-10-20",
+     "comp": "Champions League",
+     "adv": "Barcelona",
+     "placar": "4-2",
+     "min": 78,
+     "nota": 90.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-10-17",
+     "comp": "Ligue 1",
+     "adv": "Strasbourg",
+     "placar": "1-3",
+     "min": 36,
+     "nota": 74.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-10-14",
+     "comp": "Champions League",
+     "adv": "Manchester City",
+     "placar": "2-4",
+     "min": 66,
+     "nota": 86.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-10-10",
+     "comp": "Ligue 1",
+     "adv": "Le Mans",
+     "placar": "3-1",
+     "min": 18,
+     "nota": 64.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-10-05",
+     "comp": "UEFA Nations League A",
+     "adv": "Belgium",
+     "placar": "4-1",
+     "min": 18,
+     "nota": 88.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "seleção de elite"
+    },
+    {
+     "data": "2026-10-02",
+     "comp": "UEFA Nations League A",
+     "adv": "Italy",
+     "placar": "1-1",
+     "min": 76,
+     "nota": 76.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "seleção de elite"
+    },
+    {
+     "data": "2026-09-28",
+     "comp": "UEFA Nations League A",
+     "adv": "Belgium",
+     "placar": "0-1",
+     "min": 90,
+     "nota": 85.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "seleção de elite"
+    },
+    {
+     "data": "2026-09-25",
+     "comp": "UEFA Nations League A",
+     "adv": "Turkiye",
+     "placar": "0-1",
+     "min": 31,
+     "nota": 62.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-20",
+     "comp": "Ligue 1",
+     "adv": "Marseille",
+     "placar": "1-2",
+     "min": 79,
+     "nota": 85.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "clássico"
+    },
+    {
+     "data": "2026-09-13",
+     "comp": "Ligue 1",
+     "adv": "Brest",
+     "placar": "0-1",
+     "min": 24,
+     "nota": 66.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-04",
+     "comp": "Ligue 1",
+     "adv": "Monaco",
+     "placar": "1-2",
+     "min": 63,
+     "nota": 74.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-08-28",
+     "comp": "Ligue 1",
+     "adv": "Lille",
+     "placar": "2-2",
+     "min": 45,
+     "nota": 65.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-08-23",
+     "comp": "Ligue 1",
+     "adv": "Rennes",
+     "placar": "2-2",
+     "min": 90,
+     "nota": 77.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-08-16",
+     "comp": "Trophée des Champions",
+     "adv": "Lens",
+     "placar": "1-0",
+     "min": 90,
+     "nota": 83.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": "supercopa (conta como jogo normal)"
+    },
+    {
+     "data": "2026-08-12",
+     "comp": "UEFA Super Cup",
+     "adv": "Aston Villa",
+     "placar": "2-1",
+     "min": 87,
+     "nota": 87.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": "supercopa (conta como jogo normal)"
+    }
+   ]
+  },
+  {
+   "posicao": 21,
    "id_fotmob": 1083323,
    "nome": "Pedri",
    "time": "Barcelona",
@@ -8252,7 +6441,7 @@
    ]
   },
   {
-   "posicao": 28,
+   "posicao": 22,
    "id_fotmob": 422685,
    "nome": "Bruno Fernandes",
    "time": "Manchester United",
@@ -8578,7 +6767,7 @@
    ]
   },
   {
-   "posicao": 29,
+   "posicao": 23,
    "id_fotmob": 690230,
    "nome": "Lautaro Martínez",
    "time": "Inter",
@@ -8772,86 +6961,352 @@
    ]
   },
   {
-   "posicao": 30,
-   "id_fotmob": 961995,
-   "nome": "Bukayo Saka",
-   "time": "Arsenal",
-   "funcao": "ponta",
-   "C1": 76.03,
-   "C2": 11.48,
-   "C3": 84.79,
-   "C4": 56.08,
+   "posicao": 24,
+   "id_fotmob": 1137668,
+   "nome": "Moisés Caicedo",
+   "time": "Chelsea",
+   "funcao": "volante",
+   "C1": 76.07,
+   "C2": 0.0,
+   "C3": 89.12,
+   "C4": 65.76,
    "C5": 100.0,
-   "RB": 59.85,
+   "RB": 59.31,
    "confianca": "baixa",
    "provisorio": true,
-   "lesao": "Muscle injury",
-   "retorno_previsto": "Back in training",
+   "lesao": null,
+   "retorno_previsto": null,
    "vermelhos_a_conferir": [],
-   "jogos_avaliados": 14,
-   "minutos": 980,
-   "gols": 6,
+   "jogos_avaliados": 11,
+   "minutos": 802,
+   "gols": 1,
    "assistencias": 1,
    "detalhe": {
     "c1": {
-     "A": 77.30823117338004,
-     "D": 73.79036144578313,
-     "n": 4.611111111111111,
-     "D_ajustado": 75.17696703184323,
+     "A": 74.00493421052632,
+     "D": 82.07768924302789,
+     "n": 2.2311111111111113,
+     "D_ajustado": 77.44802939006394,
      "jogos_normais": 7,
-     "jogos_imp_dec": 7
+     "jogos_imp_dec": 4
     },
     "c2": {
-     "S": 9.75110887563229,
-     "conquistas": [
-      {
-       "competicao": "Community Shield",
-       "time": "Arsenal",
-       "resultado": "campeão",
-       "V": 18,
-       "R": 1.0,
-       "D": 1.0,
-       "minutos": 30,
-       "Q": 0.6,
-       "P": 0.542,
-       "S": 9.75110887563229
-      }
-     ]
+     "S": 0,
+     "conquistas": []
     },
     "c3": {
-     "semanas": 10,
-     "media_semanal": 74.70387615431552,
-     "desvio": 6.7658735009817645,
-     "E": 83.08531624754559,
-     "F": 79.35565458268097,
+     "semanas": 9,
+     "media_semanal": 74.82130926858454,
+     "desvio": 5.598602486749019,
+     "E": 86.00349378312745,
+     "F": 86.70788253477589,
      "pior_sequencia_abaixo_65": 1,
      "Q": 100
     },
     "c4": {
      "liga": "Premier League",
-     "minutos_liga": 598,
-     "bruta": 59.15527210884354,
-     "R": 0.6644444444444444,
+     "minutos_liga": 734,
+     "bruta": 69.32115384615383,
+     "R": 0.8155555555555556,
      "familias": {
-      "gols": 79.2,
-      "dribles": 50.1,
-      "criacao": 37.5,
-      "cruzamentos": 72.3,
-      "eficiencia": 69.7,
-      "pressao_def": 51.3,
-      "retencao": 56.9
+      "pressao_def": 57.1,
+      "construcao": 69.2,
+      "retencao": 85.1,
+      "duelos": 76.9,
+      "part_of": 63.2
      },
      "ausentes": []
     }
    },
    "jogos": [
     {
+     "data": "2026-12-05",
+     "comp": "Premier League",
+     "adv": "Liverpool",
+     "placar": "3-0",
+     "min": 90,
+     "nota": 92.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-12-02",
+     "comp": "Premier League",
+     "adv": "Crystal Palace",
+     "placar": "2-1",
+     "min": 90,
+     "nota": 78.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-27",
+     "comp": "Premier League",
+     "adv": "Nottingham Forest",
+     "placar": "3-2",
+     "min": 90,
+     "nota": 74.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-21",
+     "comp": "Premier League",
+     "adv": "Leeds United",
+     "placar": "1-4",
+     "min": 22,
+     "nota": 66.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-11-08",
+     "comp": "Premier League",
+     "adv": "Sunderland",
+     "placar": "1-0",
+     "min": 90,
+     "nota": 76.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-10-31",
+     "comp": "Premier League",
+     "adv": "Manchester United",
+     "placar": "2-0",
+     "min": 87,
+     "nota": 72.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-10-28",
+     "comp": "EFL Cup",
+     "adv": "Liverpool",
+     "placar": "1-1",
+     "min": 68,
+     "nota": 79.0,
+     "tipo": "decisiva",
+     "mult": 1.1,
+     "motivo": "mata-mata de copa nacional"
+    },
+    {
+     "data": "2026-10-24",
+     "comp": "Premier League",
+     "adv": "Tottenham Hotspur",
+     "placar": "0-2",
+     "min": 90,
+     "nota": 67.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-10-17",
+     "comp": "Premier League",
+     "adv": "Everton",
+     "placar": "0-2",
+     "min": 89,
+     "nota": 77.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-10-10",
+     "comp": "Premier League",
+     "adv": "AFC Bournemouth",
+     "placar": "5-1",
+     "min": 72,
+     "nota": 74.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-08-30",
+     "comp": "Premier League",
+     "adv": "Brighton & Hove Albion",
+     "placar": "4-3",
+     "min": 14,
+     "nota": 60.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    }
+   ]
+  },
+  {
+   "posicao": 25,
+   "id_fotmob": 654096,
+   "nome": "Declan Rice",
+   "time": "Arsenal",
+   "funcao": "volante",
+   "C1": 76.58,
+   "C2": 0.0,
+   "C3": 90.03,
+   "C4": 61.47,
+   "C5": 100.0,
+   "RB": 59.03,
+   "confianca": "média",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 20,
+   "minutos": 1608,
+   "gols": 1,
+   "assistencias": 6,
+   "detalhe": {
+    "c1": {
+     "A": 76.12270642201835,
+     "D": 77.16576086956522,
+     "n": 8.177777777777777,
+     "D_ajustado": 76.88581583891148,
+     "jogos_normais": 11,
+     "jogos_imp_dec": 9
+    },
+    "c2": {
+     "S": 0,
+     "conquistas": []
+    },
+    "c3": {
+     "semanas": 14,
+     "media_semanal": 75.89729742718784,
+     "desvio": 5.229807189328737,
+     "E": 86.92548202667815,
+     "F": 88.00353356890459,
+     "pior_sequencia_abaixo_65": 1,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Premier League",
+     "minutos_liga": 946,
+     "bruta": 61.473076923076924,
+     "R": 1,
+     "familias": {
+      "pressao_def": 39.3,
+      "construcao": 82.1,
+      "retencao": 85.3,
+      "duelos": 40.4,
+      "part_of": 60.4
+     },
+     "ausentes": []
+    }
+   },
+   "jogos": [
+    {
+     "data": "2026-12-02",
+     "comp": "Premier League",
+     "adv": "Brentford",
+     "placar": "1-1",
+     "min": 29,
+     "nota": 63.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-11-24",
+     "comp": "Champions League",
+     "adv": "Borussia Dortmund",
+     "placar": "1-1",
+     "min": 90,
+     "nota": 76.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-11-21",
+     "comp": "Premier League",
+     "adv": "Newcastle United",
+     "placar": "2-2",
+     "min": 90,
+     "nota": 70.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-15",
+     "comp": "UEFA Nations League A",
+     "adv": "Spain",
+     "placar": "2-3",
+     "min": 90,
+     "nota": 81.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "seleção de elite"
+    },
+    {
+     "data": "2026-11-12",
+     "comp": "UEFA Nations League A",
+     "adv": "Croatia",
+     "placar": "2-1",
+     "min": 77,
+     "nota": 71.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "seleção de elite"
+    },
+    {
+     "data": "2026-11-07",
+     "comp": "Premier League",
+     "adv": "Hull City",
+     "placar": "1-0",
+     "min": 63,
+     "nota": 75.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-04",
+     "comp": "Champions League",
+     "adv": "Slavia Prague",
+     "placar": "1-2",
+     "min": 90,
+     "nota": 76.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-01",
+     "comp": "Premier League",
+     "adv": "Liverpool",
+     "placar": "0-1",
+     "min": 90,
+     "nota": 81.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-10-24",
+     "comp": "Premier League",
+     "adv": "Everton",
+     "placar": "2-0",
+     "min": 80,
+     "nota": 79.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
      "data": "2026-10-21",
      "comp": "Champions League",
      "adv": "Bayern München",
      "placar": "2-2",
-     "min": 10,
-     "nota": 66.0,
+     "min": 90,
+     "nota": 85.0,
      "tipo": "importante",
      "mult": 1.0,
      "motivo": "adversário do topo"
@@ -8862,7 +7317,7 @@
      "adv": "Nottingham Forest",
      "placar": "0-1",
      "min": 90,
-     "nota": 69.0,
+     "nota": 81.0,
      "tipo": "normal",
      "mult": 1.0,
      "motivo": ""
@@ -8872,8 +7327,8 @@
      "comp": "Champions League",
      "adv": "Lille",
      "placar": "3-0",
-     "min": 25,
-     "nota": 80.0,
+     "min": 90,
+     "nota": 77.0,
      "tipo": "importante",
      "mult": 1.0,
      "motivo": "adversário do topo"
@@ -8884,51 +7339,18 @@
      "adv": "Leeds United",
      "placar": "2-1",
      "min": 90,
-     "nota": 74.0,
+     "nota": 83.0,
      "tipo": "importante",
      "mult": 1.0,
      "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-10-03",
-     "comp": "UEFA Nations League A",
-     "adv": "Croatia",
-     "placar": "0-7",
-     "min": 90,
-     "nota": 90.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "seleção de elite"
-    },
-    {
-     "data": "2026-09-29",
-     "comp": "UEFA Nations League A",
-     "adv": "Czechia",
-     "placar": "0-2",
-     "min": 71,
-     "nota": 72.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-09-26",
-     "comp": "UEFA Nations League A",
-     "adv": "Spain",
-     "placar": "2-3",
-     "min": 83,
-     "nota": 63.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "seleção de elite"
     },
     {
      "data": "2026-09-19",
      "comp": "Premier League",
      "adv": "Brighton & Hove Albion",
      "placar": "3-0",
-     "min": 81,
-     "nota": 70.0,
+     "min": 90,
+     "nota": 67.0,
      "tipo": "importante",
      "mult": 1.0,
      "motivo": "adversário do topo"
@@ -8938,8 +7360,8 @@
      "comp": "Premier League",
      "adv": "Sunderland",
      "placar": "0-2",
-     "min": 90,
-     "nota": 85.0,
+     "min": 81,
+     "nota": 83.0,
      "tipo": "normal",
      "mult": 1.0,
      "motivo": ""
@@ -8949,8 +7371,8 @@
      "comp": "Champions League",
      "adv": "Napoli",
      "placar": "0-1",
-     "min": 73,
-     "nota": 74.0,
+     "min": 90,
+     "nota": 73.0,
      "tipo": "normal",
      "mult": 1.0,
      "motivo": ""
@@ -8960,8 +7382,8 @@
      "comp": "Premier League",
      "adv": "Chelsea",
      "placar": "2-1",
-     "min": 89,
-     "nota": 73.0,
+     "min": 90,
+     "nota": 79.0,
      "tipo": "normal",
      "mult": 1.0,
      "motivo": ""
@@ -8971,8 +7393,8 @@
      "comp": "Premier League",
      "adv": "Aston Villa",
      "placar": "0-1",
-     "min": 90,
-     "nota": 84.0,
+     "min": 85,
+     "nota": 77.0,
      "tipo": "normal",
      "mult": 1.0,
      "motivo": ""
@@ -8983,7 +7405,7 @@
      "adv": "Coventry City",
      "placar": "3-0",
      "min": 68,
-     "nota": 84.0,
+     "nota": 72.0,
      "tipo": "normal",
      "mult": 1.0,
      "motivo": ""
@@ -8993,26 +7415,286 @@
      "comp": "Community Shield",
      "adv": "Manchester City",
      "placar": "3-0",
-     "min": 30,
-     "nota": 64.0,
-     "tipo": "decisiva",
-     "mult": 1.2,
-     "motivo": "final de Community Shield"
+     "min": 45,
+     "nota": 68.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": "supercopa (conta como jogo normal)"
     }
    ]
   },
   {
-   "posicao": 31,
+   "posicao": 26,
+   "id_fotmob": 692984,
+   "nome": "Ousmane Dembélé",
+   "time": "Paris Saint-Germain",
+   "funcao": "centroavante",
+   "C1": 77.49,
+   "C2": 0.0,
+   "C3": 87.63,
+   "C4": 62.28,
+   "C5": 100.0,
+   "RB": 58.99,
+   "confianca": "baixa",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 18,
+   "minutos": 928,
+   "gols": 6,
+   "assistencias": 7,
+   "detalhe": {
+    "c1": {
+     "A": 78.75425330812854,
+     "D": 75.22556390977444,
+     "n": 4.433333333333334,
+     "D_ajustado": 76.64969864453617,
+     "jogos_normais": 10,
+     "jogos_imp_dec": 8
+    },
+    "c2": {
+     "S": 0,
+     "conquistas": []
+    },
+    "c3": {
+     "semanas": 13,
+     "media_semanal": 76.5540438875151,
+     "desvio": 7.0772318839417245,
+     "E": 82.30692029014568,
+     "F": 86.28321101439381,
+     "pior_sequencia_abaixo_65": 0,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Ligue 1",
+     "minutos_liga": 401,
+     "bruta": 77.56555555555556,
+     "R": 0.44555555555555554,
+     "familias": {
+      "gols": 72.5,
+      "eficiencia": 74.9,
+      "criacao": 98.3,
+      "presenca": 92.7,
+      "pressao_def": 40.0,
+      "retencao": 81.7
+     },
+     "ausentes": []
+    }
+   },
+   "jogos": [
+    {
+     "data": "2026-12-04",
+     "comp": "Ligue 1",
+     "adv": "Toulouse",
+     "placar": "0-2",
+     "min": 59,
+     "nota": 74.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-28",
+     "comp": "Ligue 1",
+     "adv": "Lorient",
+     "placar": "2-0",
+     "min": 75,
+     "nota": 89.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-25",
+     "comp": "Champions League",
+     "adv": "Roma",
+     "placar": "2-2",
+     "min": 31,
+     "nota": 79.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-11-21",
+     "comp": "Ligue 1",
+     "adv": "Nice",
+     "placar": "2-3",
+     "min": 29,
+     "nota": 76.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-10-20",
+     "comp": "Champions League",
+     "adv": "Barcelona",
+     "placar": "4-2",
+     "min": 20,
+     "nota": 65.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-10-17",
+     "comp": "Ligue 1",
+     "adv": "Strasbourg",
+     "placar": "1-3",
+     "min": 27,
+     "nota": 77.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-10-14",
+     "comp": "Champions League",
+     "adv": "Manchester City",
+     "placar": "2-4",
+     "min": 76,
+     "nota": 84.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-10-05",
+     "comp": "UEFA Nations League A",
+     "adv": "Belgium",
+     "placar": "4-1",
+     "min": 60,
+     "nota": 76.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "seleção de elite"
+    },
+    {
+     "data": "2026-10-02",
+     "comp": "UEFA Nations League A",
+     "adv": "Italy",
+     "placar": "1-1",
+     "min": 90,
+     "nota": 76.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "seleção de elite"
+    },
+    {
+     "data": "2026-09-28",
+     "comp": "UEFA Nations League A",
+     "adv": "Belgium",
+     "placar": "0-1",
+     "min": 22,
+     "nota": 64.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "seleção de elite"
+    },
+    {
+     "data": "2026-09-25",
+     "comp": "UEFA Nations League A",
+     "adv": "Turkiye",
+     "placar": "0-1",
+     "min": 89,
+     "nota": 76.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-20",
+     "comp": "Ligue 1",
+     "adv": "Marseille",
+     "placar": "1-2",
+     "min": 79,
+     "nota": 72.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "clássico"
+    },
+    {
+     "data": "2026-09-13",
+     "comp": "Ligue 1",
+     "adv": "Brest",
+     "placar": "0-1",
+     "min": 66,
+     "nota": 80.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-09",
+     "comp": "Champions League",
+     "adv": "Slovan Bratislava",
+     "placar": "6-1",
+     "min": 64,
+     "nota": 97.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-04",
+     "comp": "Ligue 1",
+     "adv": "Monaco",
+     "placar": "1-2",
+     "min": 21,
+     "nota": 66.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-08-23",
+     "comp": "Ligue 1",
+     "adv": "Rennes",
+     "placar": "2-2",
+     "min": 45,
+     "nota": 65.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-08-16",
+     "comp": "Trophée des Champions",
+     "adv": "Lens",
+     "placar": "1-0",
+     "min": 30,
+     "nota": 67.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": "supercopa (conta como jogo normal)"
+    },
+    {
+     "data": "2026-08-12",
+     "comp": "UEFA Super Cup",
+     "adv": "Aston Villa",
+     "placar": "2-1",
+     "min": 45,
+     "nota": 70.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": "supercopa (conta como jogo normal)"
+    }
+   ]
+  },
+  {
+   "posicao": 27,
    "id_fotmob": 737066,
    "nome": "Erling Haaland",
    "time": "Manchester City",
    "funcao": "centroavante",
-   "C1": 77.28,
-   "C2": 3.93,
+   "C1": 77.45,
+   "C2": 0.0,
    "C3": 84.58,
    "C4": 65.86,
    "C5": 100.0,
-   "RB": 59.83,
+   "RB": 58.9,
    "confianca": "média",
    "provisorio": true,
    "lesao": null,
@@ -9024,29 +7706,16 @@
    "assistencias": 1,
    "detalhe": {
     "c1": {
-     "A": 78.35714285714286,
-     "D": 76.04384268214055,
-     "n": 10.34,
-     "D_ajustado": 76.56407510530448,
-     "jogos_normais": 14,
-     "jogos_imp_dec": 11
+     "A": 77.57578065498858,
+     "D": 77.29411764705883,
+     "n": 9.633333333333333,
+     "D_ajustado": 77.3610033217651,
+     "jogos_normais": 15,
+     "jogos_imp_dec": 10
     },
     "c2": {
-     "S": 3.203296469590203,
-     "conquistas": [
-      {
-       "competicao": "Community Shield",
-       "time": "Manchester City",
-       "resultado": "vice",
-       "V": 18,
-       "R": 0.25,
-       "D": 1.0,
-       "minutos": 53,
-       "Q": 0.753,
-       "P": 0.712,
-       "S": 3.203296469590203
-      }
-     ]
+     "S": 0,
+     "conquistas": []
     },
     "c3": {
      "semanas": 17,
@@ -9345,196 +8014,14 @@
      "placar": "3-0",
      "min": 53,
      "nota": 59.0,
-     "tipo": "decisiva",
-     "mult": 1.2,
-     "motivo": "final de Community Shield"
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": "supercopa (conta como jogo normal)"
     }
    ]
   },
   {
-   "posicao": 32,
-   "id_fotmob": 1137668,
-   "nome": "Moisés Caicedo",
-   "time": "Chelsea",
-   "funcao": "volante",
-   "C1": 76.07,
-   "C2": 0.0,
-   "C3": 89.12,
-   "C4": 65.76,
-   "C5": 100.0,
-   "RB": 59.31,
-   "confianca": "baixa",
-   "provisorio": true,
-   "lesao": null,
-   "retorno_previsto": null,
-   "vermelhos_a_conferir": [],
-   "jogos_avaliados": 11,
-   "minutos": 802,
-   "gols": 1,
-   "assistencias": 1,
-   "detalhe": {
-    "c1": {
-     "A": 74.00493421052632,
-     "D": 82.07768924302789,
-     "n": 2.2311111111111113,
-     "D_ajustado": 77.44802939006394,
-     "jogos_normais": 7,
-     "jogos_imp_dec": 4
-    },
-    "c2": {
-     "S": 0,
-     "conquistas": []
-    },
-    "c3": {
-     "semanas": 9,
-     "media_semanal": 74.82130926858454,
-     "desvio": 5.598602486749019,
-     "E": 86.00349378312745,
-     "F": 86.70788253477589,
-     "pior_sequencia_abaixo_65": 1,
-     "Q": 100
-    },
-    "c4": {
-     "liga": "Premier League",
-     "minutos_liga": 734,
-     "bruta": 69.32115384615383,
-     "R": 0.8155555555555556,
-     "familias": {
-      "pressao_def": 57.1,
-      "construcao": 69.2,
-      "retencao": 85.1,
-      "duelos": 76.9,
-      "part_of": 63.2
-     },
-     "ausentes": []
-    }
-   },
-   "jogos": [
-    {
-     "data": "2026-12-05",
-     "comp": "Premier League",
-     "adv": "Liverpool",
-     "placar": "3-0",
-     "min": 90,
-     "nota": 92.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-12-02",
-     "comp": "Premier League",
-     "adv": "Crystal Palace",
-     "placar": "2-1",
-     "min": 90,
-     "nota": 78.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-27",
-     "comp": "Premier League",
-     "adv": "Nottingham Forest",
-     "placar": "3-2",
-     "min": 90,
-     "nota": 74.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-11-21",
-     "comp": "Premier League",
-     "adv": "Leeds United",
-     "placar": "1-4",
-     "min": 22,
-     "nota": 66.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    },
-    {
-     "data": "2026-11-08",
-     "comp": "Premier League",
-     "adv": "Sunderland",
-     "placar": "1-0",
-     "min": 90,
-     "nota": 76.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-10-31",
-     "comp": "Premier League",
-     "adv": "Manchester United",
-     "placar": "2-0",
-     "min": 87,
-     "nota": 72.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-10-28",
-     "comp": "EFL Cup",
-     "adv": "Liverpool",
-     "placar": "1-1",
-     "min": 68,
-     "nota": 79.0,
-     "tipo": "decisiva",
-     "mult": 1.1,
-     "motivo": "mata-mata de copa nacional"
-    },
-    {
-     "data": "2026-10-24",
-     "comp": "Premier League",
-     "adv": "Tottenham Hotspur",
-     "placar": "0-2",
-     "min": 90,
-     "nota": 67.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-10-17",
-     "comp": "Premier League",
-     "adv": "Everton",
-     "placar": "0-2",
-     "min": 89,
-     "nota": 77.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-10-10",
-     "comp": "Premier League",
-     "adv": "AFC Bournemouth",
-     "placar": "5-1",
-     "min": 72,
-     "nota": 74.0,
-     "tipo": "normal",
-     "mult": 1.0,
-     "motivo": ""
-    },
-    {
-     "data": "2026-08-30",
-     "comp": "Premier League",
-     "adv": "Brighton & Hove Albion",
-     "placar": "4-3",
-     "min": 14,
-     "nota": 60.0,
-     "tipo": "importante",
-     "mult": 1.0,
-     "motivo": "adversário do topo"
-    }
-   ]
-  },
-  {
-   "posicao": 33,
+   "posicao": 28,
    "id_fotmob": 1342754,
    "nome": "Diego Moreira",
    "time": "Milan",
@@ -9795,7 +8282,507 @@
    ]
   },
   {
-   "posicao": 34,
+   "posicao": 29,
+   "id_fotmob": 1158945,
+   "nome": "Nuno Mendes",
+   "time": "Paris Saint-Germain",
+   "funcao": "lateral",
+   "C1": 76.54,
+   "C2": 0.0,
+   "C3": 91.55,
+   "C4": 53.81,
+   "C5": 100.0,
+   "RB": 58.17,
+   "confianca": "baixa",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [
+    "2026-08-16 Paris Saint-Germain x Lens (Trophée des Champions)"
+   ],
+   "jogos_avaliados": 14,
+   "minutos": 1010,
+   "gols": 0,
+   "assistencias": 3,
+   "detalhe": {
+    "c1": {
+     "A": 75.47211413748379,
+     "D": 79.27196652719665,
+     "n": 2.6555555555555554,
+     "D_ajustado": 77.25632773501106,
+     "jogos_normais": 11,
+     "jogos_imp_dec": 3
+    },
+    "c2": {
+     "S": 0,
+     "conquistas": []
+    },
+    "c3": {
+     "semanas": 9,
+     "media_semanal": 76.17730326229194,
+     "desvio": 5.12376481464088,
+     "E": 87.1905879633978,
+     "F": 91.17747422701227,
+     "pior_sequencia_abaixo_65": 1,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Ligue 1",
+     "minutos_liga": 348,
+     "bruta": 59.85269953051643,
+     "R": 0.38666666666666666,
+     "familias": {
+      "pressao_def": 21.7,
+      "progressao": 75.0,
+      "cruzamentos": 91.8,
+      "duelos": 37.8,
+      "part_of": 63.5,
+      "erros": 69.6
+     },
+     "ausentes": []
+    }
+   },
+   "jogos": [
+    {
+     "data": "2026-12-04",
+     "comp": "Ligue 1",
+     "adv": "Toulouse",
+     "placar": "0-2",
+     "min": 73,
+     "nota": 81.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-25",
+     "comp": "Champions League",
+     "adv": "Roma",
+     "placar": "2-2",
+     "min": 59,
+     "nota": 74.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-11-21",
+     "comp": "Ligue 1",
+     "adv": "Nice",
+     "placar": "2-3",
+     "min": 61,
+     "nota": 64.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-10-17",
+     "comp": "Ligue 1",
+     "adv": "Strasbourg",
+     "placar": "1-3",
+     "min": 34,
+     "nota": 66.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-10-14",
+     "comp": "Champions League",
+     "adv": "Manchester City",
+     "placar": "2-4",
+     "min": 90,
+     "nota": 78.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-10-04",
+     "comp": "UEFA Nations League A",
+     "adv": "Norway",
+     "placar": "2-1",
+     "min": 90,
+     "nota": 83.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-10-01",
+     "comp": "UEFA Nations League A",
+     "adv": "Denmark",
+     "placar": "2-4",
+     "min": 90,
+     "nota": 77.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-27",
+     "comp": "UEFA Nations League A",
+     "adv": "Norway",
+     "placar": "1-2",
+     "min": 90,
+     "nota": 70.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-24",
+     "comp": "UEFA Nations League A",
+     "adv": "Wales",
+     "placar": "1-0",
+     "min": 78,
+     "nota": 84.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-20",
+     "comp": "Ligue 1",
+     "adv": "Marseille",
+     "placar": "1-2",
+     "min": 90,
+     "nota": 84.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "clássico"
+    },
+    {
+     "data": "2026-09-13",
+     "comp": "Ligue 1",
+     "adv": "Brest",
+     "placar": "0-1",
+     "min": 90,
+     "nota": 74.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-09",
+     "comp": "Champions League",
+     "adv": "Slovan Bratislava",
+     "placar": "6-1",
+     "min": 64,
+     "nota": 76.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-08-16",
+     "comp": "Trophée des Champions",
+     "adv": "Lens",
+     "placar": "1-0",
+     "min": 26,
+     "nota": 52.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": "supercopa (conta como jogo normal)"
+    },
+    {
+     "data": "2026-08-12",
+     "comp": "UEFA Super Cup",
+     "adv": "Aston Villa",
+     "placar": "2-1",
+     "min": 75,
+     "nota": 80.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": "supercopa (conta como jogo normal)"
+    }
+   ]
+  },
+  {
+   "posicao": 30,
+   "id_fotmob": 770881,
+   "nome": "Achraf Hakimi",
+   "time": "Paris Saint-Germain",
+   "funcao": "lateral",
+   "C1": 77.1,
+   "C2": 0.0,
+   "C3": 87.16,
+   "C4": 56.96,
+   "C5": 100.0,
+   "RB": 57.96,
+   "confianca": "baixa",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 20,
+   "minutos": 1522,
+   "gols": 5,
+   "assistencias": 5,
+   "detalhe": {
+    "c1": {
+     "A": 79.38696537678207,
+     "D": 73.66666666666667,
+     "n": 6.0,
+     "D_ajustado": 75.5734329033718,
+     "jogos_normais": 14,
+     "jogos_imp_dec": 6
+    },
+    "c2": {
+     "S": 0,
+     "conquistas": []
+    },
+    "c3": {
+     "semanas": 14,
+     "media_semanal": 76.80306727549448,
+     "desvio": 8.088505654833014,
+     "E": 79.77873586291747,
+     "F": 87.1856924406622,
+     "pior_sequencia_abaixo_65": 1,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Ligue 1",
+     "minutos_liga": 749,
+     "bruta": 58.364788732394366,
+     "R": 0.8322222222222222,
+     "familias": {
+      "pressao_def": 53.3,
+      "progressao": 76.8,
+      "cruzamentos": 45.1,
+      "duelos": 32.8,
+      "part_of": 95.2,
+      "erros": 41.3
+     },
+     "ausentes": []
+    }
+   },
+   "jogos": [
+    {
+     "data": "2026-11-28",
+     "comp": "Ligue 1",
+     "adv": "Lorient",
+     "placar": "2-0",
+     "min": 90,
+     "nota": 82.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-25",
+     "comp": "Champions League",
+     "adv": "Roma",
+     "placar": "2-2",
+     "min": 90,
+     "nota": 74.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-11-21",
+     "comp": "Ligue 1",
+     "adv": "Nice",
+     "placar": "2-3",
+     "min": 90,
+     "nota": 81.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-17",
+     "comp": "Africa Cup of Nations Qualification",
+     "adv": "Niger",
+     "placar": "0-1",
+     "min": 74,
+     "nota": 70.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-13",
+     "comp": "Africa Cup of Nations Qualification",
+     "adv": "Niger",
+     "placar": "5-1",
+     "min": 90,
+     "nota": 96.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-03",
+     "comp": "Champions League",
+     "adv": "Villarreal",
+     "placar": "0-6",
+     "min": 74,
+     "nota": 75.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-10-30",
+     "comp": "Ligue 1",
+     "adv": "Le Havre",
+     "placar": "1-5",
+     "min": 71,
+     "nota": 99.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-10-26",
+     "comp": "Ligue 1",
+     "adv": "Lyon",
+     "placar": "2-0",
+     "min": 90,
+     "nota": 78.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-10-20",
+     "comp": "Champions League",
+     "adv": "Barcelona",
+     "placar": "4-2",
+     "min": 90,
+     "nota": 81.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-10-17",
+     "comp": "Ligue 1",
+     "adv": "Strasbourg",
+     "placar": "1-3",
+     "min": 27,
+     "nota": 65.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-10-14",
+     "comp": "Champions League",
+     "adv": "Manchester City",
+     "placar": "2-4",
+     "min": 90,
+     "nota": 74.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-10-10",
+     "comp": "Ligue 1",
+     "adv": "Le Mans",
+     "placar": "3-1",
+     "min": 72,
+     "nota": 73.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-29",
+     "comp": "Africa Cup of Nations Qualification",
+     "adv": "Lesotho",
+     "placar": "0-2",
+     "min": 21,
+     "nota": 62.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-13",
+     "comp": "Ligue 1",
+     "adv": "Brest",
+     "placar": "0-1",
+     "min": 39,
+     "nota": 70.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-09",
+     "comp": "Champions League",
+     "adv": "Slovan Bratislava",
+     "placar": "6-1",
+     "min": 64,
+     "nota": 79.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-04",
+     "comp": "Ligue 1",
+     "adv": "Monaco",
+     "placar": "1-2",
+     "min": 90,
+     "nota": 62.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-08-28",
+     "comp": "Ligue 1",
+     "adv": "Lille",
+     "placar": "2-2",
+     "min": 90,
+     "nota": 73.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-08-23",
+     "comp": "Ligue 1",
+     "adv": "Rennes",
+     "placar": "2-2",
+     "min": 90,
+     "nota": 73.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-08-16",
+     "comp": "Trophée des Champions",
+     "adv": "Lens",
+     "placar": "1-0",
+     "min": 90,
+     "nota": 78.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": "supercopa (conta como jogo normal)"
+    },
+    {
+     "data": "2026-08-12",
+     "comp": "UEFA Super Cup",
+     "adv": "Aston Villa",
+     "placar": "2-1",
+     "min": 90,
+     "nota": 80.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": "supercopa (conta como jogo normal)"
+    }
+   ]
+  },
+  {
+   "posicao": 31,
    "id_fotmob": 1096353,
    "nome": "Cole Palmer",
    "time": "Chelsea",
@@ -10035,7 +9022,256 @@
    ]
   },
   {
-   "posicao": 35,
+   "posicao": 32,
+   "id_fotmob": 1342757,
+   "nome": "João Neves",
+   "time": "Paris Saint-Germain",
+   "funcao": "meio_central",
+   "C1": 76.06,
+   "C2": 0.0,
+   "C3": 87.98,
+   "C4": 56.02,
+   "C5": 100.0,
+   "RB": 57.62,
+   "confianca": "baixa",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 17,
+   "minutos": 1201,
+   "gols": 1,
+   "assistencias": 3,
+   "detalhe": {
+    "c1": {
+     "A": 76.36619718309859,
+     "D": 75.52857142857142,
+     "n": 4.666666666666667,
+     "D_ajustado": 75.856338028169,
+     "jogos_normais": 11,
+     "jogos_imp_dec": 6
+    },
+    "c2": {
+     "S": 0,
+     "conquistas": []
+    },
+    "c3": {
+     "semanas": 14,
+     "media_semanal": 75.76735272060662,
+     "desvio": 6.15692511788696,
+     "E": 84.6076872052826,
+     "F": 85.26733883287503,
+     "pior_sequencia_abaixo_65": 0,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Ligue 1",
+     "minutos_liga": 708,
+     "bruta": 57.64894514767932,
+     "R": 0.7866666666666666,
+     "familias": {
+      "progressao": 57.8,
+      "criacao": 28.6,
+      "retencao": 81.4,
+      "pressao_def": 76.1,
+      "part_of": 32.6,
+      "eficiencia": 65.0
+     },
+     "ausentes": []
+    }
+   },
+   "jogos": [
+    {
+     "data": "2026-12-04",
+     "comp": "Ligue 1",
+     "adv": "Toulouse",
+     "placar": "0-2",
+     "min": 90,
+     "nota": 83.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-25",
+     "comp": "Champions League",
+     "adv": "Roma",
+     "placar": "2-2",
+     "min": 79,
+     "nota": 67.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-11-21",
+     "comp": "Ligue 1",
+     "adv": "Nice",
+     "placar": "2-3",
+     "min": 90,
+     "nota": 73.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-17",
+     "comp": "UEFA Nations League A",
+     "adv": "Wales",
+     "placar": "2-3",
+     "min": 90,
+     "nota": 83.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-07",
+     "comp": "Ligue 1",
+     "adv": "Troyes",
+     "placar": "1-0",
+     "min": 20,
+     "nota": 62.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-03",
+     "comp": "Champions League",
+     "adv": "Villarreal",
+     "placar": "0-6",
+     "min": 90,
+     "nota": 89.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-10-26",
+     "comp": "Ligue 1",
+     "adv": "Lyon",
+     "placar": "2-0",
+     "min": 57,
+     "nota": 73.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-10-20",
+     "comp": "Champions League",
+     "adv": "Barcelona",
+     "placar": "4-2",
+     "min": 90,
+     "nota": 86.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-10-17",
+     "comp": "Ligue 1",
+     "adv": "Strasbourg",
+     "placar": "1-3",
+     "min": 63,
+     "nota": 74.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-10-14",
+     "comp": "Champions League",
+     "adv": "Manchester City",
+     "placar": "2-4",
+     "min": 14,
+     "nota": 67.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-10-10",
+     "comp": "Ligue 1",
+     "adv": "Le Mans",
+     "placar": "3-1",
+     "min": 58,
+     "nota": 65.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-27",
+     "comp": "UEFA Nations League A",
+     "adv": "Norway",
+     "placar": "1-2",
+     "min": 55,
+     "nota": 71.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-20",
+     "comp": "Ligue 1",
+     "adv": "Marseille",
+     "placar": "1-2",
+     "min": 90,
+     "nota": 80.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "clássico"
+    },
+    {
+     "data": "2026-09-13",
+     "comp": "Ligue 1",
+     "adv": "Brest",
+     "placar": "0-1",
+     "min": 90,
+     "nota": 74.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-04",
+     "comp": "Ligue 1",
+     "adv": "Monaco",
+     "placar": "1-2",
+     "min": 90,
+     "nota": 71.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-08-23",
+     "comp": "Ligue 1",
+     "adv": "Rennes",
+     "placar": "2-2",
+     "min": 60,
+     "nota": 71.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-08-12",
+     "comp": "UEFA Super Cup",
+     "adv": "Aston Villa",
+     "placar": "2-1",
+     "min": 75,
+     "nota": 75.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": "supercopa (conta como jogo normal)"
+    }
+   ]
+  },
+  {
+   "posicao": 33,
    "id_fotmob": 999171,
    "nome": "Álvaro Vallés",
    "time": "Real Betis",
@@ -10306,7 +9542,7 @@
    ]
   },
   {
-   "posicao": 36,
+   "posicao": 34,
    "id_fotmob": 1532137,
    "nome": "Pau Cubarsí",
    "time": "Barcelona",
@@ -10599,17 +9835,505 @@
    ]
   },
   {
+   "posicao": 35,
+   "id_fotmob": 961995,
+   "nome": "Bukayo Saka",
+   "time": "Arsenal",
+   "funcao": "ponta",
+   "C1": 75.97,
+   "C2": 0.0,
+   "C3": 84.79,
+   "C4": 56.08,
+   "C5": 100.0,
+   "RB": 56.96,
+   "confianca": "baixa",
+   "provisorio": true,
+   "lesao": "Muscle injury",
+   "retorno_previsto": "Back in training",
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 14,
+   "minutos": 980,
+   "gols": 6,
+   "assistencias": 1,
+   "detalhe": {
+    "c1": {
+     "A": 76.64392678868552,
+     "D": 74.7203166226913,
+     "n": 4.211111111111111,
+     "D_ajustado": 75.52058587510801,
+     "jogos_normais": 8,
+     "jogos_imp_dec": 6
+    },
+    "c2": {
+     "S": 0,
+     "conquistas": []
+    },
+    "c3": {
+     "semanas": 10,
+     "media_semanal": 74.70387615431552,
+     "desvio": 6.7658735009817645,
+     "E": 83.08531624754559,
+     "F": 79.35565458268097,
+     "pior_sequencia_abaixo_65": 1,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Premier League",
+     "minutos_liga": 598,
+     "bruta": 59.15527210884354,
+     "R": 0.6644444444444444,
+     "familias": {
+      "gols": 79.2,
+      "dribles": 50.1,
+      "criacao": 37.5,
+      "cruzamentos": 72.3,
+      "eficiencia": 69.7,
+      "pressao_def": 51.3,
+      "retencao": 56.9
+     },
+     "ausentes": []
+    }
+   },
+   "jogos": [
+    {
+     "data": "2026-10-21",
+     "comp": "Champions League",
+     "adv": "Bayern München",
+     "placar": "2-2",
+     "min": 10,
+     "nota": 66.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-10-18",
+     "comp": "Premier League",
+     "adv": "Nottingham Forest",
+     "placar": "0-1",
+     "min": 90,
+     "nota": 69.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-10-13",
+     "comp": "Champions League",
+     "adv": "Lille",
+     "placar": "3-0",
+     "min": 25,
+     "nota": 80.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-10-10",
+     "comp": "Premier League",
+     "adv": "Leeds United",
+     "placar": "2-1",
+     "min": 90,
+     "nota": 74.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-10-03",
+     "comp": "UEFA Nations League A",
+     "adv": "Croatia",
+     "placar": "0-7",
+     "min": 90,
+     "nota": 90.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "seleção de elite"
+    },
+    {
+     "data": "2026-09-29",
+     "comp": "UEFA Nations League A",
+     "adv": "Czechia",
+     "placar": "0-2",
+     "min": 71,
+     "nota": 72.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-26",
+     "comp": "UEFA Nations League A",
+     "adv": "Spain",
+     "placar": "2-3",
+     "min": 83,
+     "nota": 63.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "seleção de elite"
+    },
+    {
+     "data": "2026-09-19",
+     "comp": "Premier League",
+     "adv": "Brighton & Hove Albion",
+     "placar": "3-0",
+     "min": 81,
+     "nota": 70.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-09-12",
+     "comp": "Premier League",
+     "adv": "Sunderland",
+     "placar": "0-2",
+     "min": 90,
+     "nota": 85.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-09",
+     "comp": "Champions League",
+     "adv": "Napoli",
+     "placar": "0-1",
+     "min": 73,
+     "nota": 74.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-06",
+     "comp": "Premier League",
+     "adv": "Chelsea",
+     "placar": "2-1",
+     "min": 89,
+     "nota": 73.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-08-31",
+     "comp": "Premier League",
+     "adv": "Aston Villa",
+     "placar": "0-1",
+     "min": 90,
+     "nota": 84.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-08-21",
+     "comp": "Premier League",
+     "adv": "Coventry City",
+     "placar": "3-0",
+     "min": 68,
+     "nota": 84.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-08-16",
+     "comp": "Community Shield",
+     "adv": "Manchester City",
+     "placar": "3-0",
+     "min": 30,
+     "nota": 64.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": "supercopa (conta como jogo normal)"
+    }
+   ]
+  },
+  {
+   "posicao": 36,
+   "id_fotmob": 562727,
+   "nome": "David Raya",
+   "time": "Arsenal",
+   "funcao": "goleiro",
+   "C1": 72.56,
+   "C2": 0.0,
+   "C3": 75.4,
+   "C4": 67.64,
+   "C5": 100.0,
+   "RB": 55.62,
+   "confianca": "média",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 19,
+   "minutos": 1690,
+   "gols": 0,
+   "assistencias": 0,
+   "detalhe": {
+    "c1": {
+     "A": 75.13207547169812,
+     "D": 69.0,
+     "n": 7.0,
+     "D_ajustado": 70.83962264150944,
+     "jogos_normais": 12,
+     "jogos_imp_dec": 7
+    },
+    "c2": {
+     "S": 0,
+     "conquistas": []
+    },
+    "c3": {
+     "semanas": 14,
+     "media_semanal": 71.52016129032258,
+     "desvio": 7.596263723346538,
+     "E": 81.00934069163365,
+     "F": 66.7741935483871,
+     "pior_sequencia_abaixo_65": 2,
+     "Q": 85
+    },
+    "c4": {
+     "liga": "Premier League",
+     "minutos_liga": 1150,
+     "bruta": 67.64,
+     "R": 1,
+     "familias": {
+      "gk_defesa": 48.0,
+      "gk_distrib": 69.0,
+      "gk_area": 77.6,
+      "gk_libero": 80.0,
+      "gk_erros": 100.0,
+      "gk_especial": 100.0
+     },
+     "ausentes": []
+    }
+   },
+   "jogos": [
+    {
+     "data": "2026-12-02",
+     "comp": "Premier League",
+     "adv": "Brentford",
+     "placar": "1-1",
+     "min": 90,
+     "nota": 72.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-11-29",
+     "comp": "Premier League",
+     "adv": "Manchester City",
+     "placar": "2-2",
+     "min": 90,
+     "nota": 61.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-11-21",
+     "comp": "Premier League",
+     "adv": "Newcastle United",
+     "placar": "2-2",
+     "min": 70,
+     "nota": 59.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-07",
+     "comp": "Premier League",
+     "adv": "Hull City",
+     "placar": "1-0",
+     "min": 90,
+     "nota": 82.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-04",
+     "comp": "Champions League",
+     "adv": "Slavia Prague",
+     "placar": "1-2",
+     "min": 90,
+     "nota": 84.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-11-01",
+     "comp": "Premier League",
+     "adv": "Liverpool",
+     "placar": "0-1",
+     "min": 90,
+     "nota": 72.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-10-24",
+     "comp": "Premier League",
+     "adv": "Everton",
+     "placar": "2-0",
+     "min": 90,
+     "nota": 77.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-10-21",
+     "comp": "Champions League",
+     "adv": "Bayern München",
+     "placar": "2-2",
+     "min": 90,
+     "nota": 72.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-10-18",
+     "comp": "Premier League",
+     "adv": "Nottingham Forest",
+     "placar": "0-1",
+     "min": 90,
+     "nota": 77.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-10-13",
+     "comp": "Champions League",
+     "adv": "Lille",
+     "placar": "3-0",
+     "min": 90,
+     "nota": 67.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-10-10",
+     "comp": "Premier League",
+     "adv": "Leeds United",
+     "placar": "2-1",
+     "min": 90,
+     "nota": 78.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-10-03",
+     "comp": "UEFA Nations League A",
+     "adv": "Czechia",
+     "placar": "3-1",
+     "min": 90,
+     "nota": 61.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-19",
+     "comp": "Premier League",
+     "adv": "Brighton & Hove Albion",
+     "placar": "3-0",
+     "min": 90,
+     "nota": 61.0,
+     "tipo": "importante",
+     "mult": 1.0,
+     "motivo": "adversário do topo"
+    },
+    {
+     "data": "2026-09-12",
+     "comp": "Premier League",
+     "adv": "Sunderland",
+     "placar": "0-2",
+     "min": 90,
+     "nota": 89.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-09",
+     "comp": "Champions League",
+     "adv": "Napoli",
+     "placar": "0-1",
+     "min": 90,
+     "nota": 74.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-09-06",
+     "comp": "Premier League",
+     "adv": "Chelsea",
+     "placar": "2-1",
+     "min": 90,
+     "nota": 72.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-08-31",
+     "comp": "Premier League",
+     "adv": "Aston Villa",
+     "placar": "0-1",
+     "min": 90,
+     "nota": 71.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-08-21",
+     "comp": "Premier League",
+     "adv": "Coventry City",
+     "placar": "3-0",
+     "min": 90,
+     "nota": 73.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": ""
+    },
+    {
+     "data": "2026-08-16",
+     "comp": "Community Shield",
+     "adv": "Manchester City",
+     "placar": "3-0",
+     "min": 90,
+     "nota": 79.0,
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": "supercopa (conta como jogo normal)"
+    }
+   ]
+  },
+  {
    "posicao": 37,
    "id_fotmob": 448540,
    "nome": "Serhou Guirassy",
    "time": "Borussia Dortmund",
    "funcao": "centroavante",
-   "C1": 73.86,
+   "C1": 73.9,
    "C2": 0.0,
    "C3": 73.32,
    "C4": 66.09,
    "C5": 100.0,
-   "RB": 55.43,
+   "RB": 55.44,
    "confianca": "baixa",
    "provisorio": true,
    "lesao": null,
@@ -10621,12 +10345,12 @@
    "assistencias": 3,
    "detalhe": {
     "c1": {
-     "A": 75.91547749725576,
-     "D": 71.05015479876161,
-     "n": 7.177777777777778,
-     "D_ajustado": 72.48425646753172,
-     "jogos_normais": 11,
-     "jogos_imp_dec": 9
+     "A": 74.95071868583162,
+     "D": 72.38218793828892,
+     "n": 6.337777777777777,
+     "D_ajustado": 73.20739415180216,
+     "jogos_normais": 12,
+     "jogos_imp_dec": 8
     },
     "c2": {
      "S": 0,
@@ -10874,9 +10598,9 @@
      "placar": "1-2",
      "min": 63,
      "nota": 61.0,
-     "tipo": "decisiva",
-     "mult": 1.2,
-     "motivo": "final de Super Cup"
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": "supercopa (conta como jogo normal)"
     }
    ]
   },
@@ -10886,12 +10610,12 @@
    "nome": "Gregor Kobel",
    "time": "Borussia Dortmund",
    "funcao": "goleiro",
-   "C1": 71.76,
+   "C1": 71.73,
    "C2": 0.0,
    "C3": 83.81,
    "C4": 55.56,
    "C5": 100.0,
-   "RB": 55.21,
+   "RB": 55.2,
    "confianca": "média",
    "provisorio": true,
    "lesao": null,
@@ -10904,11 +10628,11 @@
    "detalhe": {
     "c1": {
      "A": 72.0,
-     "D": 71.46236559139786,
-     "n": 9.3,
-     "D_ajustado": 71.59349593495935,
-     "jogos_normais": 15,
-     "jogos_imp_dec": 9
+     "D": 71.38271604938272,
+     "n": 8.1,
+     "D_ajustado": 71.54954954954955,
+     "jogos_normais": 16,
+     "jogos_imp_dec": 8
     },
     "c2": {
      "S": 0,
@@ -11200,9 +10924,9 @@
      "placar": "1-2",
      "min": 90,
      "nota": 72.0,
-     "tipo": "decisiva",
-     "mult": 1.2,
-     "motivo": "final de Super Cup"
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": "supercopa (conta como jogo normal)"
     }
    ]
   },
@@ -12212,12 +11936,12 @@
    "nome": "Gianluigi Donnarumma",
    "time": "Manchester City",
    "funcao": "goleiro",
-   "C1": 67.88,
+   "C1": 68.08,
    "C2": 0.0,
    "C3": 67.43,
    "C4": 46.59,
    "C5": 100.0,
-   "RB": 49.23,
+   "RB": 49.3,
    "confianca": "média",
    "provisorio": true,
    "lesao": null,
@@ -12229,12 +11953,12 @@
    "assistencias": 0,
    "detalhe": {
     "c1": {
-     "A": 66.6923076923077,
-     "D": 69.12121212121212,
-     "n": 13.2,
-     "D_ajustado": 68.67141500474834,
-     "jogos_normais": 13,
-     "jogos_imp_dec": 13
+     "A": 66.0,
+     "D": 70.33333333333333,
+     "n": 12.0,
+     "D_ajustado": 69.46666666666667,
+     "jogos_normais": 14,
+     "jogos_imp_dec": 12
     },
     "c2": {
      "S": 0,
@@ -12548,12 +12272,12 @@
      "placar": "3-0",
      "min": 90,
      "nota": 57.0,
-     "tipo": "decisiva",
-     "mult": 1.2,
-     "motivo": "final de Community Shield"
+     "tipo": "normal",
+     "mult": 1.0,
+     "motivo": "supercopa (conta como jogo normal)"
     }
    ]
   }
  ],
- "alteracoes": "Primeira edição. Sem ranking anterior para comparar."
+ "alteracoes": "Revisão 2: supercopas retiradas do C2 e rebaixadas a jogo normal no C1, para todos. Revisão 1 (com supercopas) fica no histórico do git."
 }
