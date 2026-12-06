@@ -14,7 +14,7 @@ Regra fixa: todo vídeo tem no mínimo 60 segundos, podendo ser mais. Nenhum ví
    - Resultado: 10 a 15 s, com fato checado
    - Fecho: 5 a 8 s, com pergunta específica (nada de "o que você achou?")
    - Total: mais de 60 s
-7. **Revisar antes de render:** fatos com fonte, linguagem didática, clube fora do rodízio recente, duração entre 1 e 2 minutos (2 min é o teto; roteiro de ~300 palavras faladas). Roteiro aprovado pelo dono antes de qualquer render.
+7. **Revisar antes de render:** fatos com fonte, linguagem didática, clube fora do rodízio recente, duração entre 1 e 2 minutos (2 min é o teto; roteiro de cerca de 260 palavras faladas na voz do Goat, fora o encerramento). Roteiro aprovado pelo dono antes de qualquer render.
 
 ## O que pesquisar, em ordem
 - Time da semana (regra de rodízio).
