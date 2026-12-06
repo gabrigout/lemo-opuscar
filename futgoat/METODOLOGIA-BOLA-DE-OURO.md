@@ -59,6 +59,13 @@ O multiplicador vem do contexto, nunca da atuação. Registrar a justificativa.
 - Sᵢ = Vᵢ·Rᵢ·Dᵢ·Pᵢ; S = soma. Competições com V < 40 têm teto conjunto de 30 créditos.
 - C2 = 100·(1 − e^(−S/80)), limitado a 0–100.
 - Título não confirmado fica pendente. Não recontar gols ou atuações aqui.
+- **Liga de pontos corridos em andamento (regra de 06/12/2026):** a campanha conta de forma provisória e é atualizada toda semana pela tabela.
+  - chance = líder: 0,5 + 0,5 × min(1, vantagem ÷ 9) · demais: 0,5 × max(0, 1 − atraso ÷ 9). 9 pontos = 3 jogos; quem está a 9 ou mais do líder não pontua.
+  - R provisório = chance × (rodadas jogadas ÷ total de rodadas).
+  - Participação Q pelos minutos e jogos do jogador na liga, sobre os jogos do time.
+  - Ao fim da liga, o provisório é trocado pelo resultado real (campeão 1,00, vice 0,25).
+  - Champions, copas e outras competições de mata-mata só pontuam quando decididas.
+- **Valores fixados em 06/12/2026, antes de qualquer decisão de 2026/27:** Champions e Copa do Mundo 100, Eurocopa 95, Copa América 90, Premier League 88, LaLiga 86, Bundesliga 82, Serie A 82, Ligue 1 77, Liga Europa 70, Liga das Nações A 65, FA Cup 60, Copa do Rei / DFB-Pokal / Coppa Italia 58, Conference League 55, Copa da França 52, Copa da Liga Inglesa 42.
 
 ## 5. C3 — Regularidade (20%)
 
@@ -148,3 +155,4 @@ Nunca inventar estatística, nota de partida, título ou participação. Nunca u
 ## Registro de alterações
 
 - **06/12/2026 — Supercopas fora.** Decisão do dono do quadro: a relevância é pequena demais. Supercopa da Europa, Community Shield, Supercopa da Alemanha, Supercopa da França, Supercopa da Espanha e Supercopa da Itália não valem título no C2, e o jogo conta como partida normal no C1 (sem multiplicador de final). Motivo verificado na edição 1: por serem os únicos títulos decididos até dezembro, as supercopas davam de 13 a 31 pontos de C2 (até 8 pontos na nota geral) e decidiam o topo do ranking. Recalculado para todos os 42 candidatos. Pesos inalterados.
+- **06/12/2026 — Campanha das ligas conta.** Decisão do dono do quadro: as ligas mudam toda semana e a diferença de pontos tem que pesar. Criado o crédito provisório de liga em andamento (seção 4) e fixados os valores das competições. Recalculado para todos os 42 candidatos. Pesos inalterados.

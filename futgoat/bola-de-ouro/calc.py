@@ -16,7 +16,20 @@ EXCLUIDAS = ("Friendl",)  # amistosos de clube e de seleção
 # e o jogo conta como partida normal no C1 (sem multiplicador de final). Vale para todos os jogadores.
 SUPERCOPAS = ("UEFA Super Cup", "Community Shield", "Super Cup", "Trophée des Champions", "Supercopa de España", "Supercoppa")
 # Valor das competições para o C2 (definido antes de saber quem ganha). Supercopas não entram.
-VALOR_COMPETICAO = {}
+# Fixado em 06/12/2026, antes de qualquer decisão da temporada 2026/27 (prestígio 30, participantes 30,
+# competitividade 25, calendário 15). Supercopas não entram.
+VALOR_COMPETICAO = {
+    "Champions League": 100, "World Cup": 100, "EURO": 95, "Copa América": 90,
+    "Premier League": 88, "LaLiga": 86, "Bundesliga": 82, "Serie A": 82, "Ligue 1": 77,
+    "Europa League": 70, "UEFA Nations League A": 65, "Conference League": 55,
+    "FA Cup": 60, "Copa del Rey": 58, "DFB Pokal": 58, "Coppa Italia": 58, "Coupe de France": 52, "EFL Cup": 42,
+}
+# Campanha em andamento nas ligas de pontos corridos (regra de 06/12/2026): crédito provisório que cresce a cada rodada.
+#   chance = líder: 0,5 + 0,5 × min(1, vantagem/9) · demais: 0,5 × max(0, 1 − atraso/9)   (9 pontos = 3 jogos)
+#   R_provisório = chance × (rodadas jogadas / total de rodadas)
+# Ao fim da liga, o provisório é trocado pelo resultado real (campeão 1,00, vice 0,25).
+LIGAS_PONTOS = {"47": "Premier League", "87": "LaLiga", "54": "Bundesliga", "55": "Serie A", "53": "Ligue 1"}
+JANELA_PONTOS = 9
 COPAS_MATA_MATA = ("DFB Pokal", "EFL Cup", "Coppa Italia", "Copa del Rey", "Coupe de France", "FA Cup")
 QUALIF_MATA_MATA = ("Qualification",)  # preliminares europeias em mata-mata (não seleções)
 CLASSICOS = [("Barcelona", "Real Madrid"), ("Real Madrid", "Atlético Madrid"), ("Barcelona", "Espanyol"),
@@ -74,13 +87,16 @@ def page(path):
 
 
 # times fortes: topo atual de cada liga grande + topo da fase de liga da Champions
-FORTES, TABELAS = set(), {}
+FORTES, TABELAS, TABELA_COMPLETA = set(), {}, {}
 for lg, k in LIGAS_TOPO.items():
     t = page(f"{DADOS}/l{lg}.html")["table"][0]["data"]
     tb = t["table"] if "table" in t and t["table"] else t["tables"][0]["table"]
     rows = tb["all"]
     TABELAS[t["leagueName"]] = [(r["idx"], r["name"], r["pts"], r.get("played")) for r in rows[:k]]
     FORTES |= {r["name"] for r in rows[:k]}
+    if lg in LIGAS_PONTOS:
+        TABELA_COMPLETA[t["leagueName"]] = {"total_rodadas": 2 * (len(rows) - 1),
+                                            "linhas": [(r["idx"], r["name"], r["pts"], r.get("played")) for r in rows]}
 
 
 def classico(a, b):
@@ -160,6 +176,32 @@ def c2(d, jogos_todos):
                 ganhos.append({"competicao": nome, "time": t["teamName"], "resultado": "campeão" if R == 1 else "vice",
                                "V": V, "R": R, "D": 1.00, "minutos": mins, "Q": round(Q, 3), "P": round(P, 3),
                                "S": V * R * 1.00 * P})
+    # campanha em andamento na liga do jogador
+    liga = (d.get("mainLeague") or {}).get("leagueName")
+    tab = TABELA_COMPLETA.get(liga)
+    time = d["primaryTeam"]["teamName"]
+    if tab and not any(g["competicao"] == liga for g in ganhos):
+        linhas = tab["linhas"]
+        lin = next((l for l in linhas if l[1] == time), None)
+        if lin:
+            pos, _, pts, jog = lin
+            lider_pts, seg_pts = linhas[0][2], linhas[1][2]
+            if pos == 1:
+                chance = 0.5 + 0.5 * min(1, (pts - seg_pts) / JANELA_PONTOS)
+            else:
+                chance = 0.5 * max(0, 1 - (lider_pts - pts) / JANELA_PONTOS)
+            fase = jog / tab["total_rodadas"]
+            jl = [m for m in jogos_todos if m["leagueName"] == liga and m["teamName"] == time]
+            mins = sum(m.get("minutesPlayed") or 0 for m in jl)
+            apps = sum(1 for m in jl if (m.get("minutesPlayed") or 0) > 0)
+            Q = 0.6 * min(1, mins / (jog * 90)) + 0.4 * min(1, apps / jog)
+            V = VALOR_COMPETICAO[liga]
+            R = chance * fase
+            ganhos.append({"competicao": liga, "time": time, "resultado": f"em andamento: {pos}º, {pts} pts, "
+                           f"{'vantagem' if pos == 1 else 'atraso'} {abs(pts - (seg_pts if pos == 1 else lider_pts))}",
+                           "V": V, "chance": round(chance, 3), "fase": round(fase, 3), "R": round(R, 3), "D": 1.00,
+                           "minutos": mins, "jogos": apps, "jogos_time": jog, "Q": round(Q, 3), "P": round(Q ** 1.2, 3),
+                           "S": V * R * Q ** 1.2, "provisorio": True})
     menores = min(30, sum(g["S"] for g in ganhos if g["V"] < 40))
     S = menores + sum(g["S"] for g in ganhos if g["V"] >= 40)
     return 100 * (1 - math.exp(-S / 80)), {"S": S, "conquistas": ganhos}
@@ -244,7 +286,7 @@ for f in sorted(glob.glob(f"{DADOS}/p/*.json")):
                   "jogos": jogos})
 
 saida.sort(key=lambda x: (round(x["RB"], 2), x["C1"], x["C2"], x["C3"], x["C4"] or 0, x["C5"]), reverse=True)
-json.dump({"periodo": [INI, FIM], "fortes": sorted(FORTES), "tabelas": TABELAS, "candidatos": saida},
+json.dump({"periodo": [INI, FIM], "fortes": sorted(FORTES), "tabelas": TABELAS, "tabelas_ligas": TABELA_COMPLETA, "candidatos": saida},
           open(SAIDA, "w"), ensure_ascii=False, indent=1)
 for i, x in enumerate(saida, 1):
     print(f'{i:2d} {x["nome"][:20]:20s} {x["time"][:16]:16s} C1 {x["C1"]:6.2f} C2 {x["C2"]:6.2f} C3 {x["C3"]:6.2f} '
