@@ -24,3 +24,6 @@ Aviso: os números abaixo vêm de guias e blogs de ferramentas de 2026, não de 
 
 ## Fontes consultadas
 Guias de tamanho e zona segura do Instagram e do TikTok de 2026 (Hopper HQ, Influencer Marketing Hub, Linearity, Adaptlypost, Quso, Metricool, Socialk.it), e análises de gancho e duração (Opus Pro, Buffer, Nestscale). Todas são secundárias.
+
+## Posição e olhar do Goat (mascote)
+- O Goat sempre olha para dentro do quadro. No canto inferior esquerdo, fica virado para a direita; no canto inferior direito, virado para a esquerda (imagem espelhada). A arte original olha para a direita.
