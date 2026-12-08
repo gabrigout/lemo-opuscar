@@ -27,3 +27,8 @@ Guias de tamanho e zona segura do Instagram e do TikTok de 2026 (Hopper HQ, Infl
 
 ## Posição e olhar do Goat (mascote)
 - O Goat sempre olha para dentro do quadro. No canto inferior esquerdo, fica virado para a direita; no canto inferior direito, virado para a esquerda (imagem espelhada). A arte original olha para a direita.
+
+## Abertura (intro) de todo vídeo
+- Todo vídeo do Futgoat começa com a vinheta de 1,3 s (logo redondo, FUTGOAT e "O MELHOR DO FUTEBOL" em fundo grafite, com o mesmo som da vinheta do final), que sai por uma placa grafite com fio dourado, e só depois entra a voz, a música e o conteúdo. Referência de implementação: `films/futgoat-lendas-yaya/main.js` (`vinDraw`, `INTRO`) e `mix.py`.
+- A música entra junto com a voz (0,4 s antes), nunca durante a vinheta.
+- Os vídeos já publicados não são refeitos por isso, só os novos.
