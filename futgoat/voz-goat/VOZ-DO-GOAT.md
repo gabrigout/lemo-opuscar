@@ -1,3 +1,15 @@
+# Voz oficial do Goat (decidida em 08/12/2026; vale para sempre e substitui todas as seções abaixo)
+
+A voz do Goat é a dos vídeos Bola de Ouro (06/12) e Flamengo, e é a de **todo** vídeo novo:
+- **ElevenLabs, voz `71UaF1rBHO8vXlliAqQg` (Andre Luiz – Excited), modelo `eleven_v3`, 1 take (`generations_count` 1).** Nunca trocar de voz nem de modelo.
+- **Etiquetas de emoção simples, de uma palavra só**, como nos vídeos Bola de Ouro: `[confident]` (padrão), `[calm]`, `[smiling]`, `[curious]`, `[excited]` (só na primeira frase). Não usar etiquetas compostas ou dramáticas (`[proud]`, `[sadly]`, `[triumphant]`, `[softly, serious]`, `[confident, energetic]`): elas mudam muito o jeito da voz e a deixam diferente de um vídeo para o outro. Parágrafo curto por etiqueta.
+- Números por extenso no texto (dois mil e onze), nomes como o ouvido na fala se precisar (Yaya Touré fica "Iaia Toré" na legenda de áudio, mas a legenda na tela usa a grafia certa).
+- Gerar uma vez, conferir com Whisper, nunca regerar sem o dono autorizar (cada geração gasta créditos).
+- O encerramento é sempre a voz feminina (Lauren), arquivo `encerramento_lauren.mp3`, sem o Goat; o áudio do Goat para antes dele (conferir que as duas vozes não se sobrepõem).
+
+---
+(Abaixo, o histórico antigo, só para consulta.)
+
 # Voz do Goat (decidida em 27/11/2026, substitui as anteriores)
 
 **Regra de trabalho:** o dono lê o roteiro com a própria voz no celular e manda o áudio. O Claude limpa, corta, troca o timbre pelo da **Skylo** (ElevenLabs, voz "Crazy & Funny") e monta o vídeo. A interpretação (ritmo, emoção, pausas) é sempre a do dono.
