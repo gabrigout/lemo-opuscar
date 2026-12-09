@@ -9,7 +9,7 @@ Estrutura: cada fato real (LINHA REAL, em P&B) é seguido de um "e se" (LINHA E 
 
 [calm] O Barça gastou o dinheiro da venda em Dembélé e Coutinho. Em 2018, ganhou da Roma por quatro a um e perdeu por três a zero em Roma. Eliminado. [confident] Agora imagina o Neymar junto de Messi e Suárez. Esse trio não deixa a Roma virar. O Barça passa, e chega mais forte em 2019.
 
-[calm] Três a zero no Camp Nou contra o Liverpool. Na volta, quatro a zero em Anfield. [confident] Com o Neymar no ataque, talvez saísse o quarto gol na ida, e o Barça nem precisava sofrer em Anfield. Daí é final contra o Tottenham, com o melhor ataque do mundo. Campeão da Europa de novo.
+[calm] Três a zero no Camp Nou contra o Liverpool. Nos acréscimos, o Dembélé fica na cara do gol e perde o quarto. Na volta, quatro a zero Liverpool em Anfield. [confident] Agora troca o Dembélé pelo Neymar. Ele não perde. Quatro a zero na ida. Com o mesmo quatro a zero em Anfield, só dava prorrogação. Com o Neymar, o Barça talvez nem chegasse a sofrer, e ia pra final contra o Tottenham. Campeão da Europa de novo.
 
 [excited] E um Barça campeão chega a 2020 de outro jeito. Mais confiança, elenco diferente, outro planejamento. [calm] Na vida real foi Barcelona dois, Bayern oito. [confident] Com ele, talvez o Bayern nem humilhasse o Barça em Lisboa.
 
@@ -19,8 +19,9 @@ Estrutura: cada fato real (LINHA REAL, em P&B) é seguido de um "e se" (LINHA E 
 
 - 0-8 s: trio campeão (linha real), Neymar saindo pro PSG, selo E SE? amarelo
 - 8-22 s: Roma 2018 (linha real, P&B, 4×1 e 0×3); rebobina, linha E SE: Neymar com Messi e Suárez, gol, Roma não vira
-- 22-36 s: Liverpool 2019 (3×0 e 4×0, Messi sozinho em Anfield); rebobina, E SE: Neymar faz o 4º gol, final contra o Tottenham, taça
-- 36-50 s: Bayern 2020 (placar 2×8, linha real); rebobina, E SE: Barça campeão chega confiante, placar diferente
+- 22-38 s: Liverpool 2019. Linha real (P&B): 3×0 no placar, Dembélé entra na área, fica na cara do Alisson e perde (câmera lenta, bola passa fora/defesa), depois Anfield 4×0 com o Messi sozinho. Rebobina (efeito de fita voltando, selo REBOBINANDO). Linha E SE (cores): o mesmo lance, mas o boneco do Dembélé é trocado pelo Neymar (topete loiro, camisa 11): ele chega, dá o drible/corte, chuta, a bola entra, goleiro voa, torcida explode, placar vira 4×0. Corte para a taça do Tottenham na final.
+- Animação do lance (mesma câmera nas duas versões, só troca o jogador): corrida do jogador, passada no goleiro, chute, bola indo, goleiro caindo, reação
+- 38-50 s: Bayern 2020 (placar 2×8, linha real); rebobina, E SE: Barça campeão chega confiante, placar diferente
 - 50-60 s: Neymar grande, pergunta final na tela. Goat na bolinha o tempo todo
 
 ## Fontes dos fatos (o que é fato, não opinião)
@@ -29,9 +30,11 @@ Estrutura: cada fato real (LINHA REAL, em P&B) é seguido de um "e se" (LINHA E 
 - Dembélé (2017) e Coutinho (jan. 2018) contratados após a venda do Neymar: comunicados do Barça e imprensa (Marca, Guardian)
 - Barça 4×1 Roma e Roma 3×0 Barça, quartas da Champions 2017/18: UEFA
 - Barça 3×0 Liverpool e Liverpool 4×0 Barça, semis 2018/19; final 2019 Liverpool × Tottenham: UEFA
+- Dembélé perdeu chance clara do 4º gol nos acréscimos do 3×0 (aos 90+5'/90+7', as fontes divergem no minuto exato; por isso a fala diz só "nos acréscimos"): ESPN (match 538701), Sporza, Squawka
+- Conta do agregado: 4×0 na ida + 4×0 em Anfield = 4×4, sem gols fora de casa para nenhum dos lados → prorrogação (hipótese, assumindo o mesmo 4×0 da volta)
 - Barça 2×8 Bayern, quartas 2019/20, Lisboa; Bayern campeão: UEFA
 - Tudo que começa com "com o Neymar" ou "talvez": hipótese, dita como hipótese na fala
 
 Extra opcional (não está na narração): Neymar machucado em 2019 e fora da Copa América que o Brasil ganhou em casa.
 
-Caracteres da narração: ~1.100 (~1.150 créditos ElevenLabs, 1 take, eleven_v3).
+Caracteres da narração: ~1.230 (~1.280 créditos ElevenLabs, 1 take, eleven_v3).
