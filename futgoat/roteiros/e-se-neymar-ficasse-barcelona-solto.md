@@ -1,39 +1,37 @@
-# E se o Neymar nunca tivesse saído do Barcelona? (vídeo solto, ~50 s)
+# E se o Neymar nunca tivesse saído do Barcelona? (vídeo solto, ~60 s)
 
-Voz: Goat (ElevenLabs 71UaF1rBHO8vXlliAqQg, eleven_v3, 1 take). Pergunta final do vídeo: "Qual jogador hipotético você mais gosta?"
+Voz: Goat (ElevenLabs 71UaF1rBHO8vXlliAqQg, eleven_v3, 1 take). Pergunta final: "Qual jogador hipotético você mais gosta?"
+Estrutura: cada fato real (LINHA REAL, em P&B) é seguido de um "e se" (LINHA E SE, em cores) que empurra para o próximo, até o fim sem o 8 a 2.
 
 ## Narração (texto da voz)
 
-[excited] Em 2015, Messi, Suárez e Neymar ganharam tudo. Dois anos depois, o Neymar foi embora pro PSG. [confident] Mas e se ele tivesse ficado?
+[excited] 2017. Messi, Suárez e Neymar tinham acabado de ganhar tudo. Aí o Neymar vai pro PSG. [confident] Mas e se ele tivesse ficado?
 
-[calm] Abril de 2018. O Barça vence a Roma por quatro a um na ida e perde por três a zero em Roma. Eliminado.
+[calm] O Barça gastou o dinheiro da venda em Dembélé e Coutinho. Em 2018, ganhou da Roma por quatro a um e perdeu por três a zero em Roma. Eliminado. [confident] Agora imagina o Neymar junto de Messi e Suárez. Esse trio não deixa a Roma virar. O Barça passa, e chega mais forte em 2019.
 
-Maio de 2019. Três a zero no Camp Nou contra o Liverpool. Na volta, quatro a zero em Anfield.
+[calm] Três a zero no Camp Nou contra o Liverpool. Na volta, quatro a zero em Anfield. [confident] Com o Neymar no ataque, talvez saísse o quarto gol na ida, e o Barça nem precisava sofrer em Anfield. Daí é final contra o Tottenham, com o melhor ataque do mundo. Campeão da Europa de novo.
 
-Agosto de 2020. Barcelona dois, Bayern oito. E o Bayern foi campeão.
+[excited] E um Barça campeão chega a 2020 de outro jeito. Mais confiança, elenco diferente, outro planejamento. [calm] Na vida real foi Barcelona dois, Bayern oito. [confident] Com ele, talvez o Bayern nem humilhasse o Barça em Lisboa.
 
-[confident] Três quedas seguidas. Com o Neymar no ataque, a história podia ser outra. Ou não. Ninguém sabe. É só hipótese.
-
-[smiling] E tem mais: em 2019 ele se machucou na Seleção e perdeu a Copa América, que o Brasil ganhou em casa.
-
-[excited] Ele saiu pra construir a própria história. Mas talvez tenha deixado uma ainda maior. Qual jogador hipotético você mais gosta? Comenta aí!
+[smiling] Claro, isso é hipótese. Ninguém sabe. Mas o Neymar saiu pra construir a própria história, e talvez tenha deixado uma ainda maior. [excited] Qual jogador hipotético você mais gosta? Comenta aí!
 
 ## Cenas (para a animação)
 
-- 0-8 s: trio no Camp Nou (selo LINHA REAL, placar 2015), corte para o Neymar de PSG saindo, selo E SE? amarelo
-- 8-18 s: Roma 2018 (linha real, P&B, placar 4×1 e 0×3), depois Neymar ao lado do trio na linha E SE
-- 18-28 s: Liverpool 2019 (3×0 no Camp Nou, 4×0 em Anfield, Messi sozinho), depois Neymar ao lado do Messi
-- 28-38 s: Bayern 2020 (placar 2×8, taça do Bayern), selo E SE?
-- 38-44 s: Neymar machucado na Seleção, Copa América levantada sem ele
-- 44-52 s: Neymar grande, pergunta final na tela + Goat na bolinha (narra o tempo todo)
+- 0-8 s: trio campeão (linha real), Neymar saindo pro PSG, selo E SE? amarelo
+- 8-22 s: Roma 2018 (linha real, P&B, 4×1 e 0×3); rebobina, linha E SE: Neymar com Messi e Suárez, gol, Roma não vira
+- 22-36 s: Liverpool 2019 (3×0 e 4×0, Messi sozinho em Anfield); rebobina, E SE: Neymar faz o 4º gol, final contra o Tottenham, taça
+- 36-50 s: Bayern 2020 (placar 2×8, linha real); rebobina, E SE: Barça campeão chega confiante, placar diferente
+- 50-60 s: Neymar grande, pergunta final na tela. Goat na bolinha o tempo todo
 
 ## Fontes dos fatos (o que é fato, não opinião)
 
-- Neymar, Messi e Suárez ganharam a tríplice coroa em 2014/15 (Champions, Liga, Copa do Rei) e o Neymar foi pro PSG em agosto de 2017: UEFA, FC Barcelona, PSG (comunicados oficiais)
-- Barça 4×1 Roma (ida) e Roma 3×0 Barça (volta), quartas da Champions 2017/18: UEFA
-- Barça 3×0 Liverpool (Camp Nou) e Liverpool 4×0 Barça (Anfield), semis da Champions 2018/19: UEFA
-- Barça 2×8 Bayern, quartas da Champions 2019/20, Lisboa; Bayern campeão: UEFA
-- Neymar se lesionou em 5/6/2019 e ficou fora da Copa América; Brasil campeão em casa: CBF, Conmebol
-- "Com ele, a história podia ser outra": opinião/hipótese, marcado como tal na fala
+- Tríplice coroa 2014/15 (Messi, Suárez, Neymar) e saída do Neymar pro PSG em agosto de 2017: UEFA, FC Barcelona, PSG
+- Dembélé (2017) e Coutinho (jan. 2018) contratados após a venda do Neymar: comunicados do Barça e imprensa (Marca, Guardian)
+- Barça 4×1 Roma e Roma 3×0 Barça, quartas da Champions 2017/18: UEFA
+- Barça 3×0 Liverpool e Liverpool 4×0 Barça, semis 2018/19; final 2019 Liverpool × Tottenham: UEFA
+- Barça 2×8 Bayern, quartas 2019/20, Lisboa; Bayern campeão: UEFA
+- Tudo que começa com "com o Neymar" ou "talvez": hipótese, dita como hipótese na fala
 
-Caracteres da narração: ~790 (~800 créditos ElevenLabs, 1 take, eleven_v3).
+Extra opcional (não está na narração): Neymar machucado em 2019 e fora da Copa América que o Brasil ganhou em casa.
+
+Caracteres da narração: ~1.100 (~1.150 créditos ElevenLabs, 1 take, eleven_v3).
