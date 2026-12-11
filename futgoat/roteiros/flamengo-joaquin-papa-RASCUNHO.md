@@ -17,10 +17,9 @@ Status: roteiro para aprovação, sem voz nem vídeo.
 
 [calm] E ele mesmo aponta o ponto fraco: "o que mais tenho que trabalhar é o equilíbrio defensivo". Outra marca: ele gosta de lançar a base, coisa que o Flamengo tem de sobra.
 
-[smiling] Começa o papado rubro-negro. Agora o Flamengo tem Papa no banco e Paparazzo na arquibancada. O Papa vai dar certo no Flamengo? Comenta aí!
+[smiling] O Papa vai dar certo no Flamengo? Comenta aí!
 
 ## Fatos e fontes
-- Paparazzo Rubro-Negro: influenciador torcedor do Flamengo (Gabriel Reis, segundo o Lance). Citação só pelo apelido, sem foto, voz ou logo dele. https://www.lance.com.br/fora-de-campo/influenciador-do-flamengo-que-menosprezou-olimpia-dispara-me-sinto-um-idiota.html
 - Apresentação no Del Valle "al estilo del Vaticano": El Comercio (Equador). https://www.elcomercio.com/deportes/futbol/independiente-del-valle-presento-joaquin-papa-nuevo-dt-al-estilo-vaticano/
 - Por que Papa: o clube diz que o monitorava havia dois anos e que suas características e ideias de jogo estão alinhadas ao perfil desejado (comunicado do clube citado por Sportbuzz e Exame, 11/12). https://sportbuzz.com.br/futebol/2026/12/11/flamengo-anuncia-joaquin-papa-como-tecnico-e-eduardo-barroca-como-coordenador/ · https://exame.com/esporte/quem-e-joaquin-papa-conheca-o-novo-tecnico-do-flamengo-para-2027/
 - Jardine: impasse no salário fixo; acertou com o Orlando City (Lance, "Após desistir de Jardine…"). https://www.lance.com.br/flamengo/apos-desistir-de-jardine-flamengo-avalia-novos-nomes-para-o-comando-tecnico.html
