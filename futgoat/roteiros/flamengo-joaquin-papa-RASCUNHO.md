@@ -3,13 +3,13 @@
 Status: roteiro para aprovação, sem voz nem vídeo.
 
 ## Narração
-[excited] O Flamengo tem técnico novo, e quase ninguém aqui conhece. Quem é Joaquín Papa, e como o time dele joga?
+[excited] Habemus Papa! Saiu fumaça rubro-negra na Gávea: o Flamengo tem técnico novo, e quase ninguém aqui conhece. Quem é Joaquín Papa, e como o time dele joga?
 
 [confident] Uruguaio, quarenta anos. Foi anunciado nesta sexta, com contrato de dois anos, no lugar do Leonardo Jardim.
 
 [curious] E por que ele, e não outro? Na lista tinha nomes como André Jardine e Rogério Ceni. O Jardine travou no salário e foi pro Orlando City. O Ceni tem contrato com o Bahia até dois mil e vinte e sete. Já o Papa, o clube diz que monitorava havia dois anos, e que as ideias de jogo dele batem com o que a diretoria quer. E pesou o duelo da Libertadores: o Del Valle caiu nas quartas, mas deu trabalho e empatou no Maracanã.
 
-[confident] A história dele também é curiosa: em dois mil e dezenove, ele treinava o sub-catorze do Nacional, no Uruguai. Depois foi auxiliar do Paulo Pezzolano no Valladolid, na Espanha. E em dois mil e vinte e seis, no Independiente del Valle, ganhou tudo no Equador: Liga, Copa e Supercopa.
+[confident] A história dele também é curiosa: em dois mil e dezenove, ele treinava o sub-catorze do Nacional, no Uruguai. Depois foi auxiliar do Paulo Pezzolano no Valladolid, na Espanha. E em dois mil e vinte e seis, no Independiente del Valle, ganhou tudo no Equador: Liga, Copa e Supercopa. E a piada não é só nossa: quando ele chegou, o Del Valle fez a apresentação no estilo do Vaticano.
 
 [confident] E como o time dele joga? Ataque e pressão alta. O time quer a bola, quer mandar no jogo, e todo mundo participa: zagueiro ataca, atacante defende. Ele é fã do Bielsa, e dá pra ver: muita intensidade e recuperação rápida da bola.
 
@@ -17,9 +17,10 @@ Status: roteiro para aprovação, sem voz nem vídeo.
 
 [calm] E ele mesmo aponta o ponto fraco: "o que mais tenho que trabalhar é o equilíbrio defensivo". Outra marca: ele gosta de lançar a base, coisa que o Flamengo tem de sobra.
 
-[smiling] O Papa vai dar certo no Flamengo? Comenta aí!
+[smiling] Começa o papado rubro-negro. O Papa vai dar certo no Flamengo? Comenta aí!
 
 ## Fatos e fontes
+- Apresentação no Del Valle "al estilo del Vaticano": El Comercio (Equador). https://www.elcomercio.com/deportes/futbol/independiente-del-valle-presento-joaquin-papa-nuevo-dt-al-estilo-vaticano/
 - Por que Papa: o clube diz que o monitorava havia dois anos e que suas características e ideias de jogo estão alinhadas ao perfil desejado (comunicado do clube citado por Sportbuzz e Exame, 11/12). https://sportbuzz.com.br/futebol/2026/12/11/flamengo-anuncia-joaquin-papa-como-tecnico-e-eduardo-barroca-como-coordenador/ · https://exame.com/esporte/quem-e-joaquin-papa-conheca-o-novo-tecnico-do-flamengo-para-2027/
 - Jardine: impasse no salário fixo; acertou com o Orlando City (Lance, "Após desistir de Jardine…"). https://www.lance.com.br/flamengo/apos-desistir-de-jardine-flamengo-avalia-novos-nomes-para-o-comando-tecnico.html
 - Rogério Ceni: cotado, contrato com o Bahia até dez/2027 (Terra). Ceni negou ter recebido contato. https://www.terra.com.br/esportes/flamengo/bap-entra-em-contato-com-rogerio-ceni-e-situacao-ganha-forca-nos-bastidores-do-flamengo,f98ea53c349ea3353d1eb413d5e0063504v59l1r.html
