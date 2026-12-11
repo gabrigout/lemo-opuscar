@@ -99,6 +99,11 @@ Antes de render:
 
 Ver o que aconteceu na semana: os pontos principais, os pontos altos e as coisas legais.
 
+Pedido do dono do canal (11/12/2026): o Giro não é só resultado. As pessoas já viram os jogos.
+- Resultados entram de forma bem ligeira: uma frase só, no máximo uns 8 a 10 s no total.
+- O corpo do vídeo é o que rolou fora do placar: mercado (transferências, renovações, técnicos), curiosidades, bastidores, coisas inusitadas da semana.
+- Boato não entra como fato: negociação não oficial é dita como "encaminhada" ou "em negociação", com a fonte.
+
 Critério do que entra (para não ficar subjetivo):
 - Resultado ou fato de impacto que a semana trouxe, checado em fonte oficial ou jornalística.
 - Recorde, lance ou história que virou assunto.
@@ -106,7 +111,7 @@ Critério do que entra (para não ficar subjetivo):
 
 Estrutura:
 - Gancho, de 10 a 15 s: a manchete mais forte da semana.
-- Pontos da semana, de 40 a 50 s: três ou quatro itens, cada um com um fato checado.
+- Pontos da semana, de 40 a 50 s: três ou quatro itens (mercado, curiosidades, bastidores), cada um com um fato checado, e os resultados num bloco rápido.
 - Fecho, de 5 a 8 s: pergunta específica sobre o destaque da semana.
 - Total: mais de 60 s.
 
