@@ -1,0 +1,4224 @@
+{
+ "data_atualizacao": "2026-12-13",
+ "revisao": 1,
+ "periodo": [
+  "2026-08-01",
+  "2026-12-13"
+ ],
+ "periodo_status": "provisório (regulamento 2027 não localizado)",
+ "pesos": {
+  "C1": 0.35,
+  "C2": 0.25,
+  "C3": 0.2,
+  "C4": 0.15,
+  "C5": 0.05
+ },
+ "regras_da_edicao": [
+  "supercopas não valem título (C2) e contam como jogo normal no C1",
+  "campanha em andamento nas ligas de pontos corridos conta no C2 (chance pela diferença de pontos × fase da liga)"
+ ],
+ "fonte_principal": "FotMob (dados Opta), consulta 2026-12-13 às 22:45 UTC, depois dos jogos de domingo",
+ "times_fortes": [
+  "Arsenal",
+  "Atlético Madrid",
+  "Barcelona",
+  "Bayer Leverkusen",
+  "Bayern München",
+  "Borussia Dortmund",
+  "Brentford",
+  "Brighton & Hove Albion",
+  "Como",
+  "Eintracht Frankfurt",
+  "Freiburg",
+  "Frosinone",
+  "Inter",
+  "Lazio",
+  "Leeds United",
+  "Liverpool",
+  "Lyon",
+  "Manchester City",
+  "Marseille",
+  "Milan",
+  "Monaco",
+  "Paris FC",
+  "Paris Saint-Germain",
+  "RB Leipzig",
+  "Real Betis",
+  "Real Madrid",
+  "Real Sociedad",
+  "Rennes",
+  "Roma",
+  "Sevilla",
+  "Sporting CP"
+ ],
+ "tabelas_consultadas": {
+  "Premier League": [
+   [
+    1,
+    "Arsenal",
+    34,
+    15
+   ],
+   [
+    2,
+    "Manchester City",
+    28,
+    15
+   ],
+   [
+    3,
+    "Brighton & Hove Albion",
+    27,
+    15
+   ],
+   [
+    4,
+    "Liverpool",
+    26,
+    15
+   ],
+   [
+    5,
+    "Brentford",
+    25,
+    15
+   ],
+   [
+    6,
+    "Leeds United",
+    24,
+    15
+   ]
+  ],
+  "LaLiga": [
+   [
+    1,
+    "Barcelona",
+    48,
+    17
+   ],
+   [
+    2,
+    "Real Madrid",
+    40,
+    17
+   ],
+   [
+    3,
+    "Atlético Madrid",
+    35,
+    17
+   ],
+   [
+    4,
+    "Real Betis",
+    31,
+    16
+   ],
+   [
+    5,
+    "Sevilla",
+    26,
+    16
+   ],
+   [
+    6,
+    "Real Sociedad",
+    25,
+    17
+   ]
+  ],
+  "Bundesliga": [
+   [
+    1,
+    "Borussia Dortmund",
+    30,
+    13
+   ],
+   [
+    2,
+    "Bayer Leverkusen",
+    28,
+    13
+   ],
+   [
+    3,
+    "Freiburg",
+    27,
+    13
+   ],
+   [
+    4,
+    "Bayern München",
+    26,
+    13
+   ],
+   [
+    5,
+    "RB Leipzig",
+    22,
+    13
+   ],
+   [
+    6,
+    "Eintracht Frankfurt",
+    20,
+    13
+   ]
+  ],
+  "Serie A": [
+   [
+    1,
+    "Lazio",
+    39,
+    15
+   ],
+   [
+    2,
+    "Inter",
+    34,
+    15
+   ],
+   [
+    3,
+    "Milan",
+    34,
+    15
+   ],
+   [
+    4,
+    "Roma",
+    33,
+    15
+   ],
+   [
+    5,
+    "Como",
+    32,
+    15
+   ],
+   [
+    6,
+    "Frosinone",
+    27,
+    15
+   ]
+  ],
+  "Ligue 1": [
+   [
+    1,
+    "Paris Saint-Germain",
+    35,
+    14
+   ],
+   [
+    2,
+    "Marseille",
+    27,
+    14
+   ],
+   [
+    3,
+    "Paris FC",
+    24,
+    14
+   ],
+   [
+    4,
+    "Lyon",
+    23,
+    14
+   ],
+   [
+    5,
+    "Monaco",
+    23,
+    14
+   ],
+   [
+    6,
+    "Rennes",
+    23,
+    14
+   ]
+  ]
+ },
+ "candidatos": [
+  {
+   "posicao": 1,
+   "id_fotmob": 1467236,
+   "nome": "Lamine Yamal",
+   "time": "Barcelona",
+   "funcao": "ponta",
+   "C1": 85.85,
+   "C2": 30.75,
+   "C3": 93.34,
+   "C4": 81.48,
+   "C5": 100.0,
+   "RB": 73.62,
+   "confianca": "média",
+   "provisorio": true,
+   "lesao": "Muscle injury",
+   "retorno_previsto": "Early January 2027",
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 24,
+   "minutos": 1968,
+   "gols": 19,
+   "assistencias": 17,
+   "posicao_anterior": 1,
+   "RB_anterior": 73.8,
+   "detalhe": {
+    "c1": {
+     "A": 87.57652173913044,
+     "D": 83.7481662591687,
+     "n": 9.088888888888889,
+     "D_ajustado": 84.69821771099744,
+     "jogos_normais": 14,
+     "jogos_imp_dec": 10
+    },
+    "c2": {
+     "S": 29.3939128604083,
+     "conquistas": [
+      {
+       "competicao": "LaLiga",
+       "time": "Barcelona",
+       "resultado": "em andamento: 1º, 48 pts, vantagem 8",
+       "V": 86,
+       "chance": 0.944,
+       "fase": 0.447,
+       "R": 0.423,
+       "D": 1.0,
+       "minutos": 1237,
+       "jogos": 15,
+       "jogos_time": 17,
+       "Q": 0.838,
+       "P": 0.809,
+       "S": 29.3939128604083,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 16,
+     "media_semanal": 85.79417686439481,
+     "desvio": 6.844722557154332,
+     "E": 82.88819360711418,
+     "F": 98.51689764162411,
+     "pior_sequencia_abaixo_65": 0,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "LaLiga",
+     "minutos_liga": 1237,
+     "bruta": 81.47534246575341,
+     "R": 1,
+     "familias": {
+      "gols": 98.1,
+      "dribles": 83.6,
+      "criacao": 96.6,
+      "cruzamentos": 69.0,
+      "eficiencia": 73.8,
+      "pressao_def": 50.6,
+      "retencao": 60.5
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 2,
+   "id_fotmob": 696679,
+   "nome": "Raphinha",
+   "time": "Barcelona",
+   "funcao": "centroavante",
+   "C1": 83.96,
+   "C2": 30.95,
+   "C3": 90.14,
+   "C4": 84.64,
+   "C5": 100.0,
+   "RB": 72.85,
+   "confianca": "média",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 21,
+   "minutos": 1496,
+   "gols": 27,
+   "assistencias": 4,
+   "posicao_anterior": 2,
+   "RB_anterior": 72.28,
+   "detalhe": {
+    "c1": {
+     "A": 87.48728382502543,
+     "D": 78.50877192982456,
+     "n": 5.7,
+     "D_ajustado": 81.6048105143766,
+     "jogos_normais": 14,
+     "jogos_imp_dec": 7
+    },
+    "c2": {
+     "S": 29.625143877906602,
+     "conquistas": [
+      {
+       "competicao": "LaLiga",
+       "time": "Barcelona",
+       "resultado": "em andamento: 1º, 48 pts, vantagem 8",
+       "V": 86,
+       "chance": 0.944,
+       "fase": 0.447,
+       "R": 0.423,
+       "D": 1.0,
+       "minutos": 1191,
+       "jogos": 16,
+       "jogos_time": 17,
+       "Q": 0.844,
+       "P": 0.815,
+       "S": 29.625143877906602,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 13,
+     "media_semanal": 84.3771208507165,
+     "desvio": 8.628544900708611,
+     "E": 78.42863774822847,
+     "F": 94.87420863388701,
+     "pior_sequencia_abaixo_65": 0,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "LaLiga",
+     "minutos_liga": 1191,
+     "bruta": 84.64406779661017,
+     "R": 1,
+     "familias": {
+      "gols": 97.7,
+      "eficiencia": 90.3,
+      "criacao": 92.0,
+      "presenca": 71.3,
+      "pressao_def": 41.7,
+      "retencao": 85.8
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 3,
+   "id_fotmob": 675088,
+   "nome": "Rodri",
+   "time": "Barcelona",
+   "funcao": "volante",
+   "C1": 77.72,
+   "C2": 25.36,
+   "C3": 92.0,
+   "C4": 86.11,
+   "C5": 100.0,
+   "RB": 69.86,
+   "confianca": "média",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 23,
+   "minutos": 1521,
+   "gols": 2,
+   "assistencias": 1,
+   "posicao_anterior": 3,
+   "RB_anterior": 69.3,
+   "detalhe": {
+    "c1": {
+     "A": 77.01834862385321,
+     "D": 78.68412942989214,
+     "n": 7.211111111111111,
+     "D_ajustado": 78.19472701680125,
+     "jogos_normais": 14,
+     "jogos_imp_dec": 9
+    },
+    "c2": {
+     "S": 23.397843681260326,
+     "conquistas": [
+      {
+       "competicao": "LaLiga",
+       "time": "Barcelona",
+       "resultado": "em andamento: 1º, 48 pts, vantagem 8",
+       "V": 86,
+       "chance": 0.944,
+       "fase": 0.447,
+       "R": 0.423,
+       "D": 1.0,
+       "minutos": 927,
+       "jogos": 14,
+       "jogos_time": 17,
+       "Q": 0.693,
+       "P": 0.644,
+       "S": 23.397843681260326,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 14,
+     "media_semanal": 77.14129316496164,
+     "desvio": 4.753523924924655,
+     "E": 88.11619018768836,
+     "F": 91.47301006404392,
+     "pior_sequencia_abaixo_65": 1,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "LaLiga",
+     "minutos_liga": 927,
+     "bruta": 86.1128205128205,
+     "R": 1,
+     "familias": {
+      "pressao_def": 80.0,
+      "construcao": 98.7,
+      "retencao": 97.2,
+      "duelos": 77.8,
+      "part_of": 63.2
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 4,
+   "id_fotmob": 915156,
+   "nome": "Christos Mandas",
+   "time": "Lazio",
+   "funcao": "goleiro",
+   "C1": 75.8,
+   "C2": 27.0,
+   "C3": 89.55,
+   "C4": 85.64,
+   "C5": 100.0,
+   "RB": 69.03,
+   "confianca": "média",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 17,
+   "minutos": 1530,
+   "gols": 0,
+   "assistencias": 0,
+   "posicao_anterior": 5,
+   "RB_anterior": 68.65,
+   "detalhe": {
+    "c1": {
+     "A": 77.14285714285714,
+     "D": 72.66666666666667,
+     "n": 3.0,
+     "D_ajustado": 74.90476190476191,
+     "jogos_normais": 14,
+     "jogos_imp_dec": 3
+    },
+    "c2": {
+     "S": 25.17543859649123,
+     "conquistas": [
+      {
+       "competicao": "Serie A",
+       "time": "Lazio",
+       "resultado": "em andamento: 1º, 39 pts, vantagem 5",
+       "V": 82,
+       "chance": 0.778,
+       "fase": 0.395,
+       "R": 0.307,
+       "D": 1.0,
+       "minutos": 1350,
+       "jogos": 15,
+       "jogos_time": 15,
+       "Q": 1.0,
+       "P": 1.0,
+       "S": 25.17543859649123,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 13,
+     "media_semanal": 77.23076923076923,
+     "desvio": 6.672605835732638,
+     "E": 83.3184854106684,
+     "F": 89.74358974358974,
+     "pior_sequencia_abaixo_65": 0,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Serie A",
+     "minutos_liga": 1350,
+     "bruta": 85.640625,
+     "R": 1,
+     "familias": {
+      "gk_defesa": 85.0,
+      "gk_distrib": 77.3,
+      "gk_area": 90.0,
+      "gk_libero": 86.9,
+      "gk_erros": 100.0,
+      "gk_especial": 79.7
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 5,
+   "id_fotmob": 541555,
+   "nome": "Mattia Zaccagni",
+   "time": "Lazio",
+   "funcao": "ponta",
+   "C1": 79.27,
+   "C2": 22.0,
+   "C3": 93.04,
+   "C4": 78.22,
+   "C5": 100.0,
+   "RB": 68.58,
+   "confianca": "média",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 14,
+   "minutos": 1158,
+   "gols": 4,
+   "assistencias": 7,
+   "posicao_anterior": 7,
+   "RB_anterior": 67.38,
+   "detalhe": {
+    "c1": {
+     "A": 79.99333333333334,
+     "D": 77.51162790697674,
+     "n": 2.8666666666666667,
+     "D_ajustado": 78.78068181818182,
+     "jogos_normais": 11,
+     "jogos_imp_dec": 3
+    },
+    "c2": {
+     "S": 19.879267784071388,
+     "conquistas": [
+      {
+       "competicao": "Serie A",
+       "time": "Lazio",
+       "resultado": "em andamento: 1º, 39 pts, vantagem 5",
+       "V": 82,
+       "chance": 0.778,
+       "fase": 0.395,
+       "R": 0.307,
+       "D": 1.0,
+       "minutos": 1068,
+       "jogos": 13,
+       "jogos_time": 15,
+       "Q": 0.821,
+       "P": 0.79,
+       "S": 19.879267784071388,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 11,
+     "media_semanal": 79.34239580492711,
+     "desvio": 5.285288526776074,
+     "E": 86.78677868305982,
+     "F": 94.8051948051948,
+     "pior_sequencia_abaixo_65": 0,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Serie A",
+     "minutos_liga": 1068,
+     "bruta": 78.22321428571428,
+     "R": 1,
+     "familias": {
+      "gols": 74.3,
+      "dribles": 80.6,
+      "criacao": 91.5,
+      "cruzamentos": 78.3,
+      "eficiencia": 75.7,
+      "pressao_def": 63.6,
+      "retencao": 65.7
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 6,
+   "id_fotmob": 1083323,
+   "nome": "Pedri",
+   "time": "Barcelona",
+   "funcao": "volante",
+   "C1": 76.61,
+   "C2": 30.36,
+   "C3": 89.81,
+   "C4": 71.4,
+   "C5": 100.0,
+   "RB": 68.08,
+   "confianca": "média",
+   "provisorio": true,
+   "lesao": "Muscle injury",
+   "retorno_previsto": "Back in training",
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 27,
+   "minutos": 1726,
+   "gols": 1,
+   "assistencias": 6,
+   "posicao_anterior": 6,
+   "RB_anterior": 68.17,
+   "detalhe": {
+    "c1": {
+     "A": 77.2280193236715,
+     "D": 75.79739507959479,
+     "n": 7.677777777777778,
+     "D_ajustado": 76.19933945618244,
+     "jogos_normais": 17,
+     "jogos_imp_dec": 10
+    },
+    "c2": {
+     "S": 28.94882374792226,
+     "conquistas": [
+      {
+       "competicao": "LaLiga",
+       "time": "Barcelona",
+       "resultado": "em andamento: 1º, 48 pts, vantagem 8",
+       "V": 86,
+       "chance": 0.944,
+       "fase": 0.447,
+       "R": 0.423,
+       "D": 1.0,
+       "minutos": 1150,
+       "jogos": 16,
+       "jogos_time": 17,
+       "Q": 0.827,
+       "P": 0.797,
+       "S": 28.94882374792226,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 16,
+     "media_semanal": 76.6803405328275,
+     "desvio": 6.033022468544755,
+     "E": 84.91744382863811,
+     "F": 89.09716957162303,
+     "pior_sequencia_abaixo_65": 1,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "LaLiga",
+     "minutos_liga": 1150,
+     "bruta": 71.40042735042735,
+     "R": 1,
+     "familias": {
+      "pressao_def": 60.6,
+      "construcao": 90.6,
+      "retencao": 75.8,
+      "duelos": 49.4,
+      "part_of": 80.1
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 7,
+   "id_fotmob": 534670,
+   "nome": "Martin Ødegaard",
+   "time": "Arsenal",
+   "funcao": "meia_ofensivo",
+   "C1": 77.92,
+   "C2": 28.57,
+   "C3": 90.95,
+   "C4": 69.11,
+   "C5": 100.0,
+   "RB": 67.97,
+   "confianca": "média",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 30,
+   "minutos": 2268,
+   "gols": 9,
+   "assistencias": 7,
+   "posicao_anterior": 9,
+   "RB_anterior": 66.59,
+   "detalhe": {
+    "c1": {
+     "A": 80.7703313253012,
+     "D": 74.65957446808511,
+     "n": 10.444444444444445,
+     "D_ajustado": 76.02313178333168,
+     "jogos_normais": 17,
+     "jogos_imp_dec": 13
+    },
+    "c2": {
+     "S": 26.92162147916973,
+     "conquistas": [
+      {
+       "competicao": "Premier League",
+       "time": "Arsenal",
+       "resultado": "em andamento: 1º, 34 pts, vantagem 6",
+       "V": 88,
+       "chance": 0.833,
+       "fase": 0.395,
+       "R": 0.329,
+       "D": 1.0,
+       "minutos": 1218,
+       "jogos": 15,
+       "jogos_time": 15,
+       "Q": 0.941,
+       "P": 0.93,
+       "S": 26.92162147916973,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 17,
+     "media_semanal": 77.83792951828096,
+     "desvio": 6.12652764117596,
+     "E": 84.6836808970601,
+     "F": 91.80230657533622,
+     "pior_sequencia_abaixo_65": 1,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Premier League",
+     "minutos_liga": 1218,
+     "bruta": 69.1070707070707,
+     "R": 1,
+     "familias": {
+      "criacao": 74.2,
+      "progressao": 73.5,
+      "part_of": 70.2,
+      "eficiencia": 66.9,
+      "retencao": 86.4,
+      "pressao_def": 40.2
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 8,
+   "id_fotmob": 1029063,
+   "nome": "Michael Olise",
+   "time": "Bayern München",
+   "funcao": "ponta",
+   "C1": 85.78,
+   "C2": 7.88,
+   "C3": 93.81,
+   "C4": 79.27,
+   "C5": 100.0,
+   "RB": 67.64,
+   "confianca": "baixa",
+   "provisorio": true,
+   "lesao": "Foot injury",
+   "retorno_previsto": "About a week",
+   "vermelhos_a_conferir": [
+    "2026-10-13 Bayern München x Viking (Champions League)"
+   ],
+   "jogos_avaliados": 25,
+   "minutos": 1945,
+   "gols": 20,
+   "assistencias": 9,
+   "posicao_anterior": 4,
+   "RB_anterior": 68.69,
+   "detalhe": {
+    "c1": {
+     "A": 84.85129118432769,
+     "D": 86.90754257907543,
+     "n": 9.133333333333333,
+     "D_ajustado": 86.39912877268175,
+     "jogos_normais": 14,
+     "jogos_imp_dec": 11
+    },
+    "c2": {
+     "S": 6.565947709128877,
+     "conquistas": [
+      {
+       "competicao": "Bundesliga",
+       "time": "Bayern München",
+       "resultado": "em andamento: 4º, 26 pts, atraso 4",
+       "V": 82,
+       "chance": 0.278,
+       "fase": 0.382,
+       "R": 0.106,
+       "D": 1.0,
+       "minutos": 881,
+       "jogos": 11,
+       "jogos_time": 13,
+       "Q": 0.79,
+       "P": 0.754,
+       "S": 6.565947709128877,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 16,
+     "media_semanal": 86.12647378438646,
+     "desvio": 6.1858995554549425,
+     "E": 84.53525111136264,
+     "F": 98.2646420824295,
+     "pior_sequencia_abaixo_65": 0,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Bundesliga",
+     "minutos_liga": 881,
+     "bruta": 79.89908675799086,
+     "R": 0.9788888888888889,
+     "familias": {
+      "gols": 94.9,
+      "dribles": 57.2,
+      "criacao": 89.3,
+      "cruzamentos": 88.5,
+      "eficiencia": 77.5,
+      "pressao_def": 66.0,
+      "retencao": 79.9
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 9,
+   "id_fotmob": 1061249,
+   "nome": "Vítinha",
+   "time": "Paris Saint-Germain",
+   "funcao": "meio_central",
+   "C1": 77.32,
+   "C2": 24.06,
+   "C3": 88.9,
+   "C4": 78.0,
+   "C5": 100.0,
+   "RB": 67.56,
+   "confianca": "média",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 26,
+   "minutos": 2064,
+   "gols": 5,
+   "assistencias": 3,
+   "posicao_anterior": 8,
+   "RB_anterior": 66.65,
+   "detalhe": {
+    "c1": {
+     "A": 76.1718636693256,
+     "D": 78.85109489051095,
+     "n": 7.611111111111111,
+     "D_ajustado": 78.0936159065109,
+     "jogos_normais": 18,
+     "jogos_imp_dec": 8
+    },
+    "c2": {
+     "S": 22.012894125306463,
+     "conquistas": [
+      {
+       "competicao": "Ligue 1",
+       "time": "Paris Saint-Germain",
+       "resultado": "em andamento: 1º, 35 pts, vantagem 8",
+       "V": 77,
+       "chance": 0.944,
+       "fase": 0.412,
+       "R": 0.389,
+       "D": 1.0,
+       "minutos": 905,
+       "jogos": 12,
+       "jogos_time": 14,
+       "Q": 0.774,
+       "P": 0.735,
+       "S": 22.012894125306463,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 18,
+     "media_semanal": 76.8196145006744,
+     "desvio": 6.21068120917721,
+     "E": 84.47329697705698,
+     "F": 87.41482965931864,
+     "pior_sequencia_abaixo_65": 1,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Ligue 1",
+     "minutos_liga": 905,
+     "bruta": 78.00042194092828,
+     "R": 1,
+     "familias": {
+      "progressao": 82.7,
+      "criacao": 82.3,
+      "retencao": 89.2,
+      "pressao_def": 47.2,
+      "part_of": 67.8,
+      "eficiencia": 91.6
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 10,
+   "id_fotmob": 654096,
+   "nome": "Declan Rice",
+   "time": "Arsenal",
+   "funcao": "volante",
+   "C1": 77.39,
+   "C2": 26.49,
+   "C3": 91.83,
+   "C4": 61.82,
+   "C5": 100.0,
+   "RB": 66.35,
+   "confianca": "média",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 23,
+   "minutos": 1878,
+   "gols": 1,
+   "assistencias": 8,
+   "posicao_anterior": 13,
+   "RB_anterior": 64.65,
+   "detalhe": {
+    "c1": {
+     "A": 76.87167300380229,
+     "D": 78.01937046004842,
+     "n": 9.177777777777777,
+     "D_ajustado": 77.7366347728345,
+     "jogos_normais": 13,
+     "jogos_imp_dec": 10
+    },
+    "c2": {
+     "S": 24.62012666811207,
+     "conquistas": [
+      {
+       "competicao": "Premier League",
+       "time": "Arsenal",
+       "resultado": "em andamento: 1º, 34 pts, vantagem 6",
+       "V": 88,
+       "chance": 0.833,
+       "fase": 0.395,
+       "R": 0.329,
+       "D": 1.0,
+       "minutos": 1126,
+       "jogos": 14,
+       "jogos_time": 15,
+       "Q": 0.874,
+       "P": 0.851,
+       "S": 24.62012666811207,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 15,
+     "media_semanal": 76.68424282519057,
+     "desvio": 4.826150767852514,
+     "E": 87.93462308036871,
+     "F": 91.22369446609508,
+     "pior_sequencia_abaixo_65": 0,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Premier League",
+     "minutos_liga": 1126,
+     "bruta": 61.82179487179487,
+     "R": 1,
+     "familias": {
+      "pressao_def": 39.4,
+      "construcao": 81.4,
+      "retencao": 86.0,
+      "duelos": 42.8,
+      "part_of": 60.4
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 11,
+   "id_fotmob": 701154,
+   "nome": "Kylian Mbappé",
+   "time": "Real Madrid",
+   "funcao": "centroavante",
+   "C1": 83.11,
+   "C2": 2.52,
+   "C3": 91.13,
+   "C4": 85.78,
+   "C5": 100.0,
+   "RB": 65.81,
+   "confianca": "média",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 25,
+   "minutos": 2119,
+   "gols": 24,
+   "assistencias": 5,
+   "posicao_anterior": 10,
+   "RB_anterior": 65.54,
+   "detalhe": {
+    "c1": {
+     "A": 83.45263157894736,
+     "D": 82.7024886877828,
+     "n": 9.822222222222223,
+     "D_ajustado": 82.8779987229773,
+     "jogos_normais": 15,
+     "jogos_imp_dec": 10
+    },
+    "c2": {
+     "S": 2.0402346178933937,
+     "conquistas": [
+      {
+       "competicao": "LaLiga",
+       "time": "Real Madrid",
+       "resultado": "em andamento: 2º, 40 pts, atraso 8",
+       "V": 86,
+       "chance": 0.056,
+       "fase": 0.447,
+       "R": 0.025,
+       "D": 1.0,
+       "minutos": 1433,
+       "jogos": 17,
+       "jogos_time": 17,
+       "Q": 0.962,
+       "P": 0.955,
+       "S": 2.0402346178933937,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 16,
+     "media_semanal": 81.4897249887461,
+     "desvio": 7.599853059311821,
+     "E": 81.00036735172046,
+     "F": 95.05698659875588,
+     "pior_sequencia_abaixo_65": 0,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "LaLiga",
+     "minutos_liga": 1433,
+     "bruta": 85.78389830508475,
+     "R": 1,
+     "familias": {
+      "gols": 97.2,
+      "eficiencia": 91.0,
+      "criacao": 86.7,
+      "presenca": 93.2,
+      "pressao_def": 32.9,
+      "retencao": 81.5
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 12,
+   "id_fotmob": 1253890,
+   "nome": "Arda Güler",
+   "time": "Real Madrid",
+   "funcao": "meia_ofensivo",
+   "C1": 81.16,
+   "C2": 2.15,
+   "C3": 93.44,
+   "C4": 84.95,
+   "C5": 100.0,
+   "RB": 65.37,
+   "confianca": "média",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 25,
+   "minutos": 1839,
+   "gols": 6,
+   "assistencias": 12,
+   "posicao_anterior": 11,
+   "RB_anterior": 64.97,
+   "detalhe": {
+    "c1": {
+     "A": 81.93449197860963,
+     "D": 80.31805682859762,
+     "n": 12.122222222222222,
+     "D_ajustado": 80.63873095828406,
+     "jogos_normais": 11,
+     "jogos_imp_dec": 14
+    },
+    "c2": {
+     "S": 1.7358523894998614,
+     "conquistas": [
+      {
+       "competicao": "LaLiga",
+       "time": "Real Madrid",
+       "resultado": "em andamento: 2º, 40 pts, atraso 8",
+       "V": 86,
+       "chance": 0.056,
+       "fase": 0.447,
+       "R": 0.025,
+       "D": 1.0,
+       "minutos": 1124,
+       "jogos": 17,
+       "jogos_time": 17,
+       "Q": 0.841,
+       "P": 0.812,
+       "S": 1.7358523894998614,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 17,
+     "media_semanal": 80.93099834130958,
+     "desvio": 5.441272425330611,
+     "E": 86.39681893667347,
+     "F": 96.00494713357261,
+     "pior_sequencia_abaixo_65": 0,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "LaLiga",
+     "minutos_liga": 1124,
+     "bruta": 84.94931506849315,
+     "R": 1,
+     "familias": {
+      "criacao": 97.5,
+      "progressao": 93.2,
+      "part_of": 84.5,
+      "eficiencia": 84.2,
+      "retencao": 79.4,
+      "pressao_def": 64.0
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 13,
+   "id_fotmob": 1339208,
+   "nome": "Désiré Doué",
+   "time": "Paris Saint-Germain",
+   "funcao": "ponta",
+   "C1": 78.83,
+   "C2": 16.93,
+   "C3": 88.44,
+   "C4": 68.11,
+   "C5": 100.0,
+   "RB": 64.73,
+   "confianca": "baixa",
+   "provisorio": true,
+   "lesao": "Cruciate ligament injury",
+   "retorno_previsto": "Out for season",
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 20,
+   "minutos": 1257,
+   "gols": 7,
+   "assistencias": 6,
+   "posicao_anterior": 12,
+   "RB_anterior": 64.9,
+   "detalhe": {
+    "c1": {
+     "A": 78.13729128014842,
+     "D": 79.73119777158774,
+     "n": 7.977777777777778,
+     "D_ajustado": 79.29561603809724,
+     "jogos_normais": 10,
+     "jogos_imp_dec": 10
+    },
+    "c2": {
+     "S": 14.84144341111402,
+     "conquistas": [
+      {
+       "competicao": "Ligue 1",
+       "time": "Paris Saint-Germain",
+       "resultado": "em andamento: 1º, 35 pts, vantagem 8",
+       "V": 77,
+       "chance": 0.944,
+       "fase": 0.412,
+       "R": 0.389,
+       "D": 1.0,
+       "minutos": 570,
+       "jogos": 10,
+       "jogos_time": 14,
+       "Q": 0.557,
+       "P": 0.496,
+       "S": 14.84144341111402,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 15,
+     "media_semanal": 78.15241728723544,
+     "desvio": 7.26562156645393,
+     "E": 81.83594608386517,
+     "F": 88.43915343915344,
+     "pior_sequencia_abaixo_65": 1,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Ligue 1",
+     "minutos_liga": 570,
+     "bruta": 78.59251893939394,
+     "R": 0.6333333333333333,
+     "familias": {
+      "gols": 82.5,
+      "dribles": 93.5,
+      "criacao": 76.3,
+      "cruzamentos": 63.8,
+      "eficiencia": 90.0,
+      "pressao_def": 60.5,
+      "retencao": 69.9
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 14,
+   "id_fotmob": 1532137,
+   "nome": "Pau Cubarsí",
+   "time": "Barcelona",
+   "funcao": "zagueiro",
+   "C1": 72.28,
+   "C2": 27.64,
+   "C3": 85.22,
+   "C4": 67.85,
+   "C5": 100.0,
+   "RB": 64.43,
+   "confianca": "média",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 23,
+   "minutos": 1997,
+   "gols": 0,
+   "assistencias": 2,
+   "posicao_anterior": 20,
+   "RB_anterior": 63.69,
+   "detalhe": {
+    "c1": {
+     "A": 73.05893536121673,
+     "D": 71.38095238095238,
+     "n": 10.5,
+     "D_ajustado": 71.75383748767779,
+     "jogos_normais": 12,
+     "jogos_imp_dec": 11
+    },
+    "c2": {
+     "S": 25.8818929004339,
+     "conquistas": [
+      {
+       "competicao": "LaLiga",
+       "time": "Barcelona",
+       "resultado": "em andamento: 1º, 48 pts, vantagem 8",
+       "V": 86,
+       "chance": 0.944,
+       "fase": 0.447,
+       "R": 0.423,
+       "D": 1.0,
+       "minutos": 1142,
+       "jogos": 13,
+       "jogos_time": 17,
+       "Q": 0.754,
+       "P": 0.712,
+       "S": 25.8818929004339,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 15,
+     "media_semanal": 72.2877192982456,
+     "desvio": 5.532773725999343,
+     "E": 86.16806568500164,
+     "F": 77.91812865497076,
+     "pior_sequencia_abaixo_65": 1,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "LaLiga",
+     "minutos_liga": 1142,
+     "bruta": 67.84722222222221,
+     "R": 1,
+     "familias": {
+      "duelos": 68.1,
+      "aereos": 90.8,
+      "construcao": 84.2,
+      "intercep": 45.6,
+      "erros": 43.1,
+      "part_of": 47.0
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 15,
+   "id_fotmob": 614384,
+   "nome": "Maximilian Mittelstädt",
+   "time": "VfB Stuttgart",
+   "funcao": "lateral",
+   "C1": 79.15,
+   "C2": 0.0,
+   "C3": 94.9,
+   "C4": 83.38,
+   "C5": 100.0,
+   "RB": 64.19,
+   "confianca": "baixa",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 21,
+   "minutos": 1688,
+   "gols": 2,
+   "assistencias": 2,
+   "posicao_anterior": 18,
+   "RB_anterior": 64.13,
+   "detalhe": {
+    "c1": {
+     "A": 80.11111111111111,
+     "D": 77.95454545454545,
+     "n": 8.555555555555555,
+     "D_ajustado": 78.51442307692308,
+     "jogos_normais": 11,
+     "jogos_imp_dec": 10
+    },
+    "c2": {
+     "S": 0.0,
+     "conquistas": [
+      {
+       "competicao": "Bundesliga",
+       "time": "VfB Stuttgart",
+       "resultado": "em andamento: 10º, 17 pts, atraso 13",
+       "V": 82,
+       "chance": 0.0,
+       "fase": 0.382,
+       "R": 0.0,
+       "D": 1.0,
+       "minutos": 857,
+       "jogos": 11,
+       "jogos_time": 13,
+       "Q": 0.778,
+       "P": 0.74,
+       "S": 0.0,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 15,
+     "media_semanal": 79.26360969458541,
+     "desvio": 3.933061009720641,
+     "E": 90.16734747569839,
+     "F": 96.30785231409257,
+     "pior_sequencia_abaixo_65": 0,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Bundesliga",
+     "minutos_liga": 857,
+     "bruta": 85.05040983606557,
+     "R": 0.9522222222222222,
+     "familias": {
+      "pressao_def": 86.0,
+      "progressao": 91.8,
+      "cruzamentos": 89.9,
+      "duelos": 95.8,
+      "part_of": 76.9,
+      "erros": 56.0
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 16,
+   "id_fotmob": 540097,
+   "nome": "Patrik Schick",
+   "time": "Bayer Leverkusen",
+   "funcao": "centroavante",
+   "C1": 76.96,
+   "C2": 11.43,
+   "C3": 90.08,
+   "C4": 73.6,
+   "C5": 100.0,
+   "RB": 63.85,
+   "confianca": "baixa",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 21,
+   "minutos": 1515,
+   "gols": 18,
+   "assistencias": 3,
+   "posicao_anterior": 16,
+   "RB_anterior": 64.31,
+   "detalhe": {
+    "c1": {
+     "A": 76.78038379530916,
+     "D": 77.22750424448218,
+     "n": 6.544444444444444,
+     "D_ajustado": 77.08696580294934,
+     "jogos_normais": 14,
+     "jogos_imp_dec": 7
+    },
+    "c2": {
+     "S": 9.710096137694883,
+     "conquistas": [
+      {
+       "competicao": "Bundesliga",
+       "time": "Bayer Leverkusen",
+       "resultado": "em andamento: 2º, 28 pts, atraso 2",
+       "V": 82,
+       "chance": 0.389,
+       "fase": 0.382,
+       "R": 0.149,
+       "D": 1.0,
+       "minutos": 893,
+       "jogos": 12,
+       "jogos_time": 13,
+       "Q": 0.827,
+       "P": 0.796,
+       "S": 9.710096137694883,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 14,
+     "media_semanal": 77.49286330819788,
+     "desvio": 6.099039534248414,
+     "E": 84.75240116437897,
+     "F": 89.80804325785738,
+     "pior_sequencia_abaixo_65": 0,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Bundesliga",
+     "minutos_liga": 893,
+     "bruta": 73.78480392156862,
+     "R": 0.9922222222222222,
+     "familias": {
+      "gols": 96.8,
+      "eficiencia": 68.6,
+      "criacao": 66.3,
+      "presenca": 70.8,
+      "pressao_def": 42.4,
+      "retencao": 62.2
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 17,
+   "id_fotmob": 660301,
+   "nome": "Donyell Malen",
+   "time": "Roma",
+   "funcao": "centroavante",
+   "C1": 78.8,
+   "C2": 4.9,
+   "C3": 88.09,
+   "C4": 82.63,
+   "C5": 100.0,
+   "RB": 63.82,
+   "confianca": "média",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [
+    "2026-10-11 Roma x Como (Serie A)"
+   ],
+   "jogos_avaliados": 22,
+   "minutos": 1511,
+   "gols": 20,
+   "assistencias": 7,
+   "posicao_anterior": 15,
+   "RB_anterior": 64.38,
+   "detalhe": {
+    "c1": {
+     "A": 83.05483549351945,
+     "D": 72.19094488188976,
+     "n": 5.644444444444445,
+     "D_ajustado": 75.9611896956944,
+     "jogos_normais": 15,
+     "jogos_imp_dec": 7
+    },
+    "c2": {
+     "S": 4.023076840040105,
+     "conquistas": [
+      {
+       "competicao": "Serie A",
+       "time": "Roma",
+       "resultado": "em andamento: 4º, 33 pts, atraso 6",
+       "V": 82,
+       "chance": 0.167,
+       "fase": 0.395,
+       "R": 0.066,
+       "D": 1.0,
+       "minutos": 922,
+       "jogos": 14,
+       "jogos_time": 15,
+       "Q": 0.783,
+       "P": 0.746,
+       "S": 4.023076840040105,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 14,
+     "media_semanal": 79.74623759873549,
+     "desvio": 9.292151109047417,
+     "E": 76.76962222738146,
+     "F": 91.60035366931919,
+     "pior_sequencia_abaixo_65": 1,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Serie A",
+     "minutos_liga": 922,
+     "bruta": 82.62745098039215,
+     "R": 1,
+     "familias": {
+      "gols": 98.4,
+      "eficiencia": 92.5,
+      "criacao": 75.3,
+      "presenca": 85.1,
+      "pressao_def": 34.1,
+      "retencao": 71.4
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 18,
+   "id_fotmob": 770881,
+   "nome": "Achraf Hakimi",
+   "time": "Paris Saint-Germain",
+   "funcao": "lateral",
+   "C1": 76.7,
+   "C2": 22.1,
+   "C3": 87.47,
+   "C4": 57.96,
+   "C5": 100.0,
+   "RB": 63.56,
+   "confianca": "baixa",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 22,
+   "minutos": 1702,
+   "gols": 5,
+   "assistencias": 5,
+   "posicao_anterior": 22,
+   "RB_anterior": 62.99,
+   "detalhe": {
+    "c1": {
+     "A": 78.76679104477611,
+     "D": 73.85714285714286,
+     "n": 7.0,
+     "D_ajustado": 75.33003731343283,
+     "jogos_normais": 15,
+     "jogos_imp_dec": 7
+    },
+    "c2": {
+     "S": 19.980900899763473,
+     "conquistas": [
+      {
+       "competicao": "Ligue 1",
+       "time": "Paris Saint-Germain",
+       "resultado": "em andamento: 1º, 35 pts, vantagem 8",
+       "V": 77,
+       "chance": 0.944,
+       "fase": 0.412,
+       "R": 0.389,
+       "D": 1.0,
+       "minutos": 839,
+       "jogos": 11,
+       "jogos_time": 14,
+       "Q": 0.714,
+       "P": 0.667,
+       "S": 19.980900899763473,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 15,
+     "media_semanal": 76.56467428849007,
+     "desvio": 7.837899312044935,
+     "E": 80.40525171988766,
+     "F": 87.3888100672383,
+     "pior_sequencia_abaixo_65": 1,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Ligue 1",
+     "minutos_liga": 839,
+     "bruta": 58.534490740740736,
+     "R": 0.9322222222222222,
+     "familias": {
+      "pressao_def": 52.1,
+      "progressao": 75.6,
+      "cruzamentos": 49.7,
+      "duelos": 31.5,
+      "part_of": 95.2,
+      "erros": 40.4
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 19,
+   "id_fotmob": 194165,
+   "nome": "Harry Kane",
+   "time": "Bayern München",
+   "funcao": "centroavante",
+   "C1": 82.02,
+   "C2": 6.68,
+   "C3": 89.31,
+   "C4": 68.67,
+   "C5": 100.0,
+   "RB": 63.54,
+   "confianca": "baixa",
+   "provisorio": true,
+   "lesao": "Ankle injury",
+   "retorno_previsto": "Mid February 2027",
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 22,
+   "minutos": 1746,
+   "gols": 18,
+   "assistencias": 12,
+   "posicao_anterior": 14,
+   "RB_anterior": 64.61,
+   "detalhe": {
+    "c1": {
+     "A": 83.49075081610447,
+     "D": 80.23821039903265,
+     "n": 9.188888888888888,
+     "D_ajustado": 81.03874450350794,
+     "jogos_normais": 12,
+     "jogos_imp_dec": 10
+    },
+    "c2": {
+     "S": 5.527283901249975,
+     "conquistas": [
+      {
+       "competicao": "Bundesliga",
+       "time": "Bayern München",
+       "resultado": "em andamento: 4º, 26 pts, atraso 4",
+       "V": 82,
+       "chance": 0.278,
+       "fase": 0.382,
+       "R": 0.106,
+       "D": 1.0,
+       "minutos": 735,
+       "jogos": 10,
+       "jogos_time": 13,
+       "Q": 0.685,
+       "P": 0.635,
+       "S": 5.527283901249975,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 14,
+     "media_semanal": 80.71859271548315,
+     "desvio": 7.589956459030277,
+     "E": 81.02510885242431,
+     "F": 91.00801832760597,
+     "pior_sequencia_abaixo_65": 1,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Bundesliga",
+     "minutos_liga": 735,
+     "bruta": 72.86176470588235,
+     "R": 0.8166666666666667,
+     "familias": {
+      "gols": 78.3,
+      "eficiencia": 57.9,
+      "criacao": 98.3,
+      "presenca": 60.4,
+      "pressao_def": 60.6,
+      "retencao": 79.2
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 20,
+   "id_fotmob": 460632,
+   "nome": "Joshua Kimmich",
+   "time": "Bayern München",
+   "funcao": "volante",
+   "C1": 79.13,
+   "C2": 6.97,
+   "C3": 91.24,
+   "C4": 70.6,
+   "C5": 100.0,
+   "RB": 63.27,
+   "confianca": "baixa",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [
+    "2026-11-28 Bayern München x Hamburger SV (Bundesliga)"
+   ],
+   "jogos_avaliados": 22,
+   "minutos": 1855,
+   "gols": 2,
+   "assistencias": 8,
+   "posicao_anterior": 17,
+   "RB_anterior": 64.25,
+   "detalhe": {
+    "c1": {
+     "A": 78.91183673469388,
+     "D": 79.42857142857143,
+     "n": 7.0,
+     "D_ajustado": 79.27355102040816,
+     "jogos_normais": 15,
+     "jogos_imp_dec": 7
+    },
+    "c2": {
+     "S": 5.776622417942266,
+     "conquistas": [
+      {
+       "competicao": "Bundesliga",
+       "time": "Bayern München",
+       "resultado": "em andamento: 4º, 26 pts, atraso 4",
+       "V": 82,
+       "chance": 0.278,
+       "fase": 0.382,
+       "R": 0.106,
+       "D": 1.0,
+       "minutos": 785,
+       "jogos": 10,
+       "jogos_time": 13,
+       "Q": 0.71,
+       "P": 0.663,
+       "S": 5.776622417942266,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 15,
+     "media_semanal": 79.49166343606642,
+     "desvio": 6.604342939174144,
+     "E": 83.48914265206464,
+     "F": 93.3665008291874,
+     "pior_sequencia_abaixo_65": 1,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Bundesliga",
+     "minutos_liga": 785,
+     "bruta": 73.61925675675676,
+     "R": 0.8722222222222222,
+     "familias": {
+      "pressao_def": 56.8,
+      "construcao": 95.6,
+      "retencao": 91.4,
+      "duelos": 52.6,
+      "part_of": 64.9
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 21,
+   "id_fotmob": 1152455,
+   "nome": "Florian Wirtz",
+   "time": "Liverpool",
+   "funcao": "meia_ofensivo",
+   "C1": 79.63,
+   "C2": 2.24,
+   "C3": 87.53,
+   "C4": 81.62,
+   "C5": 100.0,
+   "RB": 63.18,
+   "confianca": "média",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 27,
+   "minutos": 2058,
+   "gols": 10,
+   "assistencias": 6,
+   "posicao_anterior": 19,
+   "RB_anterior": 63.75,
+   "detalhe": {
+    "c1": {
+     "A": 80.04260263361735,
+     "D": 79.10169491525424,
+     "n": 8.522222222222222,
+     "D_ajustado": 79.34667570981358,
+     "jogos_normais": 17,
+     "jogos_imp_dec": 10
+    },
+    "c2": {
+     "S": 1.8141125774484204,
+     "conquistas": [
+      {
+       "competicao": "Premier League",
+       "time": "Liverpool",
+       "resultado": "em andamento: 4º, 26 pts, atraso 8",
+       "V": 88,
+       "chance": 0.056,
+       "fase": 0.395,
+       "R": 0.022,
+       "D": 1.0,
+       "minutos": 1237,
+       "jogos": 15,
+       "jogos_time": 15,
+       "Q": 0.95,
+       "P": 0.94,
+       "S": 1.8141125774484204,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 17,
+     "media_semanal": 78.39562763570899,
+     "desvio": 7.853846835065481,
+     "E": 80.3653829123363,
+     "F": 87.5584493725288,
+     "pior_sequencia_abaixo_65": 1,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Premier League",
+     "minutos_liga": 1237,
+     "bruta": 81.62424242424242,
+     "R": 1,
+     "familias": {
+      "criacao": 93.5,
+      "progressao": 84.6,
+      "part_of": 82.3,
+      "eficiencia": 68.9,
+      "retencao": 76.5,
+      "pressao_def": 78.9
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 22,
+   "id_fotmob": 845943,
+   "nome": "Cristian Cásseres",
+   "time": "Toulouse",
+   "funcao": "volante",
+   "C1": 80.15,
+   "C2": 0.0,
+   "C3": 91.06,
+   "C4": 77.89,
+   "C5": 100.0,
+   "RB": 62.95,
+   "confianca": "média",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 14,
+   "minutos": 1260,
+   "gols": 0,
+   "assistencias": 6,
+   "posicao_anterior": 21,
+   "RB_anterior": 63.09,
+   "detalhe": {
+    "c1": {
+     "A": 83.0,
+     "D": 75.4,
+     "n": 5.0,
+     "D_ajustado": 78.25,
+     "jogos_normais": 9,
+     "jogos_imp_dec": 5
+    },
+    "c2": {
+     "S": 0.0,
+     "conquistas": [
+      {
+       "competicao": "Ligue 1",
+       "time": "Toulouse",
+       "resultado": "em andamento: 12º, 18 pts, atraso 17",
+       "V": 77,
+       "chance": 0.0,
+       "fase": 0.412,
+       "R": 0.0,
+       "D": 1.0,
+       "minutos": 1260,
+       "jogos": 14,
+       "jogos_time": 14,
+       "Q": 1.0,
+       "P": 1.0,
+       "S": 0.0,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 14,
+     "media_semanal": 80.28571428571429,
+     "desvio": 7.274501175128008,
+     "E": 81.81374706217998,
+     "F": 94.28571428571429,
+     "pior_sequencia_abaixo_65": 0,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Ligue 1",
+     "minutos_liga": 1260,
+     "bruta": 77.88797468354431,
+     "R": 1,
+     "familias": {
+      "pressao_def": 84.9,
+      "construcao": 77.9,
+      "retencao": 72.8,
+      "duelos": 82.0,
+      "part_of": 60.6
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 23,
+   "id_fotmob": 1347574,
+   "nome": "Nico Paz",
+   "time": "Como",
+   "funcao": "meia_ofensivo",
+   "C1": 78.98,
+   "C2": 3.75,
+   "C3": 89.44,
+   "C4": 75.67,
+   "C5": 100.0,
+   "RB": 62.82,
+   "confianca": "média",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 21,
+   "minutos": 1646,
+   "gols": 7,
+   "assistencias": 10,
+   "posicao_anterior": 23,
+   "RB_anterior": 62.76,
+   "detalhe": {
+    "c1": {
+     "A": 80.40715502555366,
+     "D": 76.67796610169492,
+     "n": 5.2444444444444445,
+     "D_ajustado": 78.03494859420418,
+     "jogos_normais": 15,
+     "jogos_imp_dec": 6
+    },
+    "c2": {
+     "S": 3.0588642224018026,
+     "conquistas": [
+      {
+       "competicao": "Serie A",
+       "time": "Como",
+       "resultado": "em andamento: 5º, 32 pts, atraso 7",
+       "V": 82,
+       "chance": 0.111,
+       "fase": 0.395,
+       "R": 0.044,
+       "D": 1.0,
+       "minutos": 1126,
+       "jogos": 14,
+       "jogos_time": 15,
+       "Q": 0.874,
+       "P": 0.851,
+       "S": 3.0588642224018026,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 14,
+     "media_semanal": 79.42819252469258,
+     "desvio": 7.5620297298298516,
+     "E": 81.09492567542537,
+     "F": 91.24020622741851,
+     "pior_sequencia_abaixo_65": 1,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Serie A",
+     "minutos_liga": 1126,
+     "bruta": 75.67341269841269,
+     "R": 1,
+     "familias": {
+      "criacao": 64.3,
+      "progressao": 88.3,
+      "part_of": 75.5,
+      "eficiencia": 82.4,
+      "retencao": 73.3,
+      "pressao_def": 69.7
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 24,
+   "id_fotmob": 690230,
+   "nome": "Lautaro Martínez",
+   "time": "Inter",
+   "funcao": "centroavante",
+   "C1": 81.0,
+   "C2": 3.89,
+   "C3": 87.47,
+   "C4": 69.96,
+   "C5": 100.0,
+   "RB": 62.31,
+   "confianca": "baixa",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 14,
+   "minutos": 958,
+   "gols": 10,
+   "assistencias": 5,
+   "posicao_anterior": 29,
+   "RB_anterior": 61.47,
+   "detalhe": {
+    "c1": {
+     "A": 81.63805970149254,
+     "D": 79.8909952606635,
+     "n": 4.688888888888889,
+     "D_ajustado": 80.57265335173841,
+     "jogos_normais": 9,
+     "jogos_imp_dec": 5
+    },
+    "c2": {
+     "S": 3.1710459626148184,
+     "conquistas": [
+      {
+       "competicao": "Serie A",
+       "time": "Inter",
+       "resultado": "em andamento: 2º, 34 pts, atraso 5",
+       "V": 82,
+       "chance": 0.222,
+       "fase": 0.395,
+       "R": 0.088,
+       "D": 1.0,
+       "minutos": 597,
+       "jogos": 9,
+       "jogos_time": 15,
+       "Q": 0.505,
+       "P": 0.441,
+       "S": 3.1710459626148184,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 11,
+     "media_semanal": 80.9199123127512,
+     "desvio": 8.99039846592834,
+     "E": 77.52400383517914,
+     "F": 89.63146997929609,
+     "pior_sequencia_abaixo_65": 1,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Serie A",
+     "minutos_liga": 597,
+     "bruta": 80.0877450980392,
+     "R": 0.6633333333333333,
+     "familias": {
+      "gols": 92.2,
+      "eficiencia": 70.9,
+      "criacao": 92.0,
+      "presenca": 75.4,
+      "pressao_def": 62.9,
+      "retencao": 68.6
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 25,
+   "id_fotmob": 1342757,
+   "nome": "João Neves",
+   "time": "Paris Saint-Germain",
+   "funcao": "meio_central",
+   "C1": 75.44,
+   "C2": 20.27,
+   "C3": 86.89,
+   "C4": 55.55,
+   "C5": 100.0,
+   "RB": 62.18,
+   "confianca": "baixa",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 19,
+   "minutos": 1305,
+   "gols": 1,
+   "assistencias": 3,
+   "posicao_anterior": 24,
+   "RB_anterior": 62.46,
+   "detalhe": {
+    "c1": {
+     "A": 75.94574599260173,
+     "D": 74.65182186234817,
+     "n": 5.488888888888889,
+     "D_ajustado": 75.1090987146629,
+     "jogos_normais": 11,
+     "jogos_imp_dec": 8
+    },
+    "c2": {
+     "S": 18.124363262016576,
+     "conquistas": [
+      {
+       "competicao": "Ligue 1",
+       "time": "Paris Saint-Germain",
+       "resultado": "em andamento: 1º, 35 pts, vantagem 8",
+       "V": 77,
+       "chance": 0.944,
+       "fase": 0.412,
+       "R": 0.389,
+       "D": 1.0,
+       "minutos": 722,
+       "jogos": 11,
+       "jogos_time": 14,
+       "Q": 0.658,
+       "P": 0.605,
+       "S": 18.124363262016576,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 15,
+     "media_semanal": 75.2003428409017,
+     "desvio": 6.2382853947332215,
+     "E": 84.40428651316695,
+     "F": 82.99984802101652,
+     "pior_sequencia_abaixo_65": 0,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Ligue 1",
+     "minutos_liga": 722,
+     "bruta": 56.92299578059072,
+     "R": 0.8022222222222222,
+     "familias": {
+      "progressao": 57.6,
+      "criacao": 27.0,
+      "retencao": 80.8,
+      "pressao_def": 76.6,
+      "part_of": 31.6,
+      "eficiencia": 63.0
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 26,
+   "id_fotmob": 254308,
+   "nome": "Florian Thauvin",
+   "time": "Lens",
+   "funcao": "meia_ofensivo",
+   "C1": 80.27,
+   "C2": 0.0,
+   "C3": 89.73,
+   "C4": 73.5,
+   "C5": 100.0,
+   "RB": 62.06,
+   "confianca": "média",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 21,
+   "minutos": 1772,
+   "gols": 9,
+   "assistencias": 12,
+   "posicao_anterior": 26,
+   "RB_anterior": 61.84,
+   "detalhe": {
+    "c1": {
+     "A": 82.12406716417911,
+     "D": 77.84285714285714,
+     "n": 7.777777777777778,
+     "D_ajustado": 79.0345341591014,
+     "jogos_normais": 13,
+     "jogos_imp_dec": 8
+    },
+    "c2": {
+     "S": 0.0,
+     "conquistas": [
+      {
+       "competicao": "Ligue 1",
+       "time": "Lens",
+       "resultado": "em andamento: 10º, 20 pts, atraso 15",
+       "V": 77,
+       "chance": 0.0,
+       "fase": 0.412,
+       "R": 0.0,
+       "D": 1.0,
+       "minutos": 1237,
+       "jogos": 14,
+       "jogos_time": 14,
+       "Q": 0.989,
+       "P": 0.987,
+       "S": 0.0,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 15,
+     "media_semanal": 80.05946768777567,
+     "desvio": 7.505766982328633,
+     "E": 81.23558254417841,
+     "F": 91.76966292134831,
+     "pior_sequencia_abaixo_65": 0,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Ligue 1",
+     "minutos_liga": 1237,
+     "bruta": 73.4971590909091,
+     "R": 1,
+     "familias": {
+      "criacao": 99.0,
+      "progressao": 82.5,
+      "part_of": 92.5,
+      "eficiencia": 54.1,
+      "retencao": 55.9,
+      "pressao_def": 45.5
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 27,
+   "id_fotmob": 692984,
+   "nome": "Ousmane Dembélé",
+   "time": "Paris Saint-Germain",
+   "funcao": "centroavante",
+   "C1": 76.74,
+   "C2": 13.74,
+   "C3": 86.15,
+   "C4": 63.05,
+   "C5": 100.0,
+   "RB": 61.98,
+   "confianca": "baixa",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 20,
+   "minutos": 1029,
+   "gols": 6,
+   "assistencias": 7,
+   "posicao_anterior": 25,
+   "RB_anterior": 62.11,
+   "detalhe": {
+    "c1": {
+     "A": 78.70250896057348,
+     "D": 73.54777070063695,
+     "n": 5.233333333333333,
+     "D_ajustado": 75.42601541073526,
+     "jogos_normais": 10,
+     "jogos_imp_dec": 10
+    },
+    "c2": {
+     "S": 11.822342451518418,
+     "conquistas": [
+      {
+       "competicao": "Ligue 1",
+       "time": "Paris Saint-Germain",
+       "resultado": "em andamento: 1º, 35 pts, vantagem 8",
+       "V": 77,
+       "chance": 0.944,
+       "fase": 0.412,
+       "R": 0.389,
+       "D": 1.0,
+       "minutos": 428,
+       "jogos": 9,
+       "jogos_time": 14,
+       "Q": 0.461,
+       "P": 0.395,
+       "S": 11.822342451518418,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 14,
+     "media_semanal": 75.7360505849687,
+     "desvio": 7.172665223343482,
+     "E": 82.06833694164129,
+     "F": 83.16750306560938,
+     "pior_sequencia_abaixo_65": 0,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Ligue 1",
+     "minutos_liga": 428,
+     "bruta": 77.44011627906977,
+     "R": 0.47555555555555556,
+     "familias": {
+      "gols": 72.4,
+      "eficiencia": 74.5,
+      "criacao": 97.7,
+      "presenca": 90.9,
+      "pressao_def": 48.3,
+      "retencao": 76.8
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 28,
+   "id_fotmob": 562727,
+   "nome": "David Raya",
+   "time": "Arsenal",
+   "funcao": "goleiro",
+   "C1": 70.81,
+   "C2": 30.09,
+   "C3": 72.63,
+   "C4": 65.33,
+   "C5": 100.0,
+   "RB": 61.63,
+   "confianca": "média",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 22,
+   "minutos": 1960,
+   "gols": 0,
+   "assistencias": 0,
+   "posicao_anterior": 27,
+   "RB_anterior": 61.72,
+   "detalhe": {
+    "c1": {
+     "A": 74.24193548387096,
+     "D": 66.375,
+     "n": 8.0,
+     "D_ajustado": 68.52052785923753,
+     "jogos_normais": 14,
+     "jogos_imp_dec": 8
+    },
+    "c2": {
+     "S": 28.638871608362226,
+     "conquistas": [
+      {
+       "competicao": "Premier League",
+       "time": "Arsenal",
+       "resultado": "em andamento: 1º, 34 pts, vantagem 6",
+       "V": 88,
+       "chance": 0.833,
+       "fase": 0.395,
+       "R": 0.329,
+       "D": 1.0,
+       "minutos": 1330,
+       "jogos": 15,
+       "jogos_time": 15,
+       "Q": 0.991,
+       "P": 0.989,
+       "S": 28.638871608362226,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 15,
+     "media_semanal": 70.5375939849624,
+     "desvio": 7.973787899061019,
+     "E": 80.06553025234746,
+     "F": 61.35338345864662,
+     "pior_sequencia_abaixo_65": 2,
+     "Q": 85
+    },
+    "c4": {
+     "liga": "Premier League",
+     "minutos_liga": 1330,
+     "bruta": 65.33333333333334,
+     "R": 1,
+     "familias": {
+      "gk_defesa": 45.3,
+      "gk_distrib": 72.0,
+      "gk_area": 68.8,
+      "gk_libero": 76.0,
+      "gk_erros": 100.0,
+      "gk_especial": 97.6
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 29,
+   "id_fotmob": 1342754,
+   "nome": "Diego Moreira",
+   "time": "Milan",
+   "funcao": "ponta",
+   "C1": 75.46,
+   "C2": 5.4,
+   "C3": 83.3,
+   "C4": 80.07,
+   "C5": 100.0,
+   "RB": 61.43,
+   "confianca": "baixa",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 21,
+   "minutos": 1476,
+   "gols": 6,
+   "assistencias": 4,
+   "posicao_anterior": 30,
+   "RB_anterior": 61.45,
+   "detalhe": {
+    "c1": {
+     "A": 74.85684430512016,
+     "D": 76.37957610789981,
+     "n": 5.766666666666667,
+     "D_ajustado": 75.85848917919196,
+     "jogos_normais": 14,
+     "jogos_imp_dec": 7
+    },
+    "c2": {
+     "S": 4.443037160090847,
+     "conquistas": [
+      {
+       "competicao": "Serie A",
+       "time": "Milan",
+       "resultado": "em andamento: 3º, 34 pts, atraso 5",
+       "V": 82,
+       "chance": 0.222,
+       "fase": 0.395,
+       "R": 0.088,
+       "D": 1.0,
+       "minutos": 846,
+       "jogos": 11,
+       "jogos_time": 15,
+       "Q": 0.669,
+       "P": 0.618,
+       "S": 4.443037160090847,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 15,
+     "media_semanal": 75.33615215299656,
+     "desvio": 7.916716982253241,
+     "E": 80.2082075443669,
+     "F": 78.27192602634018,
+     "pior_sequencia_abaixo_65": 1,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Serie A",
+     "minutos_liga": 846,
+     "bruta": 81.98483606557376,
+     "R": 0.94,
+     "familias": {
+      "gols": 97.7,
+      "dribles": 80.3,
+      "criacao": 83.9,
+      "cruzamentos": 88.9,
+      "eficiencia": 80.7,
+      "pressao_def": 54.5,
+      "retencao": 55.0
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 30,
+   "id_fotmob": 737066,
+   "nome": "Erling Haaland",
+   "time": "Manchester City",
+   "funcao": "centroavante",
+   "C1": 77.54,
+   "C2": 6.95,
+   "C3": 85.24,
+   "C4": 67.27,
+   "C5": 100.0,
+   "RB": 61.01,
+   "confianca": "média",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 27,
+   "minutos": 2360,
+   "gols": 25,
+   "assistencias": 1,
+   "posicao_anterior": 28,
+   "RB_anterior": 61.57,
+   "detalhe": {
+    "c1": {
+     "A": 77.85958660014255,
+     "D": 77.17241379310344,
+     "n": 10.633333333333333,
+     "D_ajustado": 77.3236254132343,
+     "jogos_normais": 16,
+     "jogos_imp_dec": 11
+    },
+    "c2": {
+     "S": 5.758610230722092,
+     "conquistas": [
+      {
+       "competicao": "Premier League",
+       "time": "Manchester City",
+       "resultado": "em andamento: 2º, 28 pts, atraso 6",
+       "V": 88,
+       "chance": 0.167,
+       "fase": 0.395,
+       "R": 0.066,
+       "D": 1.0,
+       "minutos": 1340,
+       "jogos": 15,
+       "jogos_time": 15,
+       "Q": 0.996,
+       "P": 0.995,
+       "S": 5.758610230722092,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 18,
+     "media_semanal": 77.10870947234584,
+     "desvio": 8.568964486529897,
+     "E": 78.57758878367525,
+     "F": 83.8525111252384,
+     "pior_sequencia_abaixo_65": 1,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Premier League",
+     "minutos_liga": 1340,
+     "bruta": 67.26585365853659,
+     "R": 1,
+     "familias": {
+      "gols": 93.7,
+      "eficiencia": 71.1,
+      "criacao": 46.3,
+      "presenca": 49.8,
+      "pressao_def": 47.4,
+      "retencao": 57.9
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 31,
+   "id_fotmob": 1158945,
+   "nome": "Nuno Mendes",
+   "time": "Paris Saint-Germain",
+   "funcao": "lateral",
+   "C1": 76.27,
+   "C2": 10.08,
+   "C3": 91.71,
+   "C4": 54.25,
+   "C5": 100.0,
+   "RB": 60.69,
+   "confianca": "baixa",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [
+    "2026-08-16 Paris Saint-Germain x Lens (Trophée des Champions)"
+   ],
+   "jogos_avaliados": 16,
+   "minutos": 1111,
+   "gols": 0,
+   "assistencias": 3,
+   "posicao_anterior": 31,
+   "RB_anterior": 60.4,
+   "detalhe": {
+    "c1": {
+     "A": 75.51834319526627,
+     "D": 78.02631578947368,
+     "n": 2.9555555555555557,
+     "D_ajustado": 76.76297138567517,
+     "jogos_normais": 12,
+     "jogos_imp_dec": 4
+    },
+    "c2": {
+     "S": 8.495675451478705,
+     "conquistas": [
+      {
+       "competicao": "Ligue 1",
+       "time": "Paris Saint-Germain",
+       "resultado": "em andamento: 1º, 35 pts, vantagem 8",
+       "V": 77,
+       "chance": 0.944,
+       "fase": 0.412,
+       "R": 0.389,
+       "D": 1.0,
+       "minutos": 375,
+       "jogos": 6,
+       "jogos_time": 14,
+       "Q": 0.35,
+       "P": 0.284,
+       "S": 8.495675451478705,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 10,
+     "media_semanal": 75.89481000947103,
+     "desvio": 4.902243637210914,
+     "E": 87.74439090697271,
+     "F": 91.1172834167246,
+     "pior_sequencia_abaixo_65": 1,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Ligue 1",
+     "minutos_liga": 375,
+     "bruta": 60.2,
+     "R": 0.4166666666666667,
+     "familias": {
+      "pressao_def": 24.1,
+      "progressao": 74.2,
+      "cruzamentos": 92.1,
+      "duelos": 37.6,
+      "part_of": 62.9,
+      "erros": 70.6
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 32,
+   "id_fotmob": 422685,
+   "nome": "Bruno Fernandes",
+   "time": "Manchester United",
+   "funcao": "meia_ofensivo",
+   "C1": 77.88,
+   "C2": 0.0,
+   "C3": 87.13,
+   "C4": 72.61,
+   "C5": 100.0,
+   "RB": 60.57,
+   "confianca": "média",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 26,
+   "minutos": 2216,
+   "gols": 10,
+   "assistencias": 7,
+   "posicao_anterior": 32,
+   "RB_anterior": 60.39,
+   "detalhe": {
+    "c1": {
+     "A": 79.85754385964913,
+     "D": 75.42979689668222,
+     "n": 8.807777777777778,
+     "D_ajustado": 76.5547537800934,
+     "jogos_normais": 16,
+     "jogos_imp_dec": 10
+    },
+    "c2": {
+     "S": 0.0,
+     "conquistas": [
+      {
+       "competicao": "Premier League",
+       "time": "Manchester United",
+       "resultado": "em andamento: 19º, 11 pts, atraso 23",
+       "V": 88,
+       "chance": 0.0,
+       "fase": 0.395,
+       "R": 0.0,
+       "D": 1.0,
+       "minutos": 1260,
+       "jogos": 14,
+       "jogos_time": 15,
+       "Q": 0.933,
+       "P": 0.921,
+       "S": 0.0,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 17,
+     "media_semanal": 77.49342732771983,
+     "desvio": 7.995429016510273,
+     "E": 80.01142745872431,
+     "F": 86.9434061249918,
+     "pior_sequencia_abaixo_65": 1,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Premier League",
+     "minutos_liga": 1260,
+     "bruta": 72.61481481481482,
+     "R": 1,
+     "familias": {
+      "criacao": 88.9,
+      "progressao": 70.4,
+      "part_of": 74.1,
+      "eficiencia": 61.1,
+      "retencao": 75.6,
+      "pressao_def": 60.9
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 33,
+   "id_fotmob": 961995,
+   "nome": "Bukayo Saka",
+   "time": "Arsenal",
+   "funcao": "ponta",
+   "C1": 75.95,
+   "C2": 13.04,
+   "C3": 84.79,
+   "C4": 56.38,
+   "C5": 100.0,
+   "RB": 60.26,
+   "confianca": "baixa",
+   "provisorio": true,
+   "lesao": "Muscle injury",
+   "retorno_previsto": "Late December 2026",
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 14,
+   "minutos": 980,
+   "gols": 6,
+   "assistencias": 1,
+   "posicao_anterior": 33,
+   "RB_anterior": 59.9,
+   "detalhe": {
+    "c1": {
+     "A": 76.77795527156549,
+     "D": 74.34745762711864,
+     "n": 3.933333333333333,
+     "D_ajustado": 75.39911526173506,
+     "jogos_normais": 9,
+     "jogos_imp_dec": 5
+    },
+    "c2": {
+     "S": 11.176025921642427,
+     "conquistas": [
+      {
+       "competicao": "Premier League",
+       "time": "Arsenal",
+       "resultado": "em andamento: 1º, 34 pts, vantagem 6",
+       "V": 88,
+       "chance": 0.833,
+       "fase": 0.395,
+       "R": 0.329,
+       "D": 1.0,
+       "minutos": 598,
+       "jogos": 7,
+       "jogos_time": 15,
+       "Q": 0.452,
+       "P": 0.386,
+       "S": 11.176025921642427,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 10,
+     "media_semanal": 74.70387615431552,
+     "desvio": 6.7658735009817645,
+     "E": 83.08531624754559,
+     "F": 79.35565458268097,
+     "pior_sequencia_abaixo_65": 1,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Premier League",
+     "minutos_liga": 598,
+     "bruta": 59.60412457912457,
+     "R": 0.6644444444444444,
+     "familias": {
+      "gols": 79.4,
+      "dribles": 51.3,
+      "criacao": 37.2,
+      "cruzamentos": 72.8,
+      "eficiencia": 71.2,
+      "pressao_def": 51.4,
+      "retencao": 56.9
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 34,
+   "id_fotmob": 448540,
+   "nome": "Serhou Guirassy",
+   "time": "Borussia Dortmund",
+   "funcao": "centroavante",
+   "C1": 74.35,
+   "C2": 16.99,
+   "C3": 74.64,
+   "C4": 66.87,
+   "C5": 100.0,
+   "RB": 60.23,
+   "confianca": "média",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 22,
+   "minutos": 1698,
+   "gols": 12,
+   "assistencias": 3,
+   "posicao_anterior": 36,
+   "RB_anterior": 59.1,
+   "detalhe": {
+    "c1": {
+     "A": 74.43785850860421,
+     "D": 74.23146747352496,
+     "n": 7.344444444444444,
+     "D_ajustado": 74.29132309057265,
+     "jogos_normais": 13,
+     "jogos_imp_dec": 9
+    },
+    "c2": {
+     "S": 14.8961891395729,
+     "conquistas": [
+      {
+       "competicao": "Bundesliga",
+       "time": "Borussia Dortmund",
+       "resultado": "em andamento: 1º, 30 pts, vantagem 2",
+       "V": 82,
+       "chance": 0.611,
+       "fase": 0.382,
+       "R": 0.234,
+       "D": 1.0,
+       "minutos": 921,
+       "jogos": 11,
+       "jogos_time": 13,
+       "Q": 0.811,
+       "P": 0.777,
+       "S": 14.8961891395729,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 15,
+     "media_semanal": 73.06708048828351,
+     "desvio": 8.669037008604569,
+     "E": 78.32740747848858,
+     "F": 67.17143343547838,
+     "pior_sequencia_abaixo_65": 2,
+     "Q": 85
+    },
+    "c4": {
+     "liga": "Bundesliga",
+     "minutos_liga": 921,
+     "bruta": 66.86601307189542,
+     "R": 1,
+     "familias": {
+      "gols": 70.5,
+      "eficiencia": 69.0,
+      "criacao": 69.8,
+      "presenca": 74.9,
+      "pressao_def": 33.1,
+      "retencao": 69.1
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 35,
+   "id_fotmob": 764018,
+   "nome": "Gregor Kobel",
+   "time": "Borussia Dortmund",
+   "funcao": "goleiro",
+   "C1": 71.66,
+   "C2": 19.55,
+   "C3": 83.2,
+   "C4": 56.93,
+   "C5": 100.0,
+   "RB": 60.15,
+   "confianca": "média",
+   "provisorio": true,
+   "lesao": "Injured",
+   "retorno_previsto": "Early January 2027",
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 25,
+   "minutos": 2250,
+   "gols": 0,
+   "assistencias": 0,
+   "posicao_anterior": 34,
+   "RB_anterior": 59.72,
+   "detalhe": {
+    "c1": {
+     "A": 70.9375,
+     "D": 72.54945054945055,
+     "n": 9.1,
+     "D_ajustado": 72.14979338842976,
+     "jogos_normais": 16,
+     "jogos_imp_dec": 9
+    },
+    "c2": {
+     "S": 17.40539726565567,
+     "conquistas": [
+      {
+       "competicao": "Bundesliga",
+       "time": "Borussia Dortmund",
+       "resultado": "em andamento: 1º, 30 pts, vantagem 2",
+       "V": 82,
+       "chance": 0.611,
+       "fase": 0.382,
+       "R": 0.234,
+       "D": 1.0,
+       "minutos": 1080,
+       "jogos": 12,
+       "jogos_time": 13,
+       "Q": 0.923,
+       "P": 0.908,
+       "S": 17.40539726565567,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 17,
+     "media_semanal": 71.76470588235294,
+     "desvio": 4.875260617645522,
+     "E": 87.81184845588619,
+     "F": 72.15686274509804,
+     "pior_sequencia_abaixo_65": 1,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Bundesliga",
+     "minutos_liga": 1080,
+     "bruta": 56.9320987654321,
+     "R": 1,
+     "familias": {
+      "gk_defesa": 75.1,
+      "gk_distrib": 42.6,
+      "gk_area": 23.0,
+      "gk_libero": 39.3,
+      "gk_erros": 100.0,
+      "gk_especial": 20.4
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 36,
+   "id_fotmob": 1137668,
+   "nome": "Moisés Caicedo",
+   "time": "Chelsea",
+   "funcao": "volante",
+   "C1": 75.87,
+   "C2": 0.0,
+   "C3": 90.01,
+   "C4": 69.39,
+   "C5": 100.0,
+   "RB": 59.96,
+   "confianca": "baixa",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 12,
+   "minutos": 878,
+   "gols": 1,
+   "assistencias": 1,
+   "posicao_anterior": 35,
+   "RB_anterior": 59.31,
+   "detalhe": {
+    "c1": {
+     "A": 74.00493421052632,
+     "D": 80.13439306358381,
+     "n": 3.075555555555556,
+     "D_ajustado": 77.10777658530012,
+     "jogos_normais": 7,
+     "jogos_imp_dec": 5
+    },
+    "c2": {
+     "S": 0.0,
+     "conquistas": [
+      {
+       "competicao": "Premier League",
+       "time": "Chelsea",
+       "resultado": "em andamento: 7º, 23 pts, atraso 11",
+       "V": 88,
+       "chance": 0.0,
+       "fase": 0.395,
+       "R": 0.0,
+       "D": 1.0,
+       "minutos": 810,
+       "jogos": 11,
+       "jogos_time": 15,
+       "Q": 0.653,
+       "P": 0.6,
+       "S": 0.0,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 10,
+     "media_semanal": 74.84009280328381,
+     "desvio": 5.296462185001037,
+     "E": 86.75884453749741,
+     "F": 88.10511756569848,
+     "pior_sequencia_abaixo_65": 1,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Premier League",
+     "minutos_liga": 810,
+     "bruta": 71.54807692307692,
+     "R": 0.9,
+     "familias": {
+      "pressao_def": 66.0,
+      "construcao": 67.0,
+      "retencao": 85.3,
+      "duelos": 78.0,
+      "part_of": 62.5
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 37,
+   "id_fotmob": 1096353,
+   "nome": "Cole Palmer",
+   "time": "Chelsea",
+   "funcao": "meia_ofensivo",
+   "C1": 75.22,
+   "C2": 0.0,
+   "C3": 79.38,
+   "C4": 71.36,
+   "C5": 100.0,
+   "RB": 57.91,
+   "confianca": "média",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [
+    "2026-10-24 Chelsea x Tottenham Hotspur (Premier League)"
+   ],
+   "jogos_avaliados": 17,
+   "minutos": 1458,
+   "gols": 6,
+   "assistencias": 3,
+   "posicao_anterior": 37,
+   "RB_anterior": 57.67,
+   "detalhe": {
+    "c1": {
+     "A": 75.86075949367088,
+     "D": 74.364312267658,
+     "n": 7.472222222222222,
+     "D_ajustado": 74.7930027196723,
+     "jogos_normais": 9,
+     "jogos_imp_dec": 8
+    },
+    "c2": {
+     "S": 0.0,
+     "conquistas": [
+      {
+       "competicao": "Premier League",
+       "time": "Chelsea",
+       "resultado": "em andamento: 7º, 23 pts, atraso 11",
+       "V": 88,
+       "chance": 0.0,
+       "fase": 0.395,
+       "R": 0.0,
+       "D": 1.0,
+       "minutos": 1323,
+       "jogos": 15,
+       "jogos_time": 15,
+       "Q": 0.988,
+       "P": 0.986,
+       "S": 0.0,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 13,
+     "media_semanal": 73.29292187849617,
+     "desvio": 8.541976945013698,
+     "E": 78.64505763746575,
+     "F": 70.78651685393258,
+     "pior_sequencia_abaixo_65": 1,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "Premier League",
+     "minutos_liga": 1323,
+     "bruta": 71.35572390572389,
+     "R": 1,
+     "familias": {
+      "criacao": 70.7,
+      "progressao": 83.4,
+      "part_of": 72.5,
+      "eficiencia": 69.5,
+      "retencao": 66.9,
+      "pressao_def": 61.3
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 38,
+   "id_fotmob": 999171,
+   "nome": "Álvaro Vallés",
+   "time": "Real Betis",
+   "funcao": "goleiro",
+   "C1": 72.75,
+   "C2": 0.0,
+   "C3": 76.23,
+   "C4": 70.14,
+   "C5": 100.0,
+   "RB": 56.23,
+   "confianca": "média",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 22,
+   "minutos": 1980,
+   "gols": 0,
+   "assistencias": 0,
+   "posicao_anterior": 38,
+   "RB_anterior": 57.33,
+   "detalhe": {
+    "c1": {
+     "A": 74.33333333333333,
+     "D": 70.57142857142857,
+     "n": 7.0,
+     "D_ajustado": 71.7,
+     "jogos_normais": 15,
+     "jogos_imp_dec": 7
+    },
+    "c2": {
+     "S": 0.0,
+     "conquistas": [
+      {
+       "competicao": "LaLiga",
+       "time": "Real Betis",
+       "resultado": "em andamento: 4º, 31 pts, atraso 17",
+       "V": 86,
+       "chance": 0.0,
+       "fase": 0.421,
+       "R": 0.0,
+       "D": 1.0,
+       "minutos": 1440,
+       "jogos": 16,
+       "jogos_time": 16,
+       "Q": 1.0,
+       "P": 1.0,
+       "S": 0.0,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 14,
+     "media_semanal": 72.27380952380952,
+     "desvio": 10.390511380936436,
+     "E": 74.02372154765891,
+     "F": 67.38095238095238,
+     "pior_sequencia_abaixo_65": 1,
+     "Q": 100
+    },
+    "c4": {
+     "liga": "LaLiga",
+     "minutos_liga": 1440,
+     "bruta": 70.13690476190476,
+     "R": 1,
+     "familias": {
+      "gk_defesa": 88.3,
+      "gk_distrib": 69.6,
+      "gk_area": 53.6,
+      "gk_libero": 73.6,
+      "gk_erros": 12.9,
+      "gk_especial": 83.9
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 39,
+   "id_fotmob": 1131987,
+   "nome": "Bart Verbruggen",
+   "time": "Brighton & Hove Albion",
+   "funcao": "goleiro",
+   "C1": 70.4,
+   "C2": 4.71,
+   "C3": 73.84,
+   "C4": 60.63,
+   "C5": 100.0,
+   "RB": 54.68,
+   "confianca": "média",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 27,
+   "minutos": 2430,
+   "gols": 0,
+   "assistencias": 0,
+   "posicao_anterior": 39,
+   "RB_anterior": 56.14,
+   "detalhe": {
+    "c1": {
+     "A": 72.3529411764706,
+     "D": 68.13725490196079,
+     "n": 10.2,
+     "D_ajustado": 69.09536541889483,
+     "jogos_normais": 17,
+     "jogos_imp_dec": 10
+    },
+    "c2": {
+     "S": 3.859649122807017,
+     "conquistas": [
+      {
+       "competicao": "Premier League",
+       "time": "Brighton & Hove Albion",
+       "resultado": "em andamento: 3º, 27 pts, atraso 7",
+       "V": 88,
+       "chance": 0.111,
+       "fase": 0.395,
+       "R": 0.044,
+       "D": 1.0,
+       "minutos": 1350,
+       "jogos": 15,
+       "jogos_time": 15,
+       "Q": 1.0,
+       "P": 1.0,
+       "S": 3.859649122807017,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 17,
+     "media_semanal": 72.23529411764706,
+     "desvio": 10.53721367213925,
+     "E": 73.65696581965187,
+     "F": 69.01960784313725,
+     "pior_sequencia_abaixo_65": 2,
+     "Q": 85
+    },
+    "c4": {
+     "liga": "Premier League",
+     "minutos_liga": 1350,
+     "bruta": 60.63333333333333,
+     "R": 1,
+     "familias": {
+      "gk_defesa": 68.5,
+      "gk_distrib": 89.0,
+      "gk_area": 40.0,
+      "gk_libero": 63.2,
+      "gk_erros": 24.0,
+      "gk_especial": 14.0
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 40,
+   "id_fotmob": 873270,
+   "nome": "Anastasios Douvikas",
+   "time": "Como",
+   "funcao": "centroavante",
+   "C1": 69.29,
+   "C2": 4.08,
+   "C3": 73.64,
+   "C4": 58.94,
+   "C5": 100.0,
+   "RB": 53.84,
+   "confianca": "média",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 25,
+   "minutos": 1701,
+   "gols": 14,
+   "assistencias": 2,
+   "posicao_anterior": 40,
+   "RB_anterior": 53.33,
+   "detalhe": {
+    "c1": {
+     "A": 72.60944527736132,
+     "D": 63.0,
+     "n": 4.0777777777777775,
+     "D_ajustado": 67.07307727611861,
+     "jogos_normais": 18,
+     "jogos_imp_dec": 7
+    },
+    "c2": {
+     "S": 3.3315463796775835,
+     "conquistas": [
+      {
+       "competicao": "Serie A",
+       "time": "Como",
+       "resultado": "em andamento: 5º, 32 pts, atraso 7",
+       "V": 82,
+       "chance": 0.111,
+       "fase": 0.395,
+       "R": 0.044,
+       "D": 1.0,
+       "minutos": 1211,
+       "jogos": 15,
+       "jogos_time": 15,
+       "Q": 0.938,
+       "P": 0.926,
+       "S": 3.3315463796775835,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 16,
+     "media_semanal": 70.18494128797428,
+     "desvio": 6.932058451415185,
+     "E": 82.66985387146204,
+     "F": 61.57870096899122,
+     "pior_sequencia_abaixo_65": 2,
+     "Q": 85
+    },
+    "c4": {
+     "liga": "Serie A",
+     "minutos_liga": 1211,
+     "bruta": 58.94117647058823,
+     "R": 1,
+     "familias": {
+      "gols": 72.5,
+      "eficiencia": 63.3,
+      "criacao": 38.2,
+      "presenca": 82.6,
+      "pressao_def": 26.7,
+      "retencao": 37.3
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 41,
+   "id_fotmob": 177126,
+   "nome": "Jan Oblak",
+   "time": "Atlético Madrid",
+   "funcao": "goleiro",
+   "C1": 68.62,
+   "C2": 0.0,
+   "C3": 72.25,
+   "C4": 43.7,
+   "C5": 100.0,
+   "RB": 50.02,
+   "confianca": "média",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 29,
+   "minutos": 2610,
+   "gols": 0,
+   "assistencias": 0,
+   "posicao_anterior": 41,
+   "RB_anterior": 52.81,
+   "detalhe": {
+    "c1": {
+     "A": 71.9047619047619,
+     "D": 64.375,
+     "n": 8.0,
+     "D_ajustado": 66.42857142857143,
+     "jogos_normais": 21,
+     "jogos_imp_dec": 8
+    },
+    "c2": {
+     "S": 0.0,
+     "conquistas": [
+      {
+       "competicao": "LaLiga",
+       "time": "Atlético Madrid",
+       "resultado": "em andamento: 3º, 35 pts, atraso 13",
+       "V": 86,
+       "chance": 0.0,
+       "fase": 0.447,
+       "R": 0.0,
+       "D": 1.0,
+       "minutos": 1530,
+       "jogos": 17,
+       "jogos_time": 17,
+       "Q": 1.0,
+       "P": 1.0,
+       "S": 0.0,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 17,
+     "media_semanal": 70.20588235294117,
+     "desvio": 9.426275578417853,
+     "E": 76.43431105395537,
+     "F": 63.333333333333336,
+     "pior_sequencia_abaixo_65": 2,
+     "Q": 85
+    },
+    "c4": {
+     "liga": "LaLiga",
+     "minutos_liga": 1530,
+     "bruta": 43.702380952380956,
+     "R": 1,
+     "familias": {
+      "gk_defesa": 33.1,
+      "gk_distrib": 57.1,
+      "gk_area": 27.1,
+      "gk_libero": 44.3,
+      "gk_erros": 100.0,
+      "gk_especial": 10.7
+     },
+     "ausentes": []
+    }
+   }
+  },
+  {
+   "posicao": 42,
+   "id_fotmob": 618878,
+   "nome": "Gianluigi Donnarumma",
+   "time": "Manchester City",
+   "funcao": "goleiro",
+   "C1": 67.69,
+   "C2": 6.98,
+   "C3": 66.58,
+   "C4": 40.41,
+   "C5": 100.0,
+   "RB": 49.81,
+   "confianca": "média",
+   "provisorio": true,
+   "lesao": null,
+   "retorno_previsto": null,
+   "vermelhos_a_conferir": [],
+   "jogos_avaliados": 28,
+   "minutos": 2520,
+   "gols": 0,
+   "assistencias": 0,
+   "posicao_anterior": 42,
+   "RB_anterior": 51.93,
+   "detalhe": {
+    "c1": {
+     "A": 65.2,
+     "D": 70.3076923076923,
+     "n": 13.0,
+     "D_ajustado": 69.35,
+     "jogos_normais": 15,
+     "jogos_imp_dec": 13
+    },
+    "c2": {
+     "S": 5.789473684210527,
+     "conquistas": [
+      {
+       "competicao": "Premier League",
+       "time": "Manchester City",
+       "resultado": "em andamento: 2º, 28 pts, atraso 6",
+       "V": 88,
+       "chance": 0.167,
+       "fase": 0.395,
+       "R": 0.066,
+       "D": 1.0,
+       "minutos": 1350,
+       "jogos": 15,
+       "jogos_time": 15,
+       "Q": 1.0,
+       "P": 1.0,
+       "S": 5.789473684210527,
+       "provisorio": true
+      }
+     ]
+    },
+    "c3": {
+     "semanas": 18,
+     "media_semanal": 68.05555555555556,
+     "desvio": 8.958064164776166,
+     "E": 77.60483958805958,
+     "F": 49.81481481481482,
+     "pior_sequencia_abaixo_65": 2,
+     "Q": 85
+    },
+    "c4": {
+     "liga": "Premier League",
+     "minutos_liga": 1350,
+     "bruta": 40.406666666666666,
+     "R": 1,
+     "familias": {
+      "gk_defesa": 34.7,
+      "gk_distrib": 77.0,
+      "gk_area": 52.0,
+      "gk_libero": 17.6,
+      "gk_erros": 8.8,
+      "gk_especial": 14.0
+     },
+     "ausentes": []
+    }
+   }
+  }
+ ],
+ "alteracoes": "Semana 2. Mesma metodologia e mesmo calc.py da edição 1 (revisão 4). Conferência: o calc.py refeito com os dados de 06/12 reproduz a edição 1.",
+ "valor_competicoes": "ver calc.py VALOR_COMPETICAO",
+ "tabelas_ligas": {
+  "Premier League": {
+   "total_rodadas": 38,
+   "linhas": [
+    [
+     1,
+     "Arsenal",
+     34,
+     15
+    ],
+    [
+     2,
+     "Manchester City",
+     28,
+     15
+    ],
+    [
+     3,
+     "Brighton & Hove Albion",
+     27,
+     15
+    ],
+    [
+     4,
+     "Liverpool",
+     26,
+     15
+    ],
+    [
+     5,
+     "Brentford",
+     25,
+     15
+    ],
+    [
+     6,
+     "Leeds United",
+     24,
+     15
+    ],
+    [
+     7,
+     "Chelsea",
+     23,
+     15
+    ],
+    [
+     8,
+     "Aston Villa",
+     22,
+     15
+    ],
+    [
+     9,
+     "Newcastle United",
+     22,
+     15
+    ],
+    [
+     10,
+     "AFC Bournemouth",
+     22,
+     15
+    ],
+    [
+     11,
+     "Hull City",
+     21,
+     14
+    ],
+    [
+     12,
+     "Tottenham Hotspur",
+     20,
+     14
+    ],
+    [
+     13,
+     "Everton",
+     18,
+     15
+    ],
+    [
+     14,
+     "Nottingham Forest",
+     15,
+     15
+    ],
+    [
+     15,
+     "Coventry City",
+     15,
+     15
+    ],
+    [
+     16,
+     "Fulham",
+     13,
+     15
+    ],
+    [
+     17,
+     "Sunderland",
+     13,
+     15
+    ],
+    [
+     18,
+     "Ipswich Town",
+     12,
+     15
+    ],
+    [
+     19,
+     "Manchester United",
+     11,
+     15
+    ],
+    [
+     20,
+     "Crystal Palace",
+     11,
+     15
+    ]
+   ]
+  },
+  "LaLiga": {
+   "total_rodadas": 38,
+   "linhas": [
+    [
+     1,
+     "Barcelona",
+     48,
+     17
+    ],
+    [
+     2,
+     "Real Madrid",
+     40,
+     17
+    ],
+    [
+     3,
+     "Atlético Madrid",
+     35,
+     17
+    ],
+    [
+     4,
+     "Real Betis",
+     31,
+     16
+    ],
+    [
+     5,
+     "Sevilla",
+     26,
+     16
+    ],
+    [
+     6,
+     "Real Sociedad",
+     25,
+     17
+    ],
+    [
+     7,
+     "Athletic Club",
+     24,
+     16
+    ],
+    [
+     8,
+     "Villarreal",
+     24,
+     16
+    ],
+    [
+     9,
+     "Deportivo Alavés",
+     21,
+     16
+    ],
+    [
+     10,
+     "Racing Santander",
+     21,
+     16
+    ],
+    [
+     11,
+     "Deportivo A Coruña",
+     19,
+     16
+    ],
+    [
+     12,
+     "Osasuna",
+     19,
+     16
+    ],
+    [
+     13,
+     "Rayo Vallecano",
+     18,
+     16
+    ],
+    [
+     14,
+     "Espanyol",
+     17,
+     15
+    ],
+    [
+     15,
+     "Valencia",
+     17,
+     16
+    ],
+    [
+     16,
+     "Celta Vigo",
+     13,
+     15
+    ],
+    [
+     17,
+     "Levante",
+     13,
+     16
+    ],
+    [
+     18,
+     "Getafe",
+     13,
+     16
+    ],
+    [
+     19,
+     "Elche",
+     12,
+     16
+    ],
+    [
+     20,
+     "Málaga",
+     5,
+     16
+    ]
+   ]
+  },
+  "Bundesliga": {
+   "total_rodadas": 34,
+   "linhas": [
+    [
+     1,
+     "Borussia Dortmund",
+     30,
+     13
+    ],
+    [
+     2,
+     "Bayer Leverkusen",
+     28,
+     13
+    ],
+    [
+     3,
+     "Freiburg",
+     27,
+     13
+    ],
+    [
+     4,
+     "Bayern München",
+     26,
+     13
+    ],
+    [
+     5,
+     "RB Leipzig",
+     22,
+     13
+    ],
+    [
+     6,
+     "Eintracht Frankfurt",
+     20,
+     13
+    ],
+    [
+     7,
+     "Werder Bremen",
+     19,
+     13
+    ],
+    [
+     8,
+     "Elversberg",
+     19,
+     13
+    ],
+    [
+     9,
+     "Augsburg",
+     18,
+     13
+    ],
+    [
+     10,
+     "VfB Stuttgart",
+     17,
+     13
+    ],
+    [
+     11,
+     "1. FC Köln",
+     16,
+     13
+    ],
+    [
+     12,
+     "Mainz 05",
+     16,
+     13
+    ],
+    [
+     13,
+     "Hoffenheim",
+     16,
+     13
+    ],
+    [
+     14,
+     "Hamburger SV",
+     16,
+     13
+    ],
+    [
+     15,
+     "Paderborn",
+     13,
+     13
+    ],
+    [
+     16,
+     "Schalke 04",
+     10,
+     13
+    ],
+    [
+     17,
+     "Union Berlin",
+     7,
+     13
+    ],
+    [
+     18,
+     "Borussia Mönchengladbach",
+     6,
+     13
+    ]
+   ]
+  },
+  "Serie A": {
+   "total_rodadas": 38,
+   "linhas": [
+    [
+     1,
+     "Lazio",
+     39,
+     15
+    ],
+    [
+     2,
+     "Inter",
+     34,
+     15
+    ],
+    [
+     3,
+     "Milan",
+     34,
+     15
+    ],
+    [
+     4,
+     "Roma",
+     33,
+     15
+    ],
+    [
+     5,
+     "Como",
+     32,
+     15
+    ],
+    [
+     6,
+     "Frosinone",
+     27,
+     15
+    ],
+    [
+     7,
+     "Juventus",
+     24,
+     14
+    ],
+    [
+     8,
+     "Bologna",
+     22,
+     15
+    ],
+    [
+     9,
+     "Napoli",
+     20,
+     15
+    ],
+    [
+     10,
+     "Atalanta",
+     19,
+     14
+    ],
+    [
+     11,
+     "Genoa",
+     17,
+     14
+    ],
+    [
+     12,
+     "Cagliari",
+     17,
+     15
+    ],
+    [
+     13,
+     "Torino",
+     16,
+     15
+    ],
+    [
+     14,
+     "Monza",
+     13,
+     14
+    ],
+    [
+     15,
+     "Lecce",
+     13,
+     15
+    ],
+    [
+     16,
+     "Fiorentina",
+     12,
+     15
+    ],
+    [
+     17,
+     "Sassuolo",
+     12,
+     15
+    ],
+    [
+     18,
+     "Parma",
+     11,
+     15
+    ],
+    [
+     19,
+     "Venezia",
+     11,
+     15
+    ],
+    [
+     20,
+     "Udinese",
+     9,
+     15
+    ]
+   ]
+  },
+  "Ligue 1": {
+   "total_rodadas": 34,
+   "linhas": [
+    [
+     1,
+     "Paris Saint-Germain",
+     35,
+     14
+    ],
+    [
+     2,
+     "Marseille",
+     27,
+     14
+    ],
+    [
+     3,
+     "Paris FC",
+     24,
+     14
+    ],
+    [
+     4,
+     "Lyon",
+     23,
+     14
+    ],
+    [
+     5,
+     "Monaco",
+     23,
+     14
+    ],
+    [
+     6,
+     "Rennes",
+     23,
+     14
+    ],
+    [
+     7,
+     "Lille",
+     22,
+     14
+    ],
+    [
+     8,
+     "Lorient",
+     22,
+     14
+    ],
+    [
+     9,
+     "Brest",
+     21,
+     14
+    ],
+    [
+     10,
+     "Lens",
+     20,
+     14
+    ],
+    [
+     11,
+     "Nice",
+     20,
+     14
+    ],
+    [
+     12,
+     "Toulouse",
+     18,
+     14
+    ],
+    [
+     13,
+     "Le Mans",
+     15,
+     14
+    ],
+    [
+     14,
+     "Troyes",
+     14,
+     14
+    ],
+    [
+     15,
+     "Strasbourg",
+     13,
+     14
+    ],
+    [
+     16,
+     "Auxerre",
+     13,
+     14
+    ],
+    [
+     17,
+     "Angers",
+     11,
+     14
+    ],
+    [
+     18,
+     "Le Havre",
+     8,
+     14
+    ]
+   ]
+  }
+ },
+ "nota_coleta": "Mbappé e Arda Güler: a página do FotMob ainda não tinha o Real Madrid 5 x 0 Osasuna (13/12, 20:00 UTC); baixadas de novo às 23:00 UTC, já com o jogo. Bayern: Hoffenheim 3 x 1 Bayern (13/12) conferido; Kimmich não entrou em campo, Olise e Kane lesionados."
+}
