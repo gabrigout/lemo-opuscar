@@ -1,4 +1,4 @@
-"""Futgoat · Bola de Ouro · semana 2 (top 10 + Mbappé) — timeline.json: legendas (grafia do roteiro, tempos do Whisper), boca, piscadas, encerramento.
+"""Futgoat · Bola de Ouro · semana 2 v2 (top 10 + top 3 de goleiros) — timeline.json: legendas (grafia do roteiro, tempos do Whisper), boca, piscadas, encerramento.
 Uso: python timeline.py   (lê words.json, voz44.wav, encerramento_lauren.mp3)"""
 import json, re, subprocess, difflib, unicodedata
 import numpy as np, soundfile as sf
@@ -19,7 +19,7 @@ def load(p):
 def norm(w):
     w = unicodedata.normalize('NFD', w.lower()); w = ''.join(c for c in w if unicodedata.category(c) != 'Mn')
     w = re.sub(r'[^a-z0-9]', '', w)
-    return {'pra': 'para', 'ta': 'esta', 'olho': 'olha', 'goals': 'gols', 'goalte': 'goat', 'olize': 'olise', 'rafinha': 'raphinha', 'zacani': 'zaccagni', 'odegar': 'odegaard', 'alasio': 'lazio', 'imbape': 'mbappe', 'quinta': 'quem', 'footgoalty': 'futgoat', 'goalty': 'goat'}.get(w, w)
+    return {'pra': 'para', 'ta': 'esta', 'olho': 'olha', 'goals': 'gols', 'goalte': 'goat', 'olize': 'olise', 'rafinha': 'raphinha', 'zacani': 'zaccagni', 'odegar': 'odegaard', 'alasio': 'lazio', 'imbape': 'mbappe', 'quinta': 'quem', 'footgoalty': 'futgoat', 'goalty': 'goat', 'goalte': 'goat', 'footgoalte': 'futgoat', 'raia': 'raya', 'marcelli': 'marseille', 'mudeio': 'mudei', 'imbappe': 'mbappe'}.get(w, w)
 
 
 voz = load(f'{D}/voz_goat.mp3'); enc = load(f'{D}/encerramento_lauren.mp3')
@@ -51,9 +51,9 @@ for i in range(len(S)):                                   # interpolar o que nã
         p = next((T[j] for j in range(i - 1, -1, -1) if T[j]), (0, 0)); n = next((T[j] for j in range(i + 1, len(S)) if T[j]), (p[1] + .3, p[1] + .5))
         T[i] = (p[1], max(p[1] + .05, n[0]))
 W = [{'t': w, 's': round(T[i][0], 2), 'e': round(T[i][1], 2)} for i, w in enumerate(S)]
-ENCW = [("Se", 0, .08), ("você", .16, .32), ("curtiu,", .4, 1.12), ("segue", 1.2, 1.44), ("o", 1.48, 1.52), ("Futgoat", 1.56, 2.08), ("pra", 2.16, 2.24), ("não", 2.28, 2.4), ("perder", 2.48, 2.72),
-        ("nenhum", 2.88, 3.28), ("vídeo.", 3.36, 3.96), ("Esse", 4.16, 4.4), ("foi", 4.48, 4.64), ("o", 4.68, 4.72), ("Futgoat,", 4.8, 5.68), ("o", 5.72, 5.76), ("melhor", 5.84, 6.32), ("do", 6.36, 6.4),
-        ("futebol.", 6.48, 7.04), ("Até", 7.28, 7.52), ("o", 7.56, 7.6), ("próximo!", 7.68, 8.4)]
+ENCW = [("Se", .07, .08), ("você", .13, .32), ("curtiu,", .38, 1.04), ("segue", 1.08, 1.28), ("o", 1.32, 1.36), ("Futgoat", 1.42, 1.92), ("pra", 1.96, 2.08), ("não", 2.12, 2.24), ("perder", 2.3, 2.64),
+        ("nenhum", 2.74, 3.2), ("vídeo.", 3.28, 3.76), ("Esse", 3.95, 4.4), ("foi", 4.44, 4.56), ("o", 4.6, 4.64), ("Futgoat,", 4.72, 5.68), ("o", 5.72, 5.76), ("melhor", 5.83, 6.24), ("do", 6.27, 6.32),
+        ("futebol.", 6.36, 7.16), ("Até", 7.25, 7.52), ("o", 7.56, 7.6), ("próximo!", 7.67, 8.24)]   # Lauren regerada em 14/12 (tempos do ElevenLabs)
 for t, s, e in ENCW: W.append({'t': t, 's': round(ENC0 + s, 2), 'e': round(ENC0 + e, 2), 'enc': 1})
 
 # páginas de legenda: frase por frase (quebra em . ? !), cada frase dividida em pedaços equilibrados de até 22 caracteres
@@ -104,17 +104,17 @@ while t < DUR: bl.append(round(t, 2)); t += 2.6 + rng.random() * 2.4
 key = lambda i: W[min(i, len(W) - 1)]['s']
 idx = lambda word, after=0: next((i for i, w in enumerate(W) if i >= after and norm(w['t']) == norm(word)), 10**6)
 A = {}  # âncoras
-A['rapidinho'] = key(idx('primeiro.')); A['caiu'] = key(idx('caiu')); A['abre'] = A['rapidinho']; A['fala'] = key(idx('Fala,'))
-ORD = ['Décimo:', 'Nono:', 'Oitavo:', 'Sétimo:', 'Sexto:', 'Quinto:', 'Quarto:', 'Terceiro:', 'Segundo:', 'primeiro:', 'Mbappé?']
+A['rapidinho'] = key(idx('primeiro.')); A['caiu'] = key(idx('Goleiro')); A['mbv'] = key(idx('Mbappé')); A['abre'] = A['rapidinho']; A['fala'] = key(idx('Fala,'))
+ORD = ['Décimo:', 'Nono:', 'Oitavo:', 'Sétimo:', 'Sexto:', 'Quinto:', 'Quarto:', 'Terceiro:', 'Segundo:', 'primeiro:', 'Agora,', 'Segundo:', 'goleiro:']
 pi = []
 for w in ORD: pi.append(idx(w, pi[-1] + 1 if pi else idx('Fala,')))
-A['pos'] = [key(i) - (.55 if n == 9 else .35) for n, i in enumerate(pi[:10])] + [key(pi[10] - 2) - .3]   # "E o Mbappé?" começa no "E"   # "E primeiro" começa no "E"
+A['pos'] = [key(i) - (.55 if n == 9 else .35) for n, i in enumerate(pi[:10])] + [key(pi[10]) - .3, key(pi[11]) - .35, key(pi[12] - 3) - .3]   # goleiros: "Agora, os goleiros", "Segundo:", "E o melhor goleiro:"   # "E primeiro" começa no "E"
 A['tags'] = []
 for n, p in enumerate(TOP):
-    fim = pi[n + 1] if n < 10 else len(W)
+    fim = pi[n + 1] if n < 12 else len(W)
     A['tags'].append([key(idx(g['w'], pi[n])) if idx(g['w'], pi[n]) < fim else key(pi[n]) + 1.5 for g in p.get('tags', [])])
 A['lesao'] = key(idx('machucado,', pi[9])) - .2
-A['parede'] = key(idx('Domingo', pi[10])) - .3; A['quem'] = key(idx('Quem', pi[9])); A['comenta'] = key(idx('Comenta.', pi[9])); A['segue'] = key(idx('segue', pi[9]))
+A['parede'] = key(idx('Domingo', pi[12])) - .3; A['gk3'] = key(idx('Terceiro:', pi[10])); A['quem'] = key(idx('Quem', pi[9])); A['comenta'] = key(idx('Comenta.', pi[9])); A['segue'] = key(idx('segue', pi[9]))
 rd = lambda v: [rd(x) for x in v] if isinstance(v, list) else round(v, 2)
 TL = {'dur': DUR, 'fps': FPS, 'enc0': ENC0, 'vin0': VIN0, 'ate': '13/12', 'intro': I, 'A': {k: rd(v) for k, v in A.items()}, 'subs': subs, 'mouth': mouth, 'blinks': bl}
 json.dump(TL, open(f'{D}/timeline.json', 'w'), ensure_ascii=False)

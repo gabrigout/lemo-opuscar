@@ -1,6 +1,6 @@
 # Vídeo de domingo · Corrida pela Bola de Ouro (Pop Art)
 
-Código do vídeo da semana 2 (13/12/2026), recuperado depois que a sessão perdeu a pasta `films/`. Fica aqui só o código; áudio, retratos e arquivos gerados não vão para o GitHub.
+Código do vídeo da semana 2 refeito com as regras novas (v2, 14/12/2026): sem goleiro no top 10, Mbappé em 10º justificado e top 3 de goleiros. Fica aqui só o código; áudio, retratos e arquivos gerados não vão para o GitHub.
 
 ## Montar o projeto de uma semana
 
@@ -26,14 +26,15 @@ Código do vídeo da semana 2 (13/12/2026), recuperado depois que a sessão perd
 As regras novas estão na metodologia (registro de 14/12):
 
 - **Goleiro fora do ranking principal.** O Goat conta isso no começo do vídeo: o goleiro saiu do ranking principal e ganhou uma categoria só dele.
-- **Cartão do top 3 de goleiros** depois da contagem, antes do fecho. Precisa de uma cena nova (ainda não existe neste código).
-- **Mbappé:** em qualquer posição em que ele aparecer, o Goat justifica pelos nossos critérios. Ele vai muito bem em campo, nos números e na regularidade, mas a campanha do Real na liga (25% da nota) puxa ele para baixo. Dar os números da semana. Se ele estiver fora do top 10, usar o cartão extra (11º) como na semana 2.
-- O cartão extra do Mbappé e o gancho "MBAPPÉ / 3 GOLS E FORA DO TOP 10?" são da semana 2: trocar pelos fatos da semana.
+- **Top 3 de goleiros** depois da contagem, antes do fecho: já existe. Em `top10.json`, os 3 goleiros vêm depois dos 10 de linha, com `"gk": 1`, do 3º ao 1º. O `timeline.py` acha os cartões pelas palavras "Agora,", "Segundo:" e "goleiro:" da fala.
+- **Mbappé:** em qualquer posição em que ele aparecer, o Goat justifica pelos nossos critérios. Ele vai muito bem em campo, nos números e na regularidade, mas a campanha do Real na liga (25% da nota) puxa ele para baixo. Dar os números da semana. Se ele cair para fora do top 10, falta recriar o cartão extra (11º), que existia na primeira versão da semana 2.
+- Os carimbos do gancho ("GOLEIRO / GANHOU RANKING PRÓPRIO", "MBAPPÉ VOLTOU") e as âncoras `caiu`/`mbv` do `timeline.py` são da v2: trocar pelos fatos da semana.
 
 ## Fotos (Wikimedia Commons)
 
 - Bryan Berlin, CC BY-SA 4.0:
   - Declan_Rice_England_v_Ghana_23_June_2026-150_(cropped).jpg (escudo e estrela apagados)
+  - Nas outras fotos de seleção, o escudo do peito também foi apagado.
   - Kylian_Mbappe_France_v_Senegal_16_June_2026-391_(cropped).jpg
   - Martin_Odegaard_France_v_Norway_26_June_26-014.jpg
   - Vitinha_USMNT_v_Portugal_Mar_31_2026-50_(cropped).jpg
@@ -45,5 +46,7 @@ As regras novas estão na metodologia (registro de 14/12):
   - Harry_Kane_England_v_Ghana_23_June_2026-219_(cropped).jpg
   - Desire_Doue_France_v_Norway_26_June_26-032.jpg
 - Антон Зайцев, CC BY-SA 3.0: Mattia_Zaccagni_2021.jpg
+- Bryan Berlin, CC BY-SA 4.0: David_Raya_Argentina_v_Spain_19_July_2026-003_(cropped).jpg (escudo e estrela apagados)
+- Carlo Bruil Fotografie, CC BY 2.0: Jeffrey_de_Lange.jpg (escudo apagado)
 - Timmy96, CC0: Christos_Mandas_09052026_(5).jpg
 - LawEnthusiast, CC BY-SA 4.0: Arda_Güler_2025_(cropped).jpg

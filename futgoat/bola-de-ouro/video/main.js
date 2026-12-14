@@ -1,4 +1,4 @@
-// Futgoat · Vídeo 2 · "Top 10 do Goat · semana 2" (vinheta de abertura + cartão extra do Mbappé) — Pop Art com a estética Futgoat. render(t) é puro.
+// Futgoat · Vídeo 2 · "Top 10 do Goat · semana 2, versão 2" (regras de 14/12: sem goleiro no top 10, top 3 de goleiros) — Pop Art com a estética Futgoat. render(t) é puro.
 // Dados: top10.json (ordem, nomes, motivos) · timeline.json (legendas, boca, âncoras por jogador, gerado por timeline.py)
 import { createPop, INK, T, rectPts, ellipsePts } from './engine/pop.js';
 import { clamp, lerp, seg, eio, eo, ei, hash } from '/core/lib.js';
@@ -8,7 +8,7 @@ const GOLD = { y: 1 }, BRONZE = { r: 1 }, GRAF = { b: 1 }, PAPER = T.white;
 const W = 1080, H = 1920;
 const pop = createPop(document.getElementById('c'), { W, H });
 const TL = await (await fetch('timeline.json')).json();
-const ALL = await (await fetch('top10.json')).json(); const TOP = ALL.slice(0, 10), CARDS = ALL;   // 11º = Mbappé (cartão extra)
+const ALL = await (await fetch('top10.json')).json(); const TOP = ALL.slice(0, 10), CARDS = ALL;   // 10 de linha + 3 goleiros (gk)
 const A = TL.A, ENC0 = TL.enc0, VIN0 = TL.vin0, DUR = TL.dur, I = TL.intro;
 await Promise.all(['40px Anton', '40px Archivo'].map(f => document.fonts.load(f)));
 const img = s => new Promise(r => { const i = new Image(); i.onload = () => r(i); i.src = s; });
@@ -107,12 +107,13 @@ function sHook(t) {
   }
   screen(() => {
     label(540, 400, [{ s: 'TOP 10 DO GOAT', size: 110 }, { s: 'BOLA DE OURO · SEMANA 2', size: 44, font: 'Archivo', ink: BRONZE }], seg(t, I + .3, I + .9), { align: 'center', rot: -.025, shadow: 14, lw: 5 });
-    stamped(t, A.caiu, 540, 820, () => label(0, -70, [{ s: 'MBAPPÉ', size: 96, ink: BRONZE }, { s: '3 GOLS E FORA DO TOP 10?', size: 54 }], 1, { align: 'center', rot: -.03, shadowInk: GOLD, lw: 5 }), { d: .14 });
+    stamped(t, A.caiu, 540, 760, () => label(0, -70, [{ s: 'GOLEIRO', size: 96, ink: BRONZE }, { s: 'GANHOU RANKING PRÓPRIO', size: 54 }], 1, { align: 'center', rot: -.03, shadowInk: GOLD, lw: 5 }), { d: .14 });
+    stamped(t, A.mbv, 560, 975, () => label(0, -50, [{ s: 'MBAPPÉ VOLTOU', size: 72 }], 1, { align: 'center', rot: .03, shadowInk: GRAF, lw: 5 }), { d: .14 });
     stamped(t, A.rapidinho, 560, 1160, () => label(0, -50, [{ s: 'DO 10º AO 1º', size: 82 }], 1, { align: 'center', rot: .04, shadowInk: GOLD }), { d: .12 });
   });
 }
 for (let k = 0; k < 10; k++) ev(I + .15 + (9 - k) * .07 + (k === 9 ? .25 : 0), 'stamp', { v: .55 + (k === 9 ? .5 : 0), pan: (9 - k) % 2 ? .4 : -.4 });
-ev(I + .3, 'print'); ev(A.caiu, 'stampbig'); ev(A.rapidinho, 'stampbig');
+ev(I + .3, 'print'); ev(A.caiu, 'stampbig'); ev(A.mbv, 'stampbig'); ev(A.rapidinho, 'stampbig');
 
 function sAbertura(t) {
   pop.begin({ x: 540, y: 960, zoom: 1 }, { desk: null });
@@ -128,7 +129,7 @@ ev(A.fala, 'stampbig'); ev(A.fala + 1.2, 'print');
 // ---------------------------------------------------------------- a contagem ----
 const BG = [GRAF, GOLD, BRONZE];
 function sCard(k, t) {
-  const p = CARDS[k], t0 = A.pos[k], t1 = k < 10 ? A.pos[k + 1] : A.parede;
+  const p = CARDS[k], t0 = A.pos[k], t1 = k < CARDS.length - 1 ? A.pos[k + 1] : A.parede;
   const bg = p.pos === 1 ? GOLD : BG[k % 3], dark = bg !== GOLD;
   pop.begin({ x: 540, y: 960 - 16 * eio(seg(t, t0, t1)), zoom: 1 + .025 * eio(seg(t, t0, t1)) }, { desk: null });
   ground(bg);
@@ -149,7 +150,8 @@ function sCard(k, t) {
   (p.tags || []).forEach((g, q) => tag(t, A.tags[k][q], 900, q ? 1222 : 1118, g.s, 50, q % 2 ? .03 : -.03, { align: 'right', shadowInk: dark ? GOLD : GRAF }));
   // movimento na semana
   if (p.mov) stamped(t, t0 + 1.0, 820, 985, () => label(0, -36, [{ s: p.mov, size: 46, ink: p.mov.startsWith('SUBIU') || p.mov === 'NOVO' ? GRAF : p.mov.startsWith('CAIU') ? BRONZE : GRAF }], 1, { align: 'center', rot: .05, padX: 18, padY: 8, shadow: 8, lw: 3.5, shadowInk: dark ? GOLD : GRAF }), { d: .12 });
-  if (p.pos === 1 && A.lesao) stamped(t, A.lesao, 360, 855, () => {
+  if (p.gk) stamped(t, t0 + .2, 390, 330, () => label(0, -45, [{ s: 'TOP 3 GOLEIROS', size: 74, ink: GRAF }], 1, { align: 'center', rot: -.03, shadow: 12, lw: 5, shadowInk: dark ? GOLD : GRAF }), { d: .12 });
+  if (p.pos === 1 && !p.gk && A.lesao) stamped(t, A.lesao, 360, 855, () => {
     pop.rotate(-.1); pop.fill(rectPts(-230 + 10, -70 + 10, 460, 140), GRAF); pop.fill(rectPts(-230, -70, 460, 140), PAPER); pop.outline(rectPts(-230, -70, 460, 140), 6, { closed: true });
     pop.text('LESIONADO', 0, -14, { size: 80, fill: BRONZE }); pop.text('LESIONADO', 0, -14, { size: 80, outline: 2.5, spot: 'rgba(0,0,0,0)', read: 'lesionado' });
     pop.text('VOLTA EM JANEIRO', 0, 44, { size: 32, font: 'Archivo', read: 'volta' });
@@ -231,7 +233,7 @@ function footer(t) {
 }
 
 // ---------------------------------------------------------------- render ----
-const CUTS = [[I, 'intro'], [A.fala, 'hook'], [A.pos[0], 'ab'], ...A.pos.slice(1).map((x, k) => [x, 'c' + k]), [A.parede, 'c10'], [ENC0 - .3, 'wall'], [VIN0, 'enc'], [1e9, 'vin']];
+const CUTS = [[I, 'intro'], [A.fala, 'hook'], [A.pos[0], 'ab'], ...A.pos.slice(1).map((x, k) => [x, 'c' + k]), [A.parede, 'c' + (CARDS.length - 1)], [ENC0 - .3, 'wall'], [VIN0, 'enc'], [1e9, 'vin']];
 const FLIPS = new Set([I, A.pos[0], ...A.pos.slice(1), A.parede]);
 const drawScene = (id, t) => {
   if (id === 'intro') sVinheta(t, 0); else if (id === 'hook') sHook(t); else if (id === 'ab') sAbertura(t); else if (id[0] === 'c') sCard(+id.slice(1), t);

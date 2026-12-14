@@ -1,6 +1,23 @@
 [
  {
   "pos": 10,
+  "nome": "MBAPPÉ",
+  "slug": "kylianmbappe",
+  "nota": "65,81",
+  "mov": "CAIU 1",
+  "tags": [
+   {
+    "w": "campo",
+    "s": "4º MELHOR EM CAMPO"
+   },
+   {
+    "w": "atrás",
+    "s": "REAL A 8 PONTOS"
+   }
+  ]
+ },
+ {
+  "pos": 9,
   "nome": "RICE",
   "slug": "declanrice",
   "nota": "66,35",
@@ -17,10 +34,10 @@
   ]
  },
  {
-  "pos": 9,
+  "pos": 8,
   "nome": "VITINHA",
   "slug": "vitinha",
-  "nota": "67,56",
+  "nota": "67,55",
   "mov": "CAIU 1",
   "tags": [
    {
@@ -34,11 +51,11 @@
   ]
  },
  {
-  "pos": 8,
+  "pos": 7,
   "nome": "OLISE",
   "slug": "michaelolise",
   "nota": "67,64",
-  "mov": "CAIU 4",
+  "mov": "CAIU 3",
   "tags": [
    {
     "w": "Machucou",
@@ -51,10 +68,10 @@
   ]
  },
  {
-  "pos": 7,
+  "pos": 6,
   "nome": "ØDEGAARD",
   "slug": "martinodegaard",
-  "nota": "67,97",
+  "nota": "67,98",
   "mov": "SUBIU 2",
   "tags": [
    {
@@ -64,7 +81,7 @@
   ]
  },
  {
-  "pos": 6,
+  "pos": 5,
   "nome": "PEDRI",
   "slug": "pedri",
   "nota": "68,08",
@@ -77,7 +94,7 @@
   ]
  },
  {
-  "pos": 5,
+  "pos": 4,
   "nome": "ZACCAGNI",
   "slug": "mattiazaccagni",
   "nota": "68,58",
@@ -90,19 +107,6 @@
    {
     "w": "abriu",
     "s": "LAZIO +5 PONTOS"
-   }
-  ]
- },
- {
-  "pos": 4,
-  "nome": "MANDAS",
-  "slug": "christosmandas",
-  "nota": "69,03",
-  "mov": "SUBIU 1",
-  "tags": [
-   {
-    "w": "goleiro",
-    "s": "GOLEIRO DA LAZIO"
    }
   ]
  },
@@ -154,19 +158,41 @@
   ]
  },
  {
-  "pos": 11,
-  "nome": "MBAPPÉ",
-  "slug": "kylianmbappe",
-  "nota": "65,81",
-  "mov": "CAIU 1",
+  "pos": 3,
+  "nome": "RAYA",
+  "slug": "davidraya",
+  "nota": "61,63",
+  "gk": 1,
   "tags": [
    {
-    "w": "primeiro.",
-    "s": "3 GOLS NA SEMANA"
-   },
+    "w": "líder",
+    "s": "ARSENAL LÍDER"
+   }
+  ]
+ },
+ {
+  "pos": 2,
+  "nome": "DE LANGE",
+  "slug": "jeffreydelange",
+  "nota": "61,82",
+  "gk": 1,
+  "tags": [
    {
-    "w": "atrás",
-    "s": "REAL A 8 PONTOS"
+    "w": "evitou",
+    "s": "MAIS GOLS EVITADOS"
+   }
+  ]
+ },
+ {
+  "pos": 1,
+  "nome": "MANDAS",
+  "slug": "christosmandas",
+  "nota": "69,03",
+  "gk": 1,
+  "tags": [
+   {
+    "w": "evitou",
+    "s": "MAIS GOLS EVITADOS"
    }
   ]
  }

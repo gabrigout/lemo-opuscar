@@ -5,8 +5,8 @@ const GOLD = { y: 1 }, BRONZE = { r: 1 }, GRAF = { b: 1 }, PAPER = T.white;
 const pop = createPop(document.getElementById('c'), { W: 1080, H: 1920 });
 await Promise.all(['40px Anton', '40px Archivo'].map(f => document.fonts.load(f)));
 const img = s => new Promise(r => { const i = new Image(); i.onload = () => r(i); i.src = s; });
-const TOP = await (await fetch('../top10.json')).json();
-const ps = TOP.filter(p => p.pos > 1 && p.pos < 10).sort((a, b) => a.pos - b.pos);
+const TOP = (await (await fetch('../top10.json')).json()).slice(0, 10);
+const ps = TOP.filter(p => !p.gk && p.pos > 1 && p.pos < 10).sort((a, b) => a.pos - b.pos);
 const IM = {}; for (const p of ps) IM[p.slug] = { p: await img('../retratos/' + p.slug + '_p.png'), k: await img('../retratos/' + p.slug + '_k.png') };
 function portrait(slug, x, y, w) {
   const P = IM[slug], h = w * 1.2, g = pop.P, L = pop.L;
@@ -38,7 +38,7 @@ window.render = () => {
     } else { const p = ps[n++]; portrait(p.slug, x, y, w); pop.fill(rectPts(x - 4, y + h - 50, 70, 50), PAPER); pop.outline(rectPts(x - 4, y + h - 50, 70, 50), 3.5, { closed: true }); pop.text(p.pos + 'º', x + 31, y + h - 24, { size: 40 }); }
   }
   lab(540, 360, [{ s: 'TOP 10 DO GOAT', size: 122 }, { s: 'BOLA DE OURO 2027', size: 56, font: 'Archivo', ink: BRONZE }], { rot: -.03 });
-  lab(540, 1478, [{ s: 'SEMANA 2 · MBAPPÉ CAIU', size: 62, ink: GOLD }], { rot: .03, sh: GOLD });
+  lab(540, 1478, [{ s: 'SEMANA 2 · SEM GOLEIRO', size: 62, ink: GOLD }], { rot: .03, sh: GOLD });
   pop.present({ cell: 5.2, off: [[0, 0], [1.4, -.9], [-1.1, 1]], age: .08, rough: .1 });
 };
 window.DUR = 1; window.READY = true;
