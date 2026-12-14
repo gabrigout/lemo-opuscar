@@ -1,0 +1,74 @@
+# Candidatos da Corrida pela Bola de Ouro (id do FotMob, nome, time, função)
+
+Usado por `baixa.sh`. Linhas que começam com # são ignoradas. Atualizado em 14/12/2026 (entrada dos goleiros).
+
+# jogadores de linha
+770881	Achraf Hakimi	Paris Saint-Germain	lateral
+873270	Anastasios Douvikas	Como	centroavante
+1253890	Arda Güler	Real Madrid	meia_ofensivo
+422685	Bruno Fernandes	Manchester United	meia_ofensivo
+961995	Bukayo Saka	Arsenal	ponta
+1096353	Cole Palmer	Chelsea	meia_ofensivo
+845943	Cristian Cásseres	Toulouse	volante
+654096	Declan Rice	Arsenal	volante
+1342754	Diego Moreira	Milan	ponta
+660301	Donyell Malen	Roma	centroavante
+1339208	Désiré Doué	Paris Saint-Germain	ponta
+737066	Erling Haaland	Manchester City	centroavante
+254308	Florian Thauvin	Lens	meia_ofensivo
+1152455	Florian Wirtz	Liverpool	meia_ofensivo
+194165	Harry Kane	Bayern München	centroavante
+460632	Joshua Kimmich	Bayern München	volante
+1342757	João Neves	Paris Saint-Germain	meio_central
+701154	Kylian Mbappé	Real Madrid	centroavante
+1467236	Lamine Yamal	Barcelona	ponta
+690230	Lautaro Martínez	Inter	centroavante
+534670	Martin Ødegaard	Arsenal	meia_ofensivo
+541555	Mattia Zaccagni	Lazio	ponta
+614384	Maximilian Mittelstädt	VfB Stuttgart	lateral
+1029063	Michael Olise	Bayern München	ponta
+1137668	Moisés Caicedo	Chelsea	volante
+1347574	Nico Paz	Como	meia_ofensivo
+1158945	Nuno Mendes	Paris Saint-Germain	lateral
+692984	Ousmane Dembélé	Paris Saint-Germain	centroavante
+540097	Patrik Schick	Bayer Leverkusen	centroavante
+1532137	Pau Cubarsí	Barcelona	zagueiro
+1083323	Pedri	Barcelona	volante
+696679	Raphinha	Barcelona	centroavante
+675088	Rodri	Barcelona	volante
+448540	Serhou Guirassy	Borussia Dortmund	centroavante
+1061249	Vítinha	Paris Saint-Germain	meio_central
+# goleiros (7 da lista original + top 3 de cada liga das 5 grandes e da Champions em jogos sem sofrer gol, gols evitados ou % de defesas, só clubes das 5 grandes ligas)
+1131987	Bart Verbruggen	Brighton & Hove Albion	goleiro
+815912	Berke Özer	Lille	goleiro
+776689	Caoimhín Kelleher	Brentford	goleiro
+915156	Christos Mandas	Lazio	goleiro
+562727	David Raya	Arsenal	goleiro
+926445	Finn Dahmen	Augsburg	goleiro
+618878	Gianluigi Donnarumma	Manchester City	goleiro
+1519035	Giovanni Daffara	Parma	goleiro
+764018	Gregor Kobel	Borussia Dortmund	goleiro
+538501	Guglielmo Vicario	Juventus	goleiro
+1187213	James Trafford	Leeds United	goleiro
+177126	Jan Oblak	Atlético Madrid	goleiro
+560939	Jean Butez	Como	goleiro
+687868	Jeffrey De Lange	Marseille	goleiro
+772168	Josep Martínez	Inter	goleiro
+145550	Kevin Trapp	Paris FC	goleiro
+1072068	Konstantinos Tzolakis	Hull City	goleiro
+1187702	Leo Román	Deportivo A Coruña	goleiro
+1289655	Lorenzo Palmisani	Frosinone	goleiro
+287894	Loris Karius	Schalke 04	goleiro
+1186978	Lukás Hornícek	Newcastle United	goleiro
+66757	Lukás Hrádecky	Monaco	goleiro
+330643	Mark Flekken	Bayer Leverkusen	goleiro
+573465	Marvin Schwäbe	1. FC Köln	goleiro
+800880	Matvey Safonov	Paris Saint-Germain	goleiro
+768474	Mile Svilar	Roma	goleiro
+1352996	Mio Backhaus	Freiburg	goleiro
+170323	Thibaut Courtois	Real Madrid	goleiro
+660625	Unai Simón	Athletic Club	goleiro
+543021	Vanja Milinković-Savić	Napoli	goleiro
+274787	Yvon Mvogo	Lorient	goleiro
+999171	Álvaro Vallés	Real Betis	goleiro
+1184772	Ángel Fortuño	Espanyol	goleiro

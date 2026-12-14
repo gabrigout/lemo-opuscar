@@ -11,6 +11,9 @@ Substitui os pesos antigos (50/45/30/20/5, total 150). A partir daqui a escala �
 - Antes de cada edição: conferir o regulamento oficial (France Football / Ballon d'Or), as datas exatas do período elegível e as competições internacionais incluídas. Não presumir que o período é igual ao da edição anterior.
 - Contam partidas oficiais de clubes e seleções principais dentro do período. Não contam amistosos, pré-temporada, base ou jogos fora do período.
 - Não limitar aos nomes famosos: procurar também candidatos emergentes.
+- **Goleiro não entra no ranking principal** (regra de 14/12/2026). Tem ranking próprio, com a mesma conta, só entre goleiros. No vídeo de domingo aparece o top 3 de goleiros.
+- Lista de candidatos: `futgoat/bola-de-ouro/candidatos.tsv`. Goleiros entram pelo top 3 de cada liga das 5 grandes e da Champions em jogos sem sofrer gol, gols evitados ou % de defesas (só clubes das 5 grandes ligas).
+- Mínimo de 900 minutos no período para ter posição no ranking (vale para todos). Quem tem menos aparece no fim da lista, sem posição.
 
 ## 2. Pesos
 
@@ -20,7 +23,9 @@ Substitui os pesos antigos (50/45/30/20/5, total 150). A partir daqui a escala �
 - C4 Números: 15%
 - C5 Fair Play: 5%
 
-RB = 0,35·C1 + 0,25·C2 + 0,20·C3 + 0,15·C4 + 0,05·C5
+RB = (0,35·C1 + 0,25·C2 + 0,20·C3 + 0,15·C4 + 0,05·C5) × fator de posição
+
+**Fator de posição (regra de 14/12/2026):** a Bola de Ouro premia quem joga do meio para a frente. Atacantes, pontas, meias e volantes: 1,00. Laterais e alas: 0,96. Zagueiros: 0,94. Defensor continua valendo, mas para entrar no top 10 um zagueiro precisa de uma temporada perto da do 1º colocado. Goleiro não usa fator, porque tem ranking próprio.
 
 Os pesos só podem mudar após auditoria com vários perfis de jogador, demonstração de distorção sistemática, registro da mudança e recálculo de todos.
 
@@ -148,7 +153,7 @@ O histórico de cada edição fica em `futgoat/bola-de-ouro/historico/AAAA-MM-DD
 
 ## 13. Regras absolutas
 
-Nunca inventar estatística, nota de partida, título ou participação. Nunca usar popularidade. Nunca favorecer clube ou posição. Nunca punir derrota automaticamente. Nunca confundir falta de dado com desempenho ruim. Nunca contar duas vezes. Nunca mudar peso por candidato. Sempre justificar, citar fonte, separar fato, estimativa e opinião, preservar histórico e sinalizar incerteza.
+Nunca inventar estatística, nota de partida, título ou participação. Nunca usar popularidade. Nunca favorecer clube. Posição só pelo fator de posição da seção 2, igual para todos da mesma função. Nunca punir derrota automaticamente. Nunca confundir falta de dado com desempenho ruim. Nunca contar duas vezes. Nunca mudar peso por candidato. Sempre justificar, citar fonte, separar fato, estimativa e opinião, preservar histórico e sinalizar incerteza.
 
 **Princípio final:** vence a temporada mais completa e extraordinária, não o mais famoso, o maior artilheiro ou o campeão mais recente.
 
@@ -156,3 +161,5 @@ Nunca inventar estatística, nota de partida, título ou participação. Nunca u
 
 - **06/12/2026 — Supercopas fora.** Decisão do dono do quadro: a relevância é pequena demais. Supercopa da Europa, Community Shield, Supercopa da Alemanha, Supercopa da França, Supercopa da Espanha e Supercopa da Itália não valem título no C2, e o jogo conta como partida normal no C1 (sem multiplicador de final). Motivo verificado na edição 1: por serem os únicos títulos decididos até dezembro, as supercopas davam de 13 a 31 pontos de C2 (até 8 pontos na nota geral) e decidiam o topo do ranking. Recalculado para todos os 42 candidatos. Pesos inalterados.
 - **06/12/2026 — Campanha das ligas conta.** Decisão do dono do quadro: as ligas mudam toda semana e a diferença de pontos tem que pesar. Criado o crédito provisório de liga em andamento (seção 4) e fixados os valores das competições. Recalculado para todos os 42 candidatos. Pesos inalterados.
+- **14/12/2026 — Goleiro fora do ranking principal, ranking próprio de goleiros e fator de posição para defensores.** Decisão do dono do quadro: na Bola de Ouro de verdade, goleiro quase nunca ganha (só Yashin, em 1963), e o prêmio pesa muito mais para quem joga do meio para a frente. Distorção verificada na edição 2: o Mandas era 4º porque os números dele são comparados só com goleiros (85,64) e a Lazio lidera a Serie A. Mudanças: goleiros saem do ranking principal e ganham ranking próprio (top 3 no vídeo de domingo); a lista de goleiros passou de 7 para 33 por um critério fixo (seção 1); laterais e alas ×0,96 e zagueiros ×0,94 na nota geral; mínimo de 900 minutos para ter posição. Recalculado para todos com os dados de 13/12: o top 10 vira Yamal, Raphinha, Rodri, Zaccagni, Pedri, Ødegaard, Olise, Vitinha, Rice e Mbappé (Arda Güler 11º); defensor mais bem colocado: Mittelstädt, 24º. Top 3 de goleiros: Mandas, De Lange e Raya. Pesos inalterados. Vale a partir da edição 3 (20/12); o vídeo da semana 2 fica como foi publicado.
+- **Vídeo da semana 3 (20/12):** o Goat conta no começo que o goleiro saiu do ranking principal e ganhou uma categoria própria, e o vídeo fecha a contagem com um cartão do top 3 de goleiros.

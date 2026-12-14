@@ -78,6 +78,11 @@ MATRIZ = {
     "zagueiro": {"duelos": 25, "aereos": 20, "construcao": 20, "intercep": 15, "erros": 10, "part_of": 10},
     "goleiro": {"gk_defesa": 40, "gk_distrib": 20, "gk_area": 15, "gk_libero": 10, "gk_erros": 10, "gk_especial": 5},
 }
+# Regra de 14/12/2026 (decisão do dono do quadro): a Bola de Ouro premia quem joga do meio para a frente.
+# Goleiro sai do ranking principal e ganha um ranking próprio (mesma conta, só entre goleiros).
+# Defensor continua valendo, mas com fator de posição na nota geral: entrar no top 10 fica muito difícil, não impossível.
+FATOR_POSICAO = {"lateral": 0.96, "zagueiro": 0.94}   # demais funções de linha: 1,00
+MINUTOS_MINIMOS = 900   # menos que isso no período: aparece no fim da lista, sem posição no ranking (mesma regra para todos)
 TAXA = re.compile(r"%|accuracy|rate|Save percentage", re.I)
 
 
@@ -272,23 +277,30 @@ for f in sorted(glob.glob(f"{DADOS}/p/*.json")):
     C4, i4 = c4(d, funcao)
     C5 = 100.0  # sem penalização sem prova; vermelhos ficam listados para conferência
     C4u = C4 if C4 is not None else 50.0
-    RB = 0.35 * C1 + 0.25 * C2 + 0.20 * C3 + 0.15 * C4u + 0.05 * C5
+    RB_base = 0.35 * C1 + 0.25 * C2 + 0.20 * C3 + 0.15 * C4u + 0.05 * C5
+    fator = 1.0 if funcao == "goleiro" else FATOR_POSICAO.get(funcao, 1.0)
+    RB = RB_base * fator
     conf = "média"
     if i3["semanas"] < 6 or i4.get("minutos_liga", 0) < 900 or C4 is None:
         conf = "baixa"
     inj = d.get("injuryInformation")
     saida.append({"id": d["id"], "nome": d["name"], "time": d["primaryTeam"]["teamName"], "posicao": pos, "funcao": funcao,
-                  "C1": C1, "C2": C2, "C3": C3, "C4": C4, "C5": C5, "RB": RB, "confianca": conf,
+                  "C1": C1, "C2": C2, "C3": C3, "C4": C4, "C5": C5, "RB_base": RB_base, "fator_posicao": fator, "RB": RB, "confianca": conf,
                   "lesao": (inj or {}).get("name"), "retorno": ((inj or {}).get("expectedReturn") or {}).get("expectedReturnFallback"),
                   "vermelhos": vermelhos, "jogos_sem_nota": sem_nota, "jogos_avaliados": len(jogos),
                   "minutos": sum(j["min"] for j in jogos), "gols": sum(j["gols"] or 0 for j in jogos),
                   "assist": sum(j["assist"] or 0 for j in jogos), "c1": i1, "c2": i2, "c3": i3, "c4": i4,
                   "jogos": jogos})
 
-saida.sort(key=lambda x: (round(x["RB"], 2), x["C1"], x["C2"], x["C3"], x["C4"] or 0, x["C5"]), reverse=True)
-json.dump({"periodo": [INI, FIM], "fortes": sorted(FORTES), "tabelas": TABELAS, "tabelas_ligas": TABELA_COMPLETA, "candidatos": saida},
-          open(SAIDA, "w"), ensure_ascii=False, indent=1)
-for i, x in enumerate(saida, 1):
-    print(f'{i:2d} {x["nome"][:20]:20s} {x["time"][:16]:16s} C1 {x["C1"]:6.2f} C2 {x["C2"]:6.2f} C3 {x["C3"]:6.2f} '
+for x in saida: x["elegivel"] = x["minutos"] >= MINUTOS_MINIMOS
+saida.sort(key=lambda x: (x["elegivel"], round(x["RB"], 2), x["C1"], x["C2"], x["C3"], x["C4"] or 0, x["C5"]), reverse=True)
+goleiros = [x for x in saida if x["funcao"] == "goleiro"]
+saida = [x for x in saida if x["funcao"] != "goleiro"]
+json.dump({"periodo": [INI, FIM], "fortes": sorted(FORTES), "tabelas": TABELAS, "tabelas_ligas": TABELA_COMPLETA, "candidatos": saida,
+           "goleiros": goleiros}, open(SAIDA, "w"), ensure_ascii=False, indent=1)
+for titulo, lista in (("RANKING PRINCIPAL (jogadores de linha)", saida), ("RANKING DE GOLEIROS", goleiros)):
+  print("==", titulo)
+  for i, x in enumerate(lista, 1):
+    print(f'{i if x["elegivel"] else "--":>2} {x["nome"][:20]:20s} {x["funcao"][:4]} x{x["fator_posicao"]:.2f} {x["time"][:16]:16s} C1 {x["C1"]:6.2f} C2 {x["C2"]:6.2f} C3 {x["C3"]:6.2f} '
           f'C4 {(x["C4"] or 0):6.2f} C5 {x["C5"]:6.2f} | RB {x["RB"]:6.2f} | {x["confianca"]} | jogos {x["jogos_avaliados"]} '
           f'sem {x["c3"]["semanas"]} {x["gols"]}g {x["assist"]}a {"LESÃO " + str(x["retorno"]) if x["lesao"] else ""} {x["vermelhos"] or ""}')
