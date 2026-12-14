@@ -1,0 +1,173 @@
+[
+ {
+  "pos": 10,
+  "nome": "RICE",
+  "slug": "declanrice",
+  "nota": "66,35",
+  "mov": "NOVO",
+  "tags": [
+   {
+    "w": "entrou",
+    "s": "ENTROU NO TOP 10"
+   },
+   {
+    "w": "abriu",
+    "s": "ARSENAL +6 PONTOS"
+   }
+  ]
+ },
+ {
+  "pos": 9,
+  "nome": "VITINHA",
+  "slug": "vitinha",
+  "nota": "67,56",
+  "mov": "CAIU 1",
+  "tags": [
+   {
+    "w": "clássico",
+    "s": "GOL NO CLÁSSICO"
+   },
+   {
+    "w": "oito",
+    "s": "PSG +8 PONTOS"
+   }
+  ]
+ },
+ {
+  "pos": 8,
+  "nome": "OLISE",
+  "slug": "michaelolise",
+  "nota": "67,64",
+  "mov": "CAIU 4",
+  "tags": [
+   {
+    "w": "Machucou",
+    "s": "LESÃO NO PÉ"
+   },
+   {
+    "w": "perdeu",
+    "s": "BAYERN PERDEU 2"
+   }
+  ]
+ },
+ {
+  "pos": 7,
+  "nome": "ØDEGAARD",
+  "slug": "martinodegaard",
+  "nota": "67,97",
+  "mov": "SUBIU 2",
+  "tags": [
+   {
+    "w": "Três",
+    "s": "3 GOLS EM 2 JOGOS"
+   }
+  ]
+ },
+ {
+  "pos": 6,
+  "nome": "PEDRI",
+  "slug": "pedri",
+  "nota": "68,08",
+  "mov": "MANTEVE",
+  "tags": [
+   {
+    "w": "treinar.",
+    "s": "VOLTOU A TREINAR"
+   }
+  ]
+ },
+ {
+  "pos": 5,
+  "nome": "ZACCAGNI",
+  "slug": "mattiazaccagni",
+  "nota": "68,58",
+  "mov": "SUBIU 2",
+  "tags": [
+   {
+    "w": "clássico",
+    "s": "GOL NO CLÁSSICO"
+   },
+   {
+    "w": "abriu",
+    "s": "LAZIO +5 PONTOS"
+   }
+  ]
+ },
+ {
+  "pos": 4,
+  "nome": "MANDAS",
+  "slug": "christosmandas",
+  "nota": "69,03",
+  "mov": "SUBIU 1",
+  "tags": [
+   {
+    "w": "goleiro",
+    "s": "GOLEIRO DA LAZIO"
+   }
+  ]
+ },
+ {
+  "pos": 3,
+  "nome": "RODRI",
+  "slug": "rodri",
+  "nota": "69,86",
+  "mov": "MANTEVE",
+  "tags": [
+   {
+    "w": "City",
+    "s": "VENCEU O CITY"
+   },
+   {
+    "w": "seis",
+    "s": "6 A 0 FORA"
+   }
+  ]
+ },
+ {
+  "pos": 2,
+  "nome": "RAPHINHA",
+  "slug": "raphinha",
+  "nota": "72,85",
+  "mov": "MANTEVE",
+  "tags": [
+   {
+    "w": "dois",
+    "s": "2 GOLS E 1 ASSIST."
+   },
+   {
+    "w": "vinte",
+    "s": "27 GOLS"
+   }
+  ]
+ },
+ {
+  "pos": 1,
+  "nome": "YAMAL",
+  "slug": "lamineyamal",
+  "nota": "73,62",
+  "mov": "MANTEVE",
+  "tags": [
+   {
+    "w": "vantagem",
+    "s": "VANTAGEM CAIU"
+   }
+  ]
+ },
+ {
+  "pos": 11,
+  "nome": "MBAPPÉ",
+  "slug": "kylianmbappe",
+  "nota": "65,81",
+  "mov": "CAIU 1",
+  "tags": [
+   {
+    "w": "primeiro.",
+    "s": "3 GOLS NA SEMANA"
+   },
+   {
+    "w": "atrás",
+    "s": "REAL A 8 PONTOS"
+   }
+  ]
+ }
+]
