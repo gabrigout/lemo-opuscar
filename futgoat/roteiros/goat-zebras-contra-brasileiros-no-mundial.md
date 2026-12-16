@@ -1,13 +1,13 @@
 # GOAT · As 5 maiores zebras contra brasileiros no Mundial (quarta, 16/12/2026)
 
-Gancho de calendário: hoje à noite tem Mamelodi Sundowns x PSG, a final da Copa Intercontinental, no Catar. O Sundowns eliminou o Palmeiras no sábado.
+Gancho de calendário (v2, quarta 16/12, depois da final): o PSG venceu o Mamelodi Sundowns por 2 a 0 na final da Copa Intercontinental, em Al Rayyan (Ferran Torres e Ndjantou; fontes ESPN, Goal, Kickoff). O Sundowns tinha eliminado o Palmeiras no sábado. A escrita continua: cinco zebras, cinco finais perdidas.
 Estilo: Dark Tech Keynote. A cor de destaque é o dourado do Futgoat. Voz: Goat. Sem escudo e sem imagem de jogo: só placares em cartões de interface.
 Critério do ranking (do Goat): o tamanho da zebra, ou seja, o peso do brasileiro eliminado, o placar e se foi a primeira vez.
 
 ## Fala
 
 GANCHO
-[excited] Cinco zebras já tiraram time brasileiro do Mundial. E tem uma escrita que nenhuma delas quebrou. Hoje o Sundowns tenta, contra o PSG.
+[excited] Cinco zebras já tiraram time brasileiro do Mundial. E tem uma escrita que nenhuma delas quebrou. Nem o Sundowns, hoje, contra o PSG.
 
 ABERTURA
 [confident] Fala, torcedor! Eu sou o Goat e esse é o Futgoat. As maiores zebras contra brasileiros no Mundial, da quinta à primeira.
@@ -31,7 +31,7 @@ A ESCRITA
 [curious] Agora a escrita: Mazembe, Raja, Tigres e Al Hilal chegaram à final. E os quatro perderam.
 
 FECHO
-[smiling] Hoje é a vez do Sundowns. Quebra a escrita ou não? Comenta. E segue o Futgoat.
+[smiling] E hoje o Sundowns também perdeu: dois a zero pro PSG. Cinco zebras, cinco finais perdidas. Quem vai quebrar essa escrita? Comenta. E segue o Futgoat.
 
 ## Fatos e fontes
 
@@ -40,6 +40,7 @@ FECHO
 - 07/02/2021, semifinal (edição 2020), Doha: Tigres 1 x 0 Palmeiras, gol de pênalti de Gignac. Na final, Bayern 1 x 0 Tigres (11/02/2021). Fontes: Folhapress via Folha PE, RSSSF.
 - 07/02/2023, semifinal (edição 2022), Tânger: Al Hilal 3 x 2 Flamengo, campeão da Libertadores de 2022. Na final, Real Madrid 5 x 3 Al Hilal (11/02/2023). Fontes: Jornal do Comércio, Correio Braziliense, RSSSF.
 - 12/12/2026, Copa Challenger da Copa Intercontinental, Doha: Palmeiras 0 x 0 Mamelodi Sundowns, Sundowns 5 x 4 nos pênaltis. Final contra o PSG em 16/12. Fontes: FIFA, Flashscore.
+- 16/12/2026, final da Copa Intercontinental, Al Rayyan: PSG 2 x 0 Mamelodi Sundowns (Ferran Torres, Ndjantou). Fontes: ESPN (gameId 401931554), Goal, Kickoff.
 - A escrita: os quatro times que eliminaram um brasileiro na semifinal (Mazembe, Raja, Tigres e Al Hilal) perderam a final.
 
 Links:

@@ -1,5 +1,5 @@
 // Futgoat · GOAT · "As 5 maiores zebras contra brasileiros no Mundial" (16/12/2026) — Dark Tech Keynote, vertical. render(t) é puro.
-// Placar em cartões de interface; o dourado do canal é a única cor de destaque; o vermelho só existe para "eliminado" e "perdeu a final".
+// v2 (16/12, depois da final): PSG 2 × 0 Sundowns, a escrita continua. Placar em cartões de interface; o dourado do canal é a única cor de destaque; o vermelho só existe para "eliminado" e "perdeu a final".
 import * as E from './engine.js';
 const { clamp, lerp, seg, eo, ei, eio, back, hash, TAU } = E;
 const W = 1080, H = 1920, GOLD = '#D4A537';
@@ -46,7 +46,7 @@ function sHook(t) {
   if (q > 0) {
     g.save(); g.translate(540, 1215); g.scale(q, q);
     const path = new Path2D(); path.roundRect(-360, -52, 720, 104, 52); E.litShape(g, path, { accent: true, glowR: 30, bbox: [-360, -52, 720, 104] });
-    txt('HOJE · SUNDOWNS × PSG', 0, 2, 46, 800, 'ui', '#14110A'); g.restore();
+    txt('HOJE · PSG 2 × 0 SUNDOWNS', 0, 2, 44, 800, 'ui', '#14110A'); g.restore();
   }
 }
 // ---------------------------------------------------------------- abertura: o Goat ----
@@ -113,22 +113,30 @@ function sEscrita(t) {
   label('A ESCRITA', 540, 250, spawn(t, A.escrita2), GOLD, 34);
   FOUR.forEach((r, i) => miniCard(r, SLOT(i), t, A.nomes[i], A.perderam + .25 + i * .22));
 }
-// ---------------------------------------------------------------- hoje: o espaço aceso ----
-ev(A.hoje2 - .05, 'press'); ev(A.quebra, 'scramble'); ev(A.comenta, 'tick');
+// ---------------------------------------------------------------- hoje: a quinta final perdida ----
+ev(A.hoje2 - .05, 'expand'); ev(A.placar - .1, 'scramble'); ev(A.placar + .9, 'alert'); ev(A.cinco2 - .05, 'press'); ev(A.comenta, 'tick');
 function sHoje(t) {
   stage(t);
   label('A ESCRITA', 540, 250, 1, GOLD, 34);
   FOUR.forEach((r, i) => miniCard(r, SLOT(i), t, -1, -1, .45));
-  const p = spawn(t, A.hoje2 - .05, .35), s = { x: 268, y: 1000, w: 732, h: 250 };
+  const p = spawn(t, A.hoje2 - .05, .35), s = { x: 268, y: 990, w: 732, h: 270 };
   if (p <= 0) return;
   const k = Math.min(1.05, back(p)); g.save(); g.translate(s.x + s.w / 2, s.y + s.h / 2); g.scale(k, k);
-  const path = new Path2D(); path.roundRect(-s.w / 2, -s.h / 2, s.w, s.h, 32);
-  E.litShape(g, path, { accent: true, glowR: 40 + 12 * Math.sin(t * 4), sweep: (t * .35) % 1.4, bbox: [-s.w / 2, -s.h / 2, s.w, s.h] });
-  txt('HOJE · FINAL', 0, -80, 28, 600, 'mono', '#14110A');
-  txt('SUNDOWNS × PSG', 0, -12, 68, 800, 'ui', '#14110A');
-  const q = spawn(t, A.quebra - .05, .25);
-  if (q > 0) txt('QUEBRA A ESCRITA?', 0, 70, 46, 800, 'ui', '#14110A', 'center', eo(q));
+  E.panel(g, -s.w / 2, -s.h / 2, s.w, s.h, { r: 30 });
+  label('HOJE · FINAL · AL RAYYAN', 0, -100, 1, E.PAL.dim, 26);
+  txt('PSG', -262, 22, 46, 800); txt('SUNDOWNS', 252, 22, 40, 800);
+  E.scramble(g, '2 × 0', 0, 22, t, [A.placar + .2, A.placar + .2, A.placar + .35, A.placar + .35, A.placar + .5], { px: 84, align: 'center', color: E.PAL.text, start: A.placar - .1 });
+  const q = spawn(t, A.placar + .9, .18);
+  if (q > 0) { g.save(); g.translate(0, 85); g.scale(1 + .3 * (1 - eo(q)), 1 + .3 * (1 - eo(q))); badgeR(0, 0, 'PERDEU A FINAL', eo(q)); g.restore(); }
   g.restore();
+  const c = spawn(t, A.cinco2 - .05, .3);
+  const d = spawn(t, A.quebra - .05, .25);
+  if (c > 0 && d < 1) {
+    const kk = Math.min(1.06, back(c)); g.save(); g.globalAlpha = 1 - eo(d); g.translate(540, 178); g.scale(kk, kk);
+    const path = new Path2D(); path.roundRect(-440, -62, 880, 124, 62); E.litShape(g, path, { accent: true, glowR: 36, sweep: (t * .35) % 1.4, bbox: [-440, -62, 880, 124] });
+    txt('5 ZEBRAS · 5 FINAIS PERDIDAS', 0, 3, 50, 800, 'ui', '#14110A'); g.restore();
+  }
+  if (d > 0) txt('QUEM QUEBRA A ESCRITA?', 540, 180, 46, 800, 'ui', E.PAL.text, 'center', eo(d));
 }
 // ---------------------------------------------------------------- vinheta e encerramento (identidade do canal) ----
 function anton(str, x, y, size, col, drop) { g.font = `${size}px Anton`; g.textAlign = 'center'; g.textBaseline = 'middle'; if (drop) { g.fillStyle = '#8A5A12'; g.fillText(str, x + drop, y + drop); } g.fillStyle = col; g.fillText(str, x, y); }

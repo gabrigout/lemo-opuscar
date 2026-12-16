@@ -114,7 +114,7 @@ A['br'] = [key(i(w, p)) for w, p in zip(['Palmeiras,', 'Flamengo,', 'Palmeiras',
 A['info'] = [key(i(w, p)) for w, p in zip(['pênalti', 'campeão', 'vitória', 'falta', 'Foi'], pi)]
 e2 = i('escrita:', pi[4]); A['escrita2'] = key(e2 - 1)
 A['nomes'] = [key(i(w, e2)) for w in ['Mazembe,', 'Raja,', 'Tigres', 'Al']]
-A['perderam'] = key(i('perderam.', e2)); H2 = i('Hoje', e2); A['hoje2'] = key(H2); A['quebra'] = key(i('Quebra', H2)); A['comenta'] = key(i('Comenta.', H2)); A['segue'] = key(i('segue', H2))
+A['perderam'] = key(i('perderam.', e2)); H2 = i('hoje', e2) - 1; A['hoje2'] = key(H2); A['placar'] = key(i('dois', H2)); A['cinco2'] = key(i('Cinco', H2)); A['quebra'] = key(i('Quem', H2)); A['comenta'] = key(i('Comenta.', H2)); A['segue'] = key(i('segue', H2))
 rd = lambda v: [rd(x) for x in v] if isinstance(v, list) else round(v, 2)
 TL = {'dur': DUR, 'fps': FPS, 'enc0': ENC0, 'vin0': VIN0, 'intro': I, 'A': {k: rd(v) for k, v in A.items()}, 'subs': subs, 'mouth': mouth, 'blinks': bl}
 json.dump(TL, open(f'{D}/timeline.json', 'w'), ensure_ascii=False)
