@@ -117,14 +117,14 @@ function sEscrita(t) {
 ev(A.hoje2 - .05, 'expand'); ev(A.placar - .1, 'scramble'); ev(A.placar + .9, 'alert'); ev(A.cinco2 - .05, 'press'); ev(A.comenta, 'tick');
 function sHoje(t) {
   stage(t);
-  label('A ESCRITA', 540, 250, 1, GOLD, 34);
+  if (t < A.cinco2 - .05) label('A ESCRITA', 540, 250, 1, GOLD, 34);
   FOUR.forEach((r, i) => miniCard(r, SLOT(i), t, -1, -1, .45));
   const p = spawn(t, A.hoje2 - .05, .35), s = { x: 268, y: 990, w: 732, h: 270 };
   if (p <= 0) return;
   const k = Math.min(1.05, back(p)); g.save(); g.translate(s.x + s.w / 2, s.y + s.h / 2); g.scale(k, k);
   E.panel(g, -s.w / 2, -s.h / 2, s.w, s.h, { r: 30 });
   label('HOJE · FINAL · AL RAYYAN', 0, -100, 1, E.PAL.dim, 26);
-  txt('PSG', -262, 22, 46, 800); txt('SUNDOWNS', 252, 22, 40, 800);
+  txt('PSG', -245, 22, 44, 800); txt('SUNDOWNS', 225, 22, 34, 800);
   E.scramble(g, '2 × 0', 0, 22, t, [A.placar + .2, A.placar + .2, A.placar + .35, A.placar + .35, A.placar + .5], { px: 84, align: 'center', color: E.PAL.text, start: A.placar - .1 });
   const q = spawn(t, A.placar + .9, .18);
   if (q > 0) { g.save(); g.translate(0, 85); g.scale(1 + .3 * (1 - eo(q)), 1 + .3 * (1 - eo(q))); badgeR(0, 0, 'PERDEU A FINAL', eo(q)); g.restore(); }
